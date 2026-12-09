@@ -1,0 +1,57 @@
+# ADR-022: Zócalo, una plataforma para varias aplicaciones
+
+**Estado:** aceptado
+
+## Contexto
+
+Buena parte de una aplicación de gestión para un negocio chico no tiene nada del rubro: entrar, las
+personas y sus permisos, quién hizo qué, el vínculo del celular con la computadora, la configuración
+del dispositivo, los ajustes para todos, trabajar sin conexión, avisar errores, los procesos, la tienda
+de extensiones, la IA, conectar una IA y el marco de la aplicación. Zócalo nace de separar eso de la
+primera aplicación que lo tenía adentro, para usarlo en las que vengan y para que sus extensiones se
+instalen en cualquiera de ellas.
+
+## Opciones
+
+| Opción | A favor | En contra |
+|---|---|---|
+| Prepararlo dentro de la primera aplicación, en su capa, y separarlo cuando llegue otra | No se paga hoy algo que quizá no llegue | Lo genérico vive mezclado con el rubro en el repositorio y en la documentación |
+| **Una plataforma aparte desde ahora, Zócalo, en su repositorio** | Lo genérico nace sin palabras de ningún rubro; la segunda aplicación no lee reglas ajenas | Se diseña para aplicaciones que no existen; dos números de versión; un repositorio más; la primera aplicación se demora mientras se separa |
+| Todo en cada aplicación, y copiar cuando haga falta | Lo más rápido hoy | Cada arreglo se hace dos veces |
+
+## Decisión
+
+- **Zócalo** (`carlos-illobre/zocalo`, público) es la plataforma: el centro del código, el marco de la
+  aplicación, los capítulos genéricos (sus reglas y sus pantallas), el lenguaje visual y sus piezas, la
+  tienda y el catálogo de extensiones, y las extensiones genéricas. No conoce a ninguna aplicación: cada
+  una se engancha en sus puntos con nombre (ADR-020; la lista, en los
+  [capítulos](../../chapters/README.md), «Lo que pone la aplicación») y pone su logo, sus colores, su
+  menú, sus permisos y lo suyo en cada extensión genérica.
+- **Cada aplicación se arma sobre Zócalo** y documenta solo lo suyo, nombrando la regla de Zócalo
+  cuando la necesita («Zócalo 02 · R7.4»). Usa Zócalo como **paquete con número de versión**: elige
+  cuándo pasa a una versión nueva.
+- **Lo de Zócalo:**
+  - **En el núcleo:** el marco (00), entrar (01), Usuarios simplificado (02), el vínculo del celular,
+    con el lector de códigos y las fotos (03), la configuración del dispositivo simplificada (04), Quién
+    hizo qué (05), la administración simplificada (06) y la tienda (07).
+  - **Extensiones:** Usuarios completo, Configuración completa, Espejo, Sin conexión (08), Mejoras y errores (09), IA (10), Conectar una IA (11) y Procesos (12).
+- **Las versiones:** las extensiones de Zócalo van en tren con Zócalo, y las de cada aplicación, con
+  esa aplicación. Cada versión de una aplicación dice con qué versión de Zócalo anda, y el catálogo
+  instala el juego que corresponde (ADR-021).
+
+## Consecuencias
+
+- Hay un repositorio por aplicación más el de Zócalo, cada uno con su documentación, su plan y sus
+  pruebas. Una regla genérica se cambia en Zócalo; un cambio de Zócalo llega a una aplicación cuando
+  esa aplicación pasa a esa versión.
+- Lo ya programado de lo genérico vive todavía en la primera aplicación y se muda a Zócalo sin cambiar
+  sus reglas (plan, etapa 3).
+- Las extensiones genéricas se prueban en Zócalo con una aplicación mínima de ejemplo, además de en
+  cada aplicación.
+
+## Lo que falta decidir
+
+- **«Administración completa»** no está en esta lista; los capítulos la tratan como extensión de
+  Zócalo, a la que cada aplicación le suma sus ajustes (06 · R23.4; 07 · R7.2). Falta confirmarlo.
+- Dónde se publica el paquete de Zócalo y cómo se prueba un cambio en Zócalo y en una aplicación a la
+  vez.

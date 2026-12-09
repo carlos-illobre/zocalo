@@ -1,0 +1,717 @@
+# 00 · El marco de la aplicación: reglas
+
+Lo que vale para toda aplicación hecha sobre Zócalo, sea cual sea el módulo: el marco y el menú, el teclado, los
+textos, la conexión, la versión nueva, el manual, las esperas, los formatos, los errores, el
+ambiente de pruebas, el modo claro y el oscuro, y lo que no cambia entre las paletas de colores.
+
+**Lo que pone la aplicación,** cada cosa en su punto con nombre ([índice de capítulos](../README.md),
+«Lo que pone la aplicación»): las partes del menú y sus pestañas («El menú»), lo que cuenta el número
+de cada opción («Los números del menú»), cómo se escriben sus importes y sus cantidades («Los
+formatos»), qué se tapa en una captura («Lo privado»), sus colores con significado («Los colores con
+significado») y su logo, su nombre y sus paletas («La marca»).
+
+**Estado:** aprobado.
+
+## 1. El marco y el menú
+
+- **R1.1** **Las partes del menú las pone la aplicación** (punto «El menú»), en su orden, con **Más
+  siempre al final**. En el celular el menú de abajo tiene cinco partes como mucho, como piden las
+  guías de los teléfonos: si la aplicación tiene más, dice cuál va como pestaña de otra. La aplicación
+  puede fijar una pestaña al lado de la primera de su parte (punto «El menú»): esa pestaña no va nunca
+  a «Más» (R1.11), aunque no entren las demás.
+  En la computadora va a la izquierda; en el celular, abajo. Dónde va el menú no es una regla que
+  limite al director de arte: es la elección de hoy.
+- **R1.2** Cada parte tiene sus pestañas (el submenú): las vistas entre las que se pasa dentro de
+  la parte. «Pestaña» nombra la vista, no su forma: el paso de una a otra puede ser una tira de
+  pestañas, cajones u objetos, como lo elija el diseño. Lo fijo es que cada vista se ve con su nombre
+  y su número de lo que hay para mirar (R1.9), en el orden que fija la aplicación, y se elige de un
+  toque o con ← y → (R2.3).
+  - Las partes de la aplicación y sus pestañas, en su orden, las pone la aplicación (punto «El
+    menú»). Dos opciones no se llaman igual: si hace falta, llevan el nombre entero.
+  - Más es de Zócalo: Procesos · Mejoras y errores · Usuarios · Configuración · Administración ·
+    Extensiones · Manual (07 · R1.2). Cada parte, pestaña u opción que da una extensión se ve solo
+    con ella instalada (R12.2). Las anomalías no son una opción de Más: están dentro de
+    Administración (06 · R9.2). Usuarios tiene sus pestañas: Usuarios · Roles · Quién hizo qué (la
+    auditoría registra lo que hacen las personas; administrarlas y ver lo que hicieron no es parte
+    del negocio). En el celular, Más es una sola lista, sin grupos, en este mismo orden.
+- **R1.11** **En el celular y en la computadora, las pestañas que no entran en el ancho van a un «Más» al
+  final de la tira** (la fila de las vistas, tenga la forma que tenga, R1.2): se ven las que entran enteras, en el orden de R1.2, y la última posición es «Más», que
+  abre la lista de las que faltan, en el mismo orden. Si la pestaña abierta es una de las de «Más»,
+  la tira lo dice en «Más»: su nombre y, si las escondidas tienen algo que mirar, su número, separado
+  por una raya fina. Si entran todas, no hay «Más». No cambia qué pestañas hay ni su orden:
+  solo dónde se ven. La pestaña fija de una parte (R1.1) siempre está en la tira: a «Más» van las
+  otras.
+- **R1.9** **Un número al lado de una parte o de una opción** dice cuánto hay ahí para mirar, y lo
+  define el capítulo de esa opción: las anomalías abiertas en Más, en Administración y en su opción
+  Anomalías (06 · R9.5), los pedidos de extensiones sin contestar en Más y en Extensiones (07 · R12.2), lo nuevo en Mejoras y errores (09 · R7) y lo que pide una IA conectada, que
+  lleva a «Lo que pide la IA» (11 · R6.3). Las partes y las pestañas de la aplicación suman los suyos
+  (punto «Los números del menú»). Lo ve solo quien puede abrir esa opción; sin nada, no hay número.
+  **El número de Más cuenta solo lo que pide hacer algo:** las anomalías abiertas y los pedidos de
+  extensiones sin contestar; estos últimos, solo para quien tiene «Instalar extensiones». Mejoras y errores
+  tiene su propio número, en su opción dentro de Más, y no se suma al de Más. Llega con los pedidos
+  que la aplicación ya hace, sin consultas propias (R4.3).
+- **R1.10** **El menú de la persona** (en la computadora, siempre a la vista en el marco; en el celular,
+  en Más) dice quién entró y con qué roles, y tiene «Avisar» (09 · R2.2) y «Salir». «Avisar» está
+  en cualquier pantalla y no pide ningún permiso.
+- **R1.7** El nombre de cada parte, opción y pestaña tiene que tener sentido para lo que abre. Dos
+  pantallas van dentro de una misma parte u opción solo si tienen algo en común, y el nombre de esa
+  parte u opción dice qué es eso en común.
+- **R1.3** Lo que todavía no existe aparece con la marca «Pronto» y no se puede abrir, en el ambiente
+  de pruebas y en producción: en el menú, en Más y dentro de las pantallas.
+- **R1.8** Lo que la persona no puede usar por sus permisos no aparece en el menú, en Más ni en
+  las pestañas (02 · R7.7).
+- **R1.4** Al abrir la aplicación se abre siempre la primera opción del menú que exista y que la
+  persona pueda usar (el manual no cuenta: se abre encima de lo demás). No se recuerda la última
+  parte usada ni cómo quedó el menú.
+- **R1.6** En la computadora, un botón minimiza el menú a solo sus íconos y lo vuelve a agrandar.
+  Minimizado, cada ícono dice su nombre al pasar el mouse o al llegar con la marca del teclado.
+  Cada vez que se abre la aplicación, el menú arranca agrandado (R1.4).
+- **R1.5** La aplicación es una sola para la computadora y el celular: la misma funcionalidad, con
+  otra disposición. Se adapta a cualquier tamaño de pantalla, o al menos a los más
+  comunes.
+- **R1.12** **Una sola acción principal por pantalla, la que más se destaca** (R2.6), para que se
+  vea de un vistazo qué se hace ahí. En una lista con una acción por renglón, se destaca solo la del
+  primer renglón; las de los demás renglones, como cualquier
+  otra acción. Lo que se abre encima (una hoja, un aviso) es otra pantalla y tiene la suya.
+
+## 2. El teclado
+
+Vale solo en la computadora: en el celular no hay atajos ni marca. La navegación (las flechas,
+Enter y Esc: R2.1 a R2.7; el menú: R2.13; y «Otras cosas»: R2.14 y R2.15) tiene las mismas reglas en toda
+la aplicación, y Carlos las va ajustando al usarla; las letras fijas (R2.8 a R2.11) son de cada
+pantalla.
+
+- **R2.1** Hay dos focos: el **cursor**, que se mueve con Tab o con el mouse, y la **marca**, que se
+  mueve con las flechas. Las flechas nunca mueven el cursor a otro lugar.
+- **R2.2** Al abrir una pantalla, el cursor está en su caja de texto principal, si tiene una.
+- **R2.3** ← y → recorren las pestañas de la parte y, desde la primera, llegan al menú. Con el cursor
+  en una caja con texto, ← sale hacia las pestañas solo si el cursor está al principio del texto, y
+  → solo si está al final; si no, mueven el cursor dentro del texto. Con la caja vacía, salen
+  siempre.
+- **R2.4** ↑ y ↓ recorren el menú, y los renglones de las listas y las filas de las grillas y las
+  tablas de la pantalla. Con la marca en una fila de una grilla o una tabla, ← y → salen de la
+  grilla al menú del costado.
+- **R2.5** La marca se ve igual en todas las pantallas. Aparece al tocar una flecha y se esconde al
+  usar el mouse.
+- **R2.6** Enter abre o activa lo marcado. Con el cursor en la caja principal y nada marcado, hace
+  la acción principal de la pantalla.
+- **R2.7** Esc cierra lo que está encima (una hoja, un menú, un aviso). Si no hay nada encima, saca
+  la marca.
+- **R2.8** **Pocas letras fijas por pantalla.** Cada pantalla tiene **como mucho 8 letras fijas**:
+  Alt más una tecla, solo para sus acciones principales, las que se hacen muchas veces por día
+  (buscar, escanear, agregar, la cantidad, guardar). Todo lo demás
+  está en un menú «Otras cosas» (R2.14): el del renglón, el de la ficha o el de la pantalla.
+  - **Por qué 8:** las letras fijas sirven si se aprenden usándolas, sin tabla ni manual, y de una
+    pantalla se retienen de memoria unas siete u ocho teclas, no veinte ni treinta. Con Alt
+    apretado, ocho letras se leen de un vistazo; treinta tapan la pantalla. Y lo que se repite
+    en cualquier pantalla de uso diario entra en ocho: lo que queda afuera se usa poco
+    por día, y para eso alcanza con buscarlo en «Otras cosas».
+  - **Qué cuenta:** toda tecla propia de la pantalla, con Alt o sola (como «/» para buscar), salvo
+    la navegación (R2.1 a R2.7), las que valen igual en toda la aplicación (Alt 0, R2.13; Alt + .,
+    R2.14; Alt O, el sol y la luna, R11.2; la que abre «Avisar», 09 · pantalla 2), las letras de adentro de un menú «Otras cosas» (R2.15) y las de
+    editar texto. Una fila de teclas que hacen lo mismo con distinto número, como Alt + 1 a 5, cuenta como una sola. Lo que
+    se ve junto, como la lista con la ficha al lado, es una sola pantalla y suma junto. Una hoja o
+    un aviso que se abre encima es otra pantalla, con su propio tope. Tampoco cuentan las letras
+    solas, sin Alt, de una lista a la que lleva una letra fija, como los grupos de Administración
+    (Alt + G y después la letra del grupo, 06 · R1.8): se eligen como en el menú (R2.13).
+  - **Qué tecla:** de preferencia, una letra de su nombre; si no hay una libre, un número. Sin
+    teclas de función. La misma acción lleva, de preferencia, la misma letra en todas las pantallas
+    que la tienen, como Alt + E para escanear (03 · R9.7). Una letra que vale en toda la aplicación
+    (Alt O) no la usa ninguna pantalla para otra cosa.
+  - **Las ayudas «?» no llevan letra fija** (R3.2): se alcanzan con Tab, como cualquier botón.
+  - Un botón sin letra fija se alcanza igual con Tab y se activa con Enter. La entrada (01) tiene
+    sus propias teclas, y su botón de Google no tiene letra porque lo dibuja Google en su propio
+    marco (01 · R2.1); el menú tiene las suyas (R2.13).
+- **R2.9** Las letras fijas se ven de dos formas: sobre sus botones, solo mientras Alt está apretado
+  (al soltarlo, desaparecen), y en la ayuda. No hay una fila fija de teclas al pie de la pantalla.
+  Mientras Alt está apretado, el «Otras cosas» que abriría Alt + . muestra el punto.
+- **R2.10** Una letra fija vale solo en la pantalla que se ve (y en lo que está encima, si hay algo
+  abierto); las de un menú «Otras cosas», solo mientras está abierto. Dos pantallas pueden usar la misma letra
+  para cosas distintas.
+- **R2.11** Las letras fijas y Alt + . no pisan los atajos del navegador que una página no puede
+  cambiar, ni los de editar texto.
+- **R2.12** En el celular el cursor nunca arranca en una caja de texto, para que no se abra el
+  teclado solo.
+- **R2.13** Alt 0 lleva la marca al menú, a la parte abierta. Con la marca en el menú o en lo que
+  se abre desde él (Más, tu sesión, lo pendiente), cada opción se elige con su letra sola, sin Alt,
+  y las letras se ven sobre cada opción mientras la marca está ahí. Con Alt, las letras son todas de la pantalla que se ve: las del menú no las
+  pisan.
+- **R2.14** **«Otras cosas»** es el menú de las acciones que no tienen letra fija. Las de un
+  renglón están en «Otras cosas» de ese renglón, al final de él. Las de una ficha o un panel que no es un renglón (la ficha de
+  una persona, la de un dato), en «Otras cosas» de la ficha. Las que no son de un renglón ni de una ficha (un filtro,
+  «Actualizar», dar de alta), en «Otras cosas» de la pantalla. **Alt + .**
+  lo abre, con la misma tecla en toda la aplicación: el del renglón marcado; sin renglón marcado, o
+  si el renglón no tiene «Otras cosas», el de la ficha que se ve; sin ficha, el de la pantalla. Si la ficha
+  muestra el renglón marcado (la lista con la ficha al lado), los dos son uno solo: el de la ficha.
+  Un menú «Otras cosas» con muchas acciones las ordena en grupos, cada uno con su título.
+  **Una acción principal sin letra puede estar además a la vista:** una de las acciones
+  principales de la pantalla o de la ficha que no lleva letra fija (dar de alta en una lista, ver el
+  historial, bajar una planilla) puede verse como botón, sin letra, además de en «Otras cosas», y los
+  dos hacen lo mismo. Se ve menos que la acción principal (R1.12) y se alcanza con Tab, como
+  cualquier botón. El capítulo dice cuáles.
+  **Un filtro puede estar además a la vista:** si es algo que se toca de una vez (un interruptor que se
+  prende y se apaga, una marca con su nombre que se toca para elegirla), puede verse en la pantalla,
+  además de en «Otras cosas», y los dos hacen lo mismo. Vale para todo filtro que un capítulo pone en
+  «Otras cosas» de la pantalla.
+  **«Otras cosas» de una ficha puede ser su dorso:** la ficha se da vuelta con Alt + . (o tocando
+  «Otras cosas») y muestra atrás sus acciones, con las mismas reglas de R2.15; Esc la vuelve a dar
+  vuelta.
+  Abre aunque el cursor esté en una caja de texto, sin escribir nada en ella, así se usa sin soltar
+  el buscador. Con el mouse, se abre tocándolo.
+- **R2.15** **Adentro de «Otras cosas».** Se abre al lado de lo que lo abrió, con la primera opción marcada:
+  ↑ y ↓ recorren las opciones, Enter elige la marcada y Esc lo cierra sin hacer nada, con la marca
+  de vuelta donde estaba. Cada opción tiene además su letra sola, sin Alt, como el menú (R2.13): de
+  preferencia, una letra de su nombre, distinta de las demás del mismo menú; las letras se ven sobre
+  cada opción mientras está abierto. Mientras está abierto valen solo sus letras, las flechas, Enter
+  y Esc, y tocar afuera lo cierra. Elegir una opción cierra «Otras cosas» y hace lo mismo que su botón, con
+  sus mismas reglas: su permiso, si se apaga sin conexión y si pide confirmar. Las opciones van
+  siempre en el mismo orden, las más usadas arriba.
+
+## 3. Los textos
+
+- **R3.1** Cada texto de una pantalla tiene dos formas: la **corta**, que solo identifica, para quien
+  ya sabe usarla, y la **larga**, que explica cómo funciona. La larga puede faltar donde alcanza con
+  la corta (R3.4).
+- **R3.2** **Los textos de las pantallas son cortos, en la computadora y en el celular:** a la vista va
+  la corta, y cada pantalla destaca su tarea. Los textos que explican (las líneas que dicen para qué
+  es un campo o por qué algo está ahí) van en una ayuda «?» o en un desplegable, al lado de lo que
+  explican, y dicen lo mismo en los dos dispositivos. La «?» no lleva letra fija (R2.8). La
+  excepción es la entrada, que vende la aplicación (01 · R7.1).
+- **R3.4** Lo que se explica solo no lleva ayuda.
+- **R3.5** **Lo que una regla obliga a mostrar siempre se ve sin tocar nada,** corto: un aviso, un
+  error, un estado, un bloqueo y su motivo. Si tiene más detalle, el detalle va en su ayuda.
+- **R3.6** **Una lista vacía muestra su título y la acción** que la llena, si la tiene; por qué está
+  vacía o cómo se llena va en su «?». Un capítulo puede pedir además una línea corta, como Mis
+  avisos (09 · pantalla 1).
+- **R3.7** **Los números que filtran** (las pastillas, cada una con su cantidad) **muestran solo los
+  que tienen algo:** un filtro en 0 no se ve. El que está elegido se sigue viendo aunque quede en 0,
+  hasta que se lo suelte. No vale para un selector, que muestra todas sus opciones, también las que
+  están en 0 («Vencido 0»).
+- **R3.3** Todo en castellano, con las palabras del negocio de cada aplicación (su glosario) y el
+  rol, no la persona.
+
+## 4. La conexión
+
+- **R4.1** Una luz de conexión dice uno de tres estados: «En línea · todo enviado», «Sin conexión · N
+  por enviar» o «Enviando…». Se pone en rojo cuando algo lleva sin mandarse más horas que las que
+  fija Administración, y dice que hay que buscar internet (08 · R10.3). En la computadora, en el menú
+  se ve solo la luz, con el color de su estado; la tarjeta con el detalle (el estado en palabras, el
+  indicador del vínculo con el celular, 03 · R4.1, y lo que gasta la aplicación, 03 · R4.5) aparece
+  al tocarla, y sola mientras hay algo pendiente: sin conexión, algo por enviar, enviando, la luz
+  en rojo o el vínculo con el celular caído después de haberse usado en la sesión (03 · R4.6). Cuando
+  ya no queda nada de eso (todo enviado y el vínculo de vuelta), la tarjeta se vuelve a cerrar sola.
+  Si alguien la cierra a mano mientras sigue algo pendiente o el vínculo sigue caído, queda cerrada
+  hasta que cambie el estado (el de la luz o el del vínculo); con el estado nuevo, se abre sola si
+  también es pendiente. «Desconectar» tocado a propósito en la computadora no la abre (03 · R4.6).
+  En el celular va
+  en la cabecera de cada pantalla (sin el logotipo ni la persona: la persona y «Salir» están en
+  Más), al lado del indicador del vínculo, y
+  **solo cuando no está todo en línea**: con todo enviado, ahí se ve solo el indicador del vínculo. Sin
+  nada del vínculo que mostrar, la luz está sola, en su lugar.
+- **R4.2** Al tocarla, muestra el detalle de lo que está por enviar: qué es, de cuándo y quién lo
+  hizo (08 · R10.1). Cada persona ve solo lo suyo: lo que otra dejó sin mandar en ese dispositivo no
+  se ve ni se manda con otra sesión (08 · R7.8).
+- **R4.3** La luz no consulta nada por su cuenta: dice lo que muestran las respuestas del servidor y
+  los avisos del navegador. Ningún temporizador consulta la red.
+- **R4.4** Sin conexión, lo que no puede andar se pone gris y dice «Sin conexión»: se puede leer lo
+  que ya estaba en pantalla, pero no tocar nada. Se pone gris solo lo que no anda: lo que una
+  pantalla puede hacer sin conexión (por ejemplo, mandar un aviso en Mis avisos, 09 · R1.6) sigue
+  igual, sin gris. Solo quedan disponibles salir de la aplicación y
+  avisar un error o pedir una mejora, que se guarda, ya tapado y cifrado, también en un dispositivo
+  sin «Trabajar sin conexión», y sale al volver la conexión (09 · R4.1, R4.5).
+- **R4.5** Si el dispositivo tiene habilitado trabajar sin conexión, lo que la aplicación deja hacer
+  sin conexión sigue andando (08 · R4.1); lo demás se pone gris. Qué anda sin conexión en Zócalo
+  está en [qué necesita internet](../what-needs-internet.md); cada aplicación suma lo suyo.
+- **R4.6** Cuando vuelve la conexión, lo gris vuelve a andar solo, sin recargar.
+
+## 5. La versión nueva
+
+- **R5.1** La aplicación se entera de una versión nueva por las respuestas del servidor, sin
+  consultas propias.
+- **R5.2** Si se acaba de abrir, se actualiza sola, antes de que se use. Lo mismo si se acaba de
+  entrar y no hay nada a medio hacer (después de una sesión vencida, la misma persona puede volver
+  a lo que tenía, y entonces avisa como en R5.3).
+- **R5.3** Si se está usando, no se recarga sola: muestra «Hay una versión nueva» con «Actualizar» y
+  una forma de cerrarlo sin actualizar.
+- **R5.4** Cerrado el aviso, no vuelve a aparecer hasta la próxima vez que se abra la aplicación, que
+  se actualiza sola.
+- **R5.6** Si la aplicación pasa a segundo plano (otra pestaña, otra aplicación, la pantalla
+  apagada) con una versión nueva esperando y nada a medio hacer, se actualiza sola, sin gastar
+  datos de más y sin interrumpir a nadie.
+- **R5.5** Si el servidor ya no entiende la versión que tiene el dispositivo, la aplicación se
+  bloquea con «Hay que actualizar para seguir» y un solo botón: «Actualizar».
+
+## 6. El manual
+
+- **R6.1** Se abre desde la entrada («Ver el manual», 01 · R7.2) y desde Más → Manual, en la
+  computadora y en el celular.
+- **R6.2** Se abre sin haber entrado: no muestra datos del negocio.
+- **R6.3** Arriba se elige el dispositivo: Computadora o Celular. Arranca en el que se está usando.
+  Todo el manual (índice, capítulos, capturas) muestra solo lo del dispositivo elegido, salvo el
+  paso de una tarea que se hace en el otro dispositivo (por ejemplo, entrar a la computadora con el
+  celular): ese paso se muestra igual, con la captura del otro dispositivo y una aclaración de
+  dónde se hace, para que la tarea no quede cortada.
+- **R6.4** Tiene un capítulo por módulo, en el orden que elige la aplicación, que puede cambiar
+  cuando quiera; de arranque, el del menú, y después los módulos que no están en el menú, en el orden
+  en que se programan. Los que todavía no están escritos dicen «pronto» y no se
+  abren, también en producción. Entrar sin conexión se explica
+  en «Entrar», donde lo busca quien no puede entrar; «Trabajar sin conexión» lleva ahí.
+- **R6.5** Cada capítulo tiene texto simple, para quien usa la aplicación sin saber de
+  informática, pasos y capturas de la aplicación de verdad: cada paso con su captura, porque la
+  pantalla es lo que le da contexto a quien lee (un ícono solo no le dice nada). Cada tarea se
+  titula con la pregunta que contesta, para orientar a quien lee: «¿Cómo se autoriza a un
+  usuario?». Las capturas y los clips se sacan sin
+  la cinta ni el cartel del ambiente de pruebas, y con datos de una cuenta de demostración. Lo que
+  el manual señala en una captura se marca con un aro (en un botón o una opción de un menú con ícono, sobre el ícono; un interruptor, sobre él), y su nombre va al costado, unido al aro por
+  una línea; el aro, la línea y el nombre van en un color propio del manual, fijo en las cuatro paletas, que no
+  se confunda con los colores con significado ni con la acción de ninguna paleta (R11.10), para que no se
+  confundan con la pantalla; se lee entero aunque salga de la captura. Un clip
+  solo donde la funcionalidad es lo bastante grande para verla en video; es un video de la
+  aplicación programada, arranca cuando se lo pide, sin sonido.
+- **R6.6** Tiene un buscador: muestra lo encontrado del dispositivo elegido, con su capítulo, y lleva
+  a esa parte.
+- **R6.7** «Volver» lleva a donde se estaba (la entrada o la aplicación) y nombra esa pantalla
+  («Volver a la entrada», «Volver a Usuarios»).
+- **R6.8** Necesita internet y no se guarda en el dispositivo.
+- **R6.9** En la lista de la izquierda, cada capítulo se abre y se cierra tocando su título, para
+  que la lista no abrume; se pueden tener varios abiertos. Arranca abierto el de la tarea que se
+  está leyendo (o el primero), y se abre solo el de una tarea que se abre desde el buscador. Los
+  próximos capítulos, con «pronto», arrancan cerrados.
+  Las tareas de la lista no llevan flecha: la única flecha es la de plegar el capítulo.
+- **R6.10** El botón del último paso de una tarea lleva a la que sigue en el manual (la próxima del
+  capítulo o, al terminarlo, la primera del que viene) y la nombra: «Siguiente: …». Dice
+  «Terminado» solo en la última tarea del manual; en el celular, cierra la hoja. En la
+  computadora, la lista de la izquierda acompaña: la tarea que se lee siempre se ve.
+
+## 7. Las esperas y las búsquedas
+
+- **R7.1** Lo que responde en menos de 300 ms no muestra ninguna espera.
+- **R7.2** Pasados 300 ms, lo que se tocó muestra una marca de espera y no se puede volver a tocar.
+- **R7.3** Pasado 1 segundo, se ve qué está haciendo y su avance, en toda la aplicación y en todo
+  lo que venga. Lo que se puede medir (subir o leer un archivo) dice cuánto lleva
+  y cuánto falta; lo que no (esperar al servidor), muestra que sigue trabajando. No tiene que ser
+  una barra: la forma la decide el director de arte. Al terminar dice «Listo» un instante, salvo la
+  espera de entrar: al llegar al marco no aparece nada.
+- **R7.4** Toda búsqueda espera 150 ms sin que se tipee antes de buscar, y deja sin efecto la
+  búsqueda anterior si todavía no había terminado.
+
+## 8. Los números y los formatos
+
+- **R8.1** Todo número calculado deja ver cómo se calculó, con los números de origen, desde la misma
+  pantalla donde se muestra. La forma la decide el director de arte.
+- **R8.2** **Los números** van con punto de miles y coma decimal, y los importes, con el símbolo de
+  la moneda delante: «$ 45.500». Cuántos decimales lleva cada clase de importe y qué tablas los muestran redondeados lo fija la aplicación (punto «Los
+  formatos»), igual en todas sus pantallas.
+- **R8.3** Las cantidades van siempre con su unidad, abreviada igual en todas partes; las unidades y
+  sus abreviaturas las pone la aplicación (punto «Los formatos»).
+- **R8.4** Las fechas y horas las pone el servidor y se muestran en la zona horaria
+  del negocio, que se fija al instalar el sistema y es la misma para todos (06 · R5). El día del negocio («hoy» para
+  todo lo que la aplicación cuenta por día) sale de esa zona.
+- **R8.5** Cada persona elige en Configuración solo el formato de la hora (24 horas o a. m./p. m.);
+  por omisión, 24 horas (04 · R3). La fecha no se elige. En las listas va corta, para que se lea de
+  un vistazo: «hoy», «ayer» y, antes, el día y el mes con dos cifras («07/12»); si no es del año actual,
+  también el año con dos cifras («28/11/25»). En las fichas, en las
+  planillas que se bajan y en lo que se imprime va entera, dd/mm/aaaa, con dos cifras para el día y
+  el mes y cuatro para el año («09/12/2026»).
+
+## 9. Si algo falla
+
+- **R9.1** Si algo de la aplicación falla sin que la persona pueda hacer nada, se muestra «Algo
+  salió mal», con qué hacer para seguir y un botón para avisarlo.
+- **R9.5** «Algo salió mal» tiene dos botones: «Avisar y seguir», que guarda el aviso y vuelve a lo
+  que se estaba haciendo, y «Seguir sin avisar». Muestra un código del error y la hora, para
+  nombrarlo si alguien pregunta.
+- **R9.4** El aviso lleva una captura de la pantalla y los últimos pasos que se hicieron (qué se
+  tocó y en qué pantalla), sin lo que se escribió y sin la sesión de la persona. La captura tapa lo
+  privado, que marca la aplicación (punto «Lo privado»): los datos personales de quienes no son
+  usuarios y todo lo que pide un permiso para verse; se tapa siempre, y lo que se guarda y se manda
+  es la captura ya tapada (09 · R3). Se
+  guarda cifrado en el dispositivo hasta que se manda, también en uno sin «Trabajar sin conexión»
+  (09 · R4). Si antes se toca «Salir» o vence la sesión, no se
+  borra: queda guardado y sale cuando esa persona vuelve a entrar en ese dispositivo; otra persona
+  que entre ahí no lo ve ni lo manda (09 · R4.3).
+- **R9.2** El aviso va a Mejoras y errores (capítulo 09): «Avisar y seguir» entra como un aviso
+  «Algo anda mal» de quien lo tocó, con el código del error, y es el único que no pide texto
+  (09 · R2.9); «Seguir sin avisar» manda solo el código, la hora, la pantalla y la versión, sin decir
+  quién fue (09 · R5.1). Un error en la entrada, sin sesión, queda guardado y sale cuando alguien
+  entra en ese dispositivo (09 · R4.4).
+- **R9.3** Lo que se estaba haciendo no se pierde por el error: lo que se estaba cargando, por
+  ejemplo, sigue ahí al volver.
+
+## 10. El ambiente de pruebas
+
+- **R10.1** En el ambiente de pruebas, toda pantalla tiene fija una cinta de obra amarilla y negra
+  y el cartel «Ambiente de prueba · nada de esto es real». Producción no tiene nada de eso.
+- **R10.2** La cinta y el cartel no siguen el lenguaje visual: son iguales sea cual sea el diseño de
+  las pantallas.
+
+## 11. El modo claro y el modo oscuro, y las paletas
+
+- **R11.1** **La aplicación tiene un modo claro y un modo oscuro,** en la computadora y en el
+  celular, con la misma funcionalidad, la misma disposición y los mismos textos: cambia solo el
+  color. **Cada paleta de colores** (04 · R11) **tiene su modo claro y su modo oscuro.**
+- **R11.2** **Se cambia con un botón de sol y luna, siempre a la vista:** en la computadora, en el
+  menú lateral, también con el menú minimizado (R1.6); en el celular, en la cabecera de cada
+  pantalla; en la entrada (01 · R7.3), en un rincón. Un toque pasa al otro modo. Su nombre dice a
+  qué modo lleva, al pasar el mouse o al llegar con la marca. En la computadora lo cambia Alt O
+  desde cualquier pantalla, también la entrada, y se opera con el teclado como el resto del marco
+  (R2).
+- **R11.3** **Arranca como esté el dispositivo:** con el sistema en oscuro, oscuro; en claro, claro.
+  Mientras nadie tocó el botón en ese dispositivo, sigue lo que diga el sistema.
+- **R11.4** **Una vez que se lo toca, el dispositivo recuerda la elección,** y lo que diga el sistema
+  ya no la cambia. Es del dispositivo, no de la persona: vale para cualquiera que entre en él y
+  también en la entrada, antes de saber quién es, y no cambia otro dispositivo de la misma persona.
+  Se guarda en el dispositivo: no pasa por el servidor, no va a Quién hizo qué y no se espeja al
+  dispositivo vinculado (03 · R6), igual que la paleta (04 · R11.3). No se elige en Configuración:
+  se cambia a cada rato, y por eso va con el sol y la luna, siempre a la vista. Si el dispositivo no puede guardarla (una ventana privada, los datos bloqueados),
+  vale mientras la aplicación esté abierta, sin error.
+- **R11.5** **Cambiar de modo es una transición suave:** la pantalla pasa de un modo al otro con un
+  fundido, sin recargar y sin perder lo que se estaba haciendo. Con las animaciones apagadas o el
+  sistema pidiendo no animar, cambia en el acto (04 · R2.2, R2.3).
+- **R11.6** **Todo lo que tiene color tiene su versión oscura, con el mismo significado:** los
+  colores con significado de la aplicación (R11.10), las señales (lo urgente, el error, lo que salió bien, la luz de conexión, el indicador del
+  vínculo) y la acción principal (R1.12) se reconocen igual en los dos modos y se distinguen entre
+  sí, y todo texto se lee igual de bien. La cinta y el cartel del ambiente de pruebas son iguales en
+  los dos modos (R10.2).
+- **R11.7** **Para volver a como está el dispositivo** después de haber tocado el sol y la luna, en
+  Configuración (04 · R1.11) «Volver a como viene» también deja el modo siguiendo al sistema (R11.3).
+  Es la única forma: el botón solo pasa de un modo al otro.
+- **R11.8** **Lo impreso sale siempre en claro y con colores neutros:** todo lo que se imprime o se
+  baja para imprimir, esté como esté la pantalla y sea cual sea la paleta. Sale igual con todas: no
+  lleva los colores de la paleta elegida.
+- **R11.9** **El modo y la paleta se eligen por separado:** el sol y la luna cambian el modo y dejan la
+  paleta; «Colores», en Configuración (04 · R11), cambia la paleta y deja el modo. Cualquier paleta va
+  con cualquier modo, y los dos se recuerdan en el dispositivo cada uno por su lado.
+- **R11.10** **Los colores con significado se reconocen en todas las paletas,** en los dos modos:
+  - **Cada color con significado que pone la aplicación** (punto «Los colores con significado»; por
+    ejemplo, uno por medio de pago) es siempre el mismo. El tono puede variar de una paleta a otra,
+    pero nunca se confunde con otro ni con la acción principal (R1.12).
+  - **Las señales de bien, aviso y mal se leen como tales** en cualquier paleta, y no se confunden
+    con la acción principal ni entre sí.
+- **R11.11** **El texto se lee igual de bien en todas las paletas, en los dos modos:** todo texto,
+  salvo el de un botón apagado, tiene un contraste de 4,5:1 o más contra lo que tiene detrás (el
+  fondo, la tarjeta, la acción, una señal o su fondo suave).
+
+## 12. El núcleo y las extensiones
+
+- **R12.1** **Este capítulo es del núcleo:** entero: el marco, el menú, el teclado, los textos, la conexión, la versión nueva, el manual, las esperas, los formatos y «Algo salió mal» valen en toda instalación (07 · R1.1).
+- **R12.2** **Lo que trae una extensión que no está instalada no aparece:** en el menú, en Más, en las pestañas ni dentro de las pantallas, para nadie: sin hueco, sin «Pronto» y sin «Instalá…». «Pronto» (R1.3) queda solo para lo que todavía no existe. Las pestañas y las opciones de R1.2 que da una extensión se ven solo con ella instalada; las demás conservan su orden (07 · R6).
+- **R12.3** **Más → Extensiones:** es la tienda de extensiones (capítulo 07), para todos; quien tiene «Instalar extensiones» ve ahí el número de pedidos sin contestar (07 · R12.2); va después de Administración y antes del Manual.
+- **R12.4** **Sin la extensión «Mejoras y errores» (09):** «Algo salió mal» muestra qué pasó, el código del error y la hora, con un solo botón, «Seguir»: el error se manda como un error sin aviso (09 · R5.1), sin captura ni pasos. El menú de la persona no tiene «Avisar» (R1.10). Los errores sin aviso se guardan igual y se ven en «Errores sin aviso» cuando la extensión se instala.
+- **R12.5** **Sin la extensión «Sin conexión» (08):** ningún dispositivo guarda nada del negocio: al cortarse internet, lo que necesita conexión se pone gris con «Sin conexión» (R4.4) y lo que se estaba armando (un formulario a medio llenar) sigue en la pantalla, sin guardarse en el dispositivo, hasta que vuelve la conexión o se cierra la aplicación. La luz de conexión no tiene lo pendiente (R4.1).
+- **R12.6** **Instalar o desinstalar una extensión se ve en todos los dispositivos:** con su próximo pedido al servidor, sin recargar la aplicación (07 · R3.4).
+
+## Escenarios
+
+### El marco y el menú
+
+- **E01** **Dado** una aplicación con cuatro partes en su menú, **cuando** se abre, **entonces**
+  muestra sus cuatro partes en el orden que fijó y Más al final, y abre la primera opción que exista.
+- **E01b** **Dado** una persona que puede usar todo, **cuando** abre cada parte, **entonces** ve
+  sus pestañas en el orden que fijó la aplicación, y en Más: Procesos · Mejoras y errores · Usuarios ·
+  Configuración · Administración · Extensiones · Manual, con las extensiones instaladas.
+- **E01c** **Dado** una opción de la aplicación con tres cosas para mirar y otra sin nada,
+  **cuando** mira el menú quien puede abrir la primera, **entonces** esa opción lleva un 3 y la otra
+  no lleva número; quien no puede abrirla no ve la opción ni el número.
+- **E01d** **Dado** cualquier pantalla, **cuando** se abre el menú de la persona, **entonces** están
+  «Avisar» y «Salir», tenga los permisos que tenga.
+- **E02** **Dado** el menú, **cuando** se mira una opción que todavía no existe, **entonces** dice
+  «Pronto» y al tocarla no pasa nada.
+- **E02b** **Dado** el menú en producción, **cuando** se lo mira, **entonces** está igual que en el
+  ambiente de pruebas: también lo que todavía no existe, con «Pronto».
+- **E03** **Dado** que se usó la aplicación en otra parte y se la cerró, **cuando** se la vuelve a
+  abrir, **entonces** abre la primera opción del menú, no la última usada.
+- **E03b** **Dado** el menú agrandado en la computadora, **cuando** se toca el botón de minimizar,
+  **entonces** el menú queda con solo sus íconos, cada uno dice su nombre al pasar el mouse, y al
+  tocar el botón otra vez vuelve a agrandarse; al volver a abrir la aplicación, arranca agrandado.
+- **E57** **Dado** una parte con nueve pestañas en un celular de 390 px, donde no entran todas,
+  **cuando** se abre, **entonces** la tira muestra las primeras que entran enteras y al final «Más»;
+  al tocar «Más» se ven las que faltan, en su orden, y al elegir una se abre y «Más» queda marcado.
+- **E58** **Dado** una parte cuyas pestañas entran todas en el ancho, **cuando** se la abre en el
+  celular, **entonces** no hay «Más» en la tira.
+- **E59** **Dado** quien puede revisar las anomalías y atender mejoras y errores, con 2 anomalías
+  abiertas y 3 avisos nuevos, **cuando** mira el menú, **entonces** Más lleva un 2; al abrir Más,
+  Administración lleva un 2 y Mejoras y errores, un 3.
+- **E59b** **Dado** quien tiene «Instalar extensiones» y puede revisar las anomalías, con 2 anomalías
+  abiertas y 1 pedido de extensión sin contestar, **cuando** mira el menú, **entonces** Más lleva un 3
+  y, al abrir Más, Extensiones lleva un 1; quien no tiene «Instalar extensiones» ve en Más solo el 2.
+- **E60** **Dado** una lista con una acción en cada renglón, en el celular, **cuando** se la mira,
+  **entonces** se destaca solo la del primer renglón, y ninguna otra acción de la pantalla se
+  destaca como ella.
+- **E61** **Dado** una parte con una pestaña fija, en un celular de 390 px, donde no entran todas sus
+  pestañas, **cuando** se abre, **entonces** la tira muestra la primera y la fija, una al lado de la
+  otra, y lo que no entra de las demás va a «Más»; la fija no está nunca en «Más».
+- **E04** **Dado** una pantalla de 1366 px, una de 1920 px, una de 390 px y una de 768 px de ancho,
+  **cuando** se abre la aplicación en cada una, **entonces** todo se ve entero, sin desplazarse hacia
+  el costado.
+
+- **E63** **Dado** un diseño en el que las vistas de una parte son cajones en lugar de pestañas,
+  **cuando** se abre esa parte, **entonces** cada cajón muestra su nombre y su número de lo que hay
+  para mirar, en su orden, y ← y → pasan de uno a otro como entre pestañas.
+
+### El teclado
+
+- **E05** **Dado** una pantalla con una caja principal en la computadora, **cuando** se abre,
+  **entonces** el cursor está en esa caja.
+- **E06** **Dado** el cursor en la caja principal, **cuando** se tocan ↑ o ↓, **entonces** la marca
+  recorre los renglones de la lista y el cursor sigue en la caja.
+- **E07** **Dado** el cursor en la caja principal con «mapa» escrito y el cursor al final, **cuando**
+  se toca ←, **entonces** el cursor se mueve dentro del texto y la marca no se mueve.
+- **E08** **Dado** el cursor al principio del texto o la caja vacía, **cuando** se toca ←, **entonces**
+  la marca pasa a las pestañas; tocando ← otra vez desde la primera pestaña, pasa al menú.
+- **E09** **Dado** la marca en el menú, **cuando** se tocan ↑ o ↓, **entonces** recorre las partes;
+  Enter abre la marcada.
+- **E09b** **Dado** la marca en una fila de una grilla o una tabla, **cuando** se toca ← o →,
+  **entonces** la marca sale de la grilla y pasa al menú del costado.
+- **E10** **Dado** un renglón marcado, **cuando** se toca Enter, **entonces** se abre o se activa ese
+  renglón. Sin nada marcado, Enter en la caja principal hace la acción principal de la pantalla.
+- **E11** **Dado** cualquier pantalla, **cuando** se mantiene apretado Alt, **entonces** se ven las
+  letras fijas sobre sus botones y el punto sobre el «Otras cosas» que abriría Alt + .; al soltar Alt,
+  desaparecen.
+- **E12** **Dado** Alt apretado, **cuando** se toca una letra fija, **entonces** se hace lo mismo que
+  al tocar su botón.
+- **E12b** **Dado** cualquier pantalla de la aplicación, **cuando** se cuentan sus teclas propias
+  (R2.8), sumando la ficha que se ve al lado, **entonces** no pasan de ocho.
+- **E12c** **Dado** un renglón marcado que tiene «Otras cosas», **cuando** se toca Alt + ., **entonces** se abre
+  su menú «Otras cosas» con la primera opción marcada y la letra de cada opción a la vista; ↑ y ↓ recorren las
+  opciones, y Enter hace la marcada y cierra «Otras cosas».
+- **E12d** **Dado** un menú «Otras cosas» abierto, **cuando** se toca la letra de una opción, sin Alt, **entonces** se
+  hace esa opción; **y cuando** se toca Esc, se cierra sin hacer nada y la marca vuelve a donde
+  estaba.
+- **E12e** **Dado** el cursor en el buscador con «mapa» escrito y un renglón marcado, **cuando** se
+  toca Alt + ., **entonces** se abre «Otras cosas» de ese renglón y el buscador sigue diciendo «mapa».
+- **E12f** **Dado** una pantalla con una ficha y ningún renglón marcado, **cuando** se toca Alt + .,
+  **entonces** se abre «Otras cosas» de la ficha; **dado** una sin ficha, se abre el de la pantalla.
+- **E13** **Dado** dos pantallas que usan la misma tecla, **cuando** se la usa en una, **entonces**
+  hace solo lo de esa pantalla.
+- **E14** **Dado** una hoja abierta encima de la pantalla, **cuando** se toca Esc, **entonces** se
+  cierra y la pantalla queda como estaba.
+- **E15** **Dado** la marca visible, **cuando** se mueve el mouse, **entonces** la marca se esconde;
+  al tocar una flecha, vuelve.
+- **E16** **Dado** el cursor en una caja con texto, **cuando** se usan Ctrl+C, Ctrl+V, Ctrl+X, Ctrl+Z
+  o Ctrl+A, **entonces** hacen lo de siempre: ningún atajo los pisa.
+- **E17** **Dado** el celular, **cuando** se abre cualquier pantalla, **entonces** ninguna caja tiene
+  el cursor y el teclado del celular no se abre solo.
+- **E17b** **Dado** cualquier pantalla en la computadora, **cuando** se toca Alt 0, **entonces** la
+  marca va a la parte abierta del menú y se ven las letras de sus opciones; **cuando** se toca la
+  letra de una opción, sin Alt, **entonces** se abre como si se la tocara.
+- **E17c** **Dado** una pantalla que usa Alt M para un botón suyo, **cuando** se toca Alt M,
+  **entonces** se hace lo de ese botón y no se abre Más.
+
+- **E64** **Dado** una pantalla con un filtro en «Otras cosas» que además está a la vista como un
+  interruptor, **cuando** se lo prende con un toque, **entonces** la lista se filtra igual que al
+  elegirlo en «Otras cosas», y «Otras cosas» lo muestra prendido.
+- **E65** **Dado** una ficha cuyo «Otras cosas» es su dorso, **cuando** se toca Alt + ., **entonces**
+  la ficha se da vuelta y muestra sus acciones con la primera marcada; **cuando** se toca Esc, vuelve
+  a mostrar el frente y la marca queda donde estaba.
+- **E89** **Dado** una pantalla con una acción principal sin letra que su capítulo pone a la vista
+  (como «Nuevo rol» en Roles), **cuando** se la mira, **entonces** se ve como botón, sin letra
+  con Alt apretado y menos destacado que la acción principal; **y cuando** se la toca o se la elige en
+  «Otras cosas», hace lo mismo.
+
+### Los textos
+
+- **E18** **Dado** un mismo campo que no se explica solo, **cuando** se lo ve en la computadora y en
+  el celular, **entonces** en los dos se ve el texto corto y, al lado, su ayuda «?», sin letra
+  fija; al abrirla, dice el texto largo, igual en los dos.
+- **E62** **Dado** una pantalla cuyo contenido se explica solo, **cuando** se la mira, **entonces**
+  no lleva ayuda ni texto que explique.
+- **E19** **Dado** la computadora con la ventana angosta, **cuando** el ancho baja del corte de la
+  disposición, **entonces** a la vista siguen los textos cortos y las ayudas dicen lo mismo que con
+  la ventana ancha.
+- **E67** **Dado** algo que una regla obliga a mostrar siempre (un aviso, un error, un bloqueo con su
+  motivo), **cuando** se mira la pantalla, **entonces** se ve sin tocar nada, en pocas palabras, y
+  el detalle, si lo tiene, está en su ayuda.
+- **E78** **Dado** una lista vacía, **cuando** se la mira, **entonces** se ven su título y la acción que
+  la llena, y la explicación está en su «?», no a la vista.
+- **E79** **Dado** una pantalla con filtros con número («Atrasados 2», «Esperan mercadería 0»),
+  **cuando** se la mira, **entonces** se ve solo «Atrasados 2»; **y dado** «Atrasados» elegido,
+  **cuando** queda en 0, **entonces** se sigue viendo hasta que se lo suelte.
+
+### La conexión
+
+- **E20** **Dado** que el servidor contesta, **cuando** no hay nada por enviar, **entonces** en el
+  menú de la computadora se ve solo la luz, sin la tarjeta; al tocarla, la tarjeta dice «En línea ·
+  todo enviado», con el indicador del vínculo; en el celular la luz no se ve, y en su lugar está el
+  indicador del vínculo.
+- **E68** **Dado** la computadora con la tarjeta de la conexión cerrada, **cuando** se corta la red y
+  queda algo por enviar, **entonces** la tarjeta aparece sola en el menú con «Sin conexión · N por
+  enviar»; **cuando** vuelve la conexión y se envía todo, **entonces** se cierra y queda solo la luz.
+- **E80** **Dado** la tarjeta abierta sola con «Sin conexión · 2 por enviar», **cuando** se la cierra a
+  mano, **entonces** queda cerrada mientras siga sin conexión, aunque se sume algo por enviar;
+  **cuando** vuelve la conexión y pasa a «Enviando…», **entonces** se abre sola de nuevo.
+- **E21** **Dado** que el navegador avisa que se cortó la red, **cuando** se mira la luz, **entonces**
+  dice «Sin conexión» y cuántas cosas hay por enviar.
+- **E22** **Dado** cosas por enviar, **cuando** se toca la luz, **entonces** muestra cada una: qué es,
+  de cuándo y quién la hizo.
+- **E22b** **Dado** algo sin mandar desde hace más horas que las que fija Administración, **cuando**
+  se mira la luz, **entonces** está en rojo y dice que hay que buscar internet; se puede seguir
+  trabajando (08 · R10.3).
+- **E23** **Dado** la aplicación abierta sin usarse, **cuando** pasa cualquier tiempo, **entonces** no
+  hace ningún pedido al servidor. Las excepciones, con lo que gasta cada una de los datos del
+  celular, están anotadas aparte (las mantiene el diseño técnico); hoy, la entrada a la vista, que
+  renueva lo que necesita para entrar con Google (01 · R2.1), y la computadora, que espera su
+  código.
+- **E24** **Dado** un dispositivo sin trabajo sin conexión, **cuando** se corta la conexión,
+  **entonces** la pantalla se pone gris, dice «Sin conexión», lo que ya estaba se sigue leyendo y
+  solo deja salir y mandar un aviso, que queda guardado hasta que vuelve la conexión.
+- **E25** **Dado** un dispositivo con trabajo sin conexión, **cuando** se corta la conexión,
+  **entonces** lo que la aplicación deja hacer sin conexión sigue andando y lo demás se pone gris.
+- **E26** **Dado** la pantalla gris por falta de conexión, **cuando** vuelve la conexión, **entonces**
+  vuelve a andar sola, sin recargar y sin perder lo que había.
+
+### La versión nueva
+
+- **E27** **Dado** una versión nueva publicada, **cuando** la aplicación se abre y el servidor lo dice,
+  **entonces** se actualiza sola antes de que se use.
+- **E28** **Dado** la aplicación en uso, **cuando** el servidor dice que hay una versión nueva,
+  **entonces** aparece «Hay una versión nueva» con «Actualizar» y una forma de cerrarlo, y la
+  aplicación no se recarga sola.
+- **E29** **Dado** el aviso de versión nueva, **cuando** se lo cierra, **entonces** desaparece y no
+  vuelve hasta la próxima vez que se abra la aplicación.
+- **E30** **Dado** el aviso, **cuando** se toca «Actualizar», **entonces** la aplicación se actualiza y
+  vuelve a la misma parte.
+- **E30b** **Dado** una versión nueva esperando y nada a medio hacer, **cuando** la aplicación pasa a
+  segundo plano, **entonces** se actualiza sola y, al volver, ya está en la versión nueva, en la
+  misma parte.
+- **E30c** **Dado** una versión nueva esperando y un formulario a medio llenar, **cuando** la aplicación
+  pasa a segundo plano, **entonces** no se actualiza.
+- **E31** **Dado** una versión que el servidor ya no entiende, **cuando** la aplicación le hace un
+  pedido, **entonces** se bloquea con «Hay que actualizar para seguir» y solo deja tocar
+  «Actualizar».
+
+### El manual
+
+- **E32** **Dado** la entrada, en la computadora o en el celular, **cuando** se toca «Ver el manual»,
+  **entonces** se abre el manual sin haber entrado.
+- **E33** **Dado** la aplicación, **cuando** se elige Más → Manual, **entonces** se abre el manual.
+- **E34** **Dado** el manual abierto en el celular, **cuando** se mira el selector, **entonces** está
+  elegido Celular, y todo lo que se ve es del celular; al elegir Computadora, todo cambia a lo de la
+  computadora.
+- **E35** **Dado** el índice, en el ambiente de pruebas o en producción, **cuando** se lo mira,
+  **entonces** están todos los capítulos en el orden elegido; los que no están escritos dicen
+  «pronto» y no se abren.
+- **E36** **Dado** el buscador, **cuando** se escribe «huella», **entonces** muestra lo encontrado del
+  dispositivo elegido, con su capítulo, y al elegir un resultado lleva a esa parte.
+- **E37** **Dado** el manual abierto desde la aplicación, **cuando** se toca «Volver», **entonces**
+  vuelve a la aplicación, donde estaba; abierto desde la entrada, vuelve a la entrada.
+- **E38** **Dado** un clip en un capítulo, **cuando** se abre el capítulo, **entonces** el clip está
+  quieto y sin sonido hasta que se lo pide.
+- **E39** **Dado** un dispositivo con trabajo sin conexión, **cuando** se mira qué guardó, **entonces**
+  nada del manual ocupa lugar.
+
+### Las esperas y las búsquedas
+
+- **E40** **Dado** algo que responde en 100 ms, **cuando** se lo toca, **entonces** no aparece ninguna
+  espera.
+- **E41** **Dado** algo que tarda 1 segundo, **cuando** se lo toca, **entonces** pasados 300 ms aparece
+  la marca de espera y no se lo puede tocar de nuevo hasta que termina.
+- **E42** **Dado** algo que tarda 5 segundos, **cuando** se lo toca, **entonces** pasado 1 segundo
+  se ve qué está haciendo y su avance.
+- **E56** **Dado** una entrada con la huella que tardó más de 1 segundo, **cuando** se llega al
+  marco, **entonces** no aparece el avance ni «Listo».
+- **E43** **Dado** una búsqueda, **cuando** se tipea «mapa» de corrido, **entonces** se busca una sola
+  vez, 150 ms después de la última letra.
+- **E44** **Dado** una búsqueda en curso, **cuando** se sigue tipeando, **entonces** la búsqueda
+  anterior se deja sin efecto y se muestra solo el resultado de la última.
+
+### Los formatos
+
+- **E45** **Dado** un importe de 45500 en pesos, **cuando** se lo muestra, **entonces** dice
+  «$ 45.500», con los decimales que fija la aplicación para ese importe.
+- **E46** **Dado** una cantidad de 1,5 en una unidad que la aplicación abrevia «kg», **cuando** se la
+  muestra, **entonces** dice «1,5 kg», igual en todas las pantallas.
+- **E47** **Dado** dos personas, una con formato de 24 horas y otra con a. m./p. m., **cuando** miran
+  la misma acción en Quién hizo qué, **entonces** las dos ven la misma hora del negocio, cada una en su formato, y
+  «hoy» es el mismo día para las dos.
+- **E48** **Dado** un número calculado, **cuando** se lo mira, **entonces** se puede ver cómo se
+  calculó desde la misma pantalla.
+- **E66** **Dado** un dato del 9 de diciembre de 2026, **cuando** se lo mira en su ficha, en la
+  planilla que se baja o impresa, **entonces** la fecha dice «09/12/2026», sea cual sea el formato
+  de la hora que eligió la persona.
+- **E87** **Dado** hoy 9 de diciembre de 2026 y una lista con renglones de hoy, de ayer y del 7 de
+  diciembre, **cuando** se la mira, **entonces** las fechas dicen «hoy», «ayer» y «07/12»; una del 28 de noviembre de 2025
+  dice «28/11/25».
+
+### Si algo falla
+
+- **E49** **Dado** un error que la persona no puede resolver, **cuando** pasa, **entonces** se muestra
+  «Algo salió mal», con qué hacer para seguir y un botón para avisarlo.
+- **E50** **Dado** «Algo salió mal», **cuando** se toca «Avisar y seguir», **entonces** el aviso
+  queda en Mejoras y errores como «Algo anda mal», de quien lo tocó, con el código, la captura
+  tapada y los últimos pasos, sin haber escrito nada (09 · R2.9), y la persona vuelve a lo que estaba
+  haciendo.
+- **E50b** **Dado** un aviso de «Algo salió mal» guardado sin mandar, **cuando** se toca «Salir» y
+  después entra otra persona en ese dispositivo, **entonces** el aviso sigue guardado, la otra
+  persona no lo ve ni lo manda, y sale cuando vuelve a entrar quien lo hizo.
+
+### El ambiente de pruebas
+
+- **E51** **Dado** el ambiente de pruebas, **cuando** se abre cualquier pantalla, **entonces** se ven
+  la cinta de obra amarilla y negra fija y el cartel «Ambiente de prueba · nada de esto es real».
+- **E52** **Dado** producción, **cuando** se abre cualquier pantalla, **entonces** no hay cinta ni
+  cartel.
+
+### El modo claro y el modo oscuro, y las paletas
+
+- **E69** **Dado** un dispositivo con el sistema en oscuro y en el que nunca se tocó el sol y la luna,
+  **cuando** se abre la aplicación, en la entrada o ya adentro, **entonces** está en modo oscuro; con
+  el sistema en claro, en modo claro.
+- **E70** **Dado** la computadora en modo claro, con un formulario a medio llenar, **cuando** se toca el
+  sol y la luna del menú lateral, **entonces** la pantalla pasa al modo oscuro con un fundido, sin
+  recargar, el formulario sigue igual y no se pide nada al servidor.
+- **E71** **Dado** cualquier pantalla, **cuando** se la mira, **entonces** el sol y la luna está a la
+  vista: en la computadora, en el menú lateral, también minimizado; en el celular, en la cabecera; en
+  la entrada, en un rincón.
+- **E72** **Dado** un dispositivo con el sistema en oscuro en el que se eligió el modo claro,
+  **cuando** se cierra la aplicación y se la vuelve a abrir, **entonces** arranca en claro; **y
+  cuando** la persona sale y entra otra en ese dispositivo, sigue en claro, también en la entrada.
+- **E73** **Dado** la computadora y el celular vinculados, en espejo y los dos en claro, **cuando** se
+  pasa la computadora a oscuro, **entonces** el celular sigue en claro.
+- **E74** **Dado** las animaciones apagadas, o el sistema pidiendo no animar, **cuando** se toca el sol
+  y la luna, **entonces** el modo cambia en el acto, sin fundido.
+- **E75** **Dado** una pantalla con los colores con significado de la aplicación, un aviso urgente, un
+  error y la acción principal, **cuando** se pasa al modo oscuro, **entonces** cada color con
+  significado, cada señal y la acción principal se reconocen como en claro y se distinguen entre sí,
+  y todos los textos se leen.
+- **E76** **Dado** el ambiente de pruebas en modo oscuro, **cuando** se abre cualquier pantalla,
+  **entonces** la cinta de obra y el cartel son iguales que en claro.
+- **E77** **Dado** una ventana privada, **cuando** se toca el sol y la luna, **entonces** el modo
+  cambia y vale mientras la aplicación siga abierta, sin ningún error.
+- **E81** **Dado** cualquier pantalla de la computadora, **cuando** se toca Alt O, **entonces** cambia el
+  modo, como al tocar el sol y la luna; **y cuando** se mantiene apretado Alt, **entonces** el sol y
+  la luna muestra la O, las ayudas «?» no muestran ninguna letra y no hay ninguna fila de teclas
+  al pie de la pantalla.
+- **E82** **Dado** un dispositivo con el sistema en oscuro en el que se eligió el modo claro, **cuando**
+  se toca «Volver a como viene» en Configuración, **entonces** pasa a oscuro y desde ahí sigue lo que
+  diga el sistema.
+- **E83** **Dado** la aplicación en modo oscuro, **cuando** se imprime algo, **entonces** sale en
+  claro.
+- **E84** **Dado** Acero en modo claro, **cuando** se toca el sol y la luna, **entonces** pasa a Acero
+  en oscuro; **y cuando** se elige Bosque en Configuración, **entonces** sigue en oscuro, ahora en
+  Bosque; **y cuando** se cierra la aplicación y se la vuelve a abrir, sigue en Bosque oscuro.
+- **E85** **Dado** una pantalla con los colores con significado de la aplicación, un aviso urgente, un
+  error, algo que salió bien y la acción principal, **cuando** se la mira con cada paleta, en claro y
+  en oscuro, **entonces** cada color con significado se distingue de los otros y de la acción, cada
+  señal se lee como tal y todo texto tiene un contraste de 4,5:1 o más.
+- **E86** **Dado** una paleta que no es la de arranque, en modo oscuro, **cuando** se imprime algo,
+  **entonces** sale en claro y con los mismos colores neutros que con la de arranque.
+
+### Seguridad
+
+- **E53** **Dado** el manual abierto sin haber entrado, **cuando** se lo recorre entero, **entonces**
+  no muestra ningún dato del negocio.
+- **E54** **Dado** el aviso de «Algo salió mal», **cuando** se lo manda, **entonces** lleva la captura
+  y los últimos pasos, y no lleva la sesión de la persona ni nada de lo privado de la aplicación: en la
+  captura está tapado.
+- **E55** **Dado** cualquier pantalla, **cuando** la aplicación pide algo al servidor, **entonces** lo
+  hace por HTTPS, a la misma dirección de la que se bajó la aplicación.
+
+### El núcleo y las extensiones
+
+- **E91** **Dado** una extensión sin instalar que suma una pestaña a una parte, **cuando** se abre esa parte, **entonces** están las demás pestañas, en su orden, sin esa y sin «Pronto».
+- **E93** **Dado** «Mejoras y errores» sin instalar, **cuando** algo sale mal, **entonces** se ve qué pasó, el código y la hora con «Seguir», sin «Avisar y seguir»; el error llega como un error sin aviso, sin decir quién fue, y el menú de la persona no tiene «Avisar».
+- **E94** **Dado** «Mejoras y errores» sin instalar y tres errores sin aviso guardados, **cuando** se instala, **entonces** los tres están en «Errores sin aviso».
+- **E95** **Dado** «Sin conexión» sin instalar y un formulario a medio llenar en la computadora, **cuando** se corta internet, **entonces** se ve gris con «Sin conexión», el formulario sigue en la pantalla y no se guarda nada en el dispositivo; al volver la conexión se sigue con el mismo formulario.
+- **E96** **Dado** una persona sin «Instalar extensiones», **cuando** abre Más, **entonces** ve «Extensiones», sin número de pedidos.
+- **E97** **Dado** el celular abierto en una parte, **cuando** alguien instala desde la computadora una extensión que le suma una pestaña, **entonces** con el próximo pedido del celular aparece la pestaña, sin recargar.
