@@ -72,17 +72,23 @@ la tienda (07). Cada aplicación suma las suyas (07 · R7.2, «Las extensiones d
   rubro y con sus puntos «Lo que pone la aplicación»; qué necesita internet; la constitución, el
   glosario, la arquitectura, los ADR (001 a 022) y el lenguaje visual. La primera aplicación quedó con lo suyo y
   nombra las reglas de Zócalo.
+- [ ] T007 [agente] El diseño técnico de la separación, con sus revisiones de diseño y de seguridad,
+  que aprueba Carlos: qué va en el paquete y qué queda en cada aplicación, el kit visual dentro del
+  paquete (ADR-022), la aplicación de ejemplo, cómo se publica y qué controles corren. T002 y T004
+  dependen de esta.
 - [ ] T002 [agente] Mudar el kit visual y las maquetas genéricas desde `docs/design/` de la primera aplicación (el
   kit de la versión 1.5, sus muestrarios, sus notas de diseño y las maquetas de las pantallas de los
-  capítulos de Zócalo), con el logo y los colores de ejemplo en un lugar marcado. Después de que
-  termine el diseñador que hoy trabaja en esa carpeta.
-- [ ] T003 [agente] Mudar el diseño técnico de los módulos genéricos (`docs/technical/modules/` de
-  la primera aplicación, con sus revisiones), los pedidos que la aplicación hace sola (`mobile-data.md`) y la
-  revisión de la separación de la vista. Con la etapa 3.
+  capítulos de Zócalo), con el logo y los colores de ejemplo en un lugar marcado. El kit viaja en el
+  paquete (ADR-022). Depende de T007.
+- [ ] T003 [agente] El diseño técnico de los módulos genéricos: se rehace sin palabras de un rubro, con
+  el de cada módulo (etapa 3), tomando el de la primera aplicación (`docs/technical/modules/`, con sus
+  revisiones, los pedidos que la aplicación hace sola, `mobile-data.md`, y la revisión de la separación
+  de la vista). No se muda tal cual.
 - [ ] T004 [agente] Mudar el código (etapa 3, primera entrega): la plataforma del servidor y de la
   aplicación, las piezas de la vista, los módulos de los capítulos 00 a 13, las capas enchufables
   (`packages/`) y los controles de `pnpm check`, con una aplicación de prueba mínima que llena cada
-  punto con nombre. La primera aplicación pasa a usar el paquete sin cambiar lo que hace. Depende de T005.
+  punto con nombre. La primera aplicación pasa a usar el paquete sin cambiar lo que hace. Depende de T005
+  y T007.
 - [x] T005 [carlos] Decidir dónde se publica el paquete de Zócalo y cómo se prueba un cambio en Zócalo
   y en una aplicación a la vez: en el registro de paquetes de GitHub, público, y con los dos
   repositorios en un mismo espacio de trabajo (ADR-022).
