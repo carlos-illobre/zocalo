@@ -4,7 +4,7 @@ Donde se ven las extensiones de la aplicación y se bajan e instalan, o se desin
 negocio, para todo el negocio o solo para quien la instala. Reglas
 completas en [rules.md](rules.md); las pantallas, en [screens.md](screens.md).
 
-**Estado:** reglas aprobadas; falta su maqueta 1.5 (etapa 2).
+**Estado:** reglas y maqueta 1.5 aprobadas.
 
 **Lo que pone la aplicación:** sus extensiones («Las extensiones de la aplicación») y lo que cada
 una considera en curso para no desinstalarse («Lo que está en curso»).
@@ -48,6 +48,4 @@ una considera en curso para no desinstalarse («Lo que está en curso»).
 
 ## Lo que falta decidir
 
-- **Quién opera el catálogo de extensiones y firma las de Zócalo.** Hoy dice «quien publica la
-  aplicación» (R7.1): cada aplicación tiene su catálogo, con las de Zócalo adentro. La otra opción es
-  un catálogo central de Zócalo para sus extensiones genéricas. Falta que Carlos lo decida.
+Nada.

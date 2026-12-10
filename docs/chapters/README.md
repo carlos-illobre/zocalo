@@ -22,11 +22,11 @@ aplicación»).
 | 04 · Configuración del dispositivo ([`04-device-settings`](04-device-settings/summary.md)) | Lo que cada persona elige para sí misma, y lo suyo | Núcleo simplificado; «Configuración completa» | Etapa a programada y probada; etapa b aprobada |
 | 05 · Quién hizo qué ([`05-audit-log`](05-audit-log/summary.md)) | El registro de cada acción y cómo se consulta | Núcleo | Programado |
 | 06 · Administración ([`06-administration`](06-administration/summary.md)) | Lo que un Administrador fija para todos, y las anomalías | Núcleo simplificado; «Administración completa» | Programado |
-| 07 · Tienda de extensiones ([`07-extension-store`](07-extension-store/summary.md)) | Ver las extensiones e instalarlas o desinstalarlas | Núcleo | Reglas aprobadas; falta su maqueta |
+| 07 · Tienda de extensiones ([`07-extension-store`](07-extension-store/summary.md)) | Ver las extensiones e instalarlas o desinstalarlas | Núcleo | Reglas y maqueta 1.5 aprobadas |
 | 08 · Sin conexión ([`08-offline`](08-offline/summary.md)) | Entrar y trabajar sin internet, y lo que el servidor revisa al volver | «Sin conexión» | Etapa a programada; etapa b aprobada |
 | 09 · Mejoras y errores ([`09-tickets`](09-tickets/summary.md)) | Avisar de un error o pedir una mejora | «Mejoras y errores» | Aprobado |
 | 10 · La IA ([`10-ai`](10-ai/summary.md)) | La clave, los modelos, el tope y los interruptores de la IA | «IA» | Aprobado y programado |
-| 11 · Conectar una IA ([`11-mcp`](11-mcp/summary.md)) | Una IA de afuera usa la aplicación por MCP, como la persona que la conectó | «Conectar una IA» | Reglas aprobadas; falta su maqueta |
+| 11 · Conectar una IA ([`11-mcp`](11-mcp/summary.md)) | Una IA de afuera usa la aplicación por MCP, como la persona que la conectó | «Conectar una IA» | Reglas y maqueta 1.5 aprobadas |
 | 12 · Procesos ([`12-processes`](12-processes/summary.md)) | Los procesos del negocio, dibujados | «Procesos» | Aprobado |
 
 Qué es del núcleo y qué es una extensión, por capítulo: la sección «El núcleo y las extensiones» de

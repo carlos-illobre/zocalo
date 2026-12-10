@@ -4,7 +4,7 @@ Una IA de afuera, la de la persona, se conecta a la aplicación por MCP (el prot
 una IA use las funciones de otro sistema) y hace lo que la persona le pide. Reglas completas en
 [rules.md](rules.md); las pantallas, en [screens.md](screens.md).
 
-**Estado:** reglas aprobadas; falta su maqueta 1.5 (etapa 2).
+**Estado:** reglas y maqueta 1.5 aprobadas.
 
 **Lo que pone la aplicación:** sus funciones para una IA conectada, qué datos no salen nunca y qué
 textos son de afuera («Las funciones para una IA conectada»).

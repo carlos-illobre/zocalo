@@ -35,11 +35,11 @@ El mismo nombre se usa en el capítulo (`docs/chapters/NN-<module>/`), en el dis
 | 04 | `device-settings` | **a.** Las preferencias del dispositivo. **b.** Lo mío: mis celulares, mis sesiones, el nombre del dispositivo | a: 01, 08a; b: 04a, 02b | a y b hechas |
 | 05 | `audit-log` | Quién hizo qué: guardarlo y consultarlo | 01 | Hecho |
 | 06 | `administration` | **a.** Los ajustes para todos. **b.** Las anomalías | a: 02b, 05; b: 06a | a y b hechas |
-| 07 | `extension-store` | La tienda de extensiones: verlas, instalarlas, desinstalarlas y pedirlas | 02b, 06a | Reglas aprobadas; falta su maqueta |
+| 07 | `extension-store` | La tienda de extensiones: verlas, instalarlas, desinstalarlas y pedirlas | 02b, 06a | Reglas y maqueta 1.5 aprobadas |
 | 08 | `offline` | **a.** Entrar sin conexión con la huella. **b.** Trabajar sin conexión en lo que declare la aplicación | a: 01; b: lo que declare la aplicación | a: hecha; b: reglas aprobadas |
 | 09 | `tickets` | Avisar de un error o pedir una mejora | 01 | Reglas aprobadas |
 | 10 | `ai` | La clave, los interruptores, el tope del gasto y el chat con la IA, para los usos que ponga la aplicación | 06a, 07 | Reglas aprobadas |
-| 11 | `mcp` | Conectar una IA de afuera por MCP, que usa las funciones de la aplicación como la persona que la conectó | 07, 02b, 05 | Reglas aprobadas; falta su maqueta |
+| 11 | `mcp` | Conectar una IA de afuera por MCP, que usa las funciones de la aplicación como la persona que la conectó | 07, 02b, 05 | Reglas y maqueta 1.5 aprobadas |
 | 12 | `processes` | Los procesos del negocio, dibujados | 02b | Reglas aprobadas |
 
 ## El núcleo y las extensiones

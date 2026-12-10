@@ -61,6 +61,4 @@ pantalla IA llega con la extensión «IA» (R23).
 
 ## Lo que falta decidir
 
-- **«Administración completa» no está en la lista de extensiones de Zócalo** de su ADR (ADR-022), que
-  sí nombra «Configuración completa» y «Usuarios completo». Acá se la trata como extensión de Zócalo,
-  a la que cada aplicación le suma sus ajustes. Falta que Carlos lo confirme.
+Nada.
