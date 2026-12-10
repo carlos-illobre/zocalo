@@ -9,4 +9,4 @@ Las maquetas están hechas en la versión 1.5 y aprobadas (dónde están, en el 
 | 3 | Desinstalar | Confirmar, viendo qué deja de verse y que los datos se guardan (R4.1) | Hecha en la 1.5 (`extension-store`) |
 | 4 | Borrar los datos de una extensión | Confirmar, viendo qué se borra, que no se recupera y que Quién hizo qué se conserva (R4.6) | Hecha en la 1.5 (`extension-store`) |
 | 5 | Reiniciando | En las otras pantallas abiertas, «Reconectando…» unos segundos mientras el servidor se reinicia por una instalación (R3.6) | Hecha en la 1.5 (en el kit, el aviso del marco) |
-| 6 | Ya no está instalada | En una pantalla de una extensión que otro desinstaló, «Ya no está instalada» y, a los 5 segundos, la primera opción del menú, como al perder un permiso (R4.4; 02 · R7.7) | Por hacer (etapa 2) |
+| 6 | Ya no está instalada | En una pantalla de una extensión que otro desinstaló, «Ya no está instalada» y, a los 5 segundos, la primera opción del menú, como al perder un permiso (R4.4; 02 · R7.7) | Hecha en la 1.5 (en el kit, el aviso del marco) |

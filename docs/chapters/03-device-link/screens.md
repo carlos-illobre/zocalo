@@ -2,14 +2,14 @@
 
 | # | Pantalla | Qué se tiene que poder hacer | Maqueta |
 |---|---|---|---|
-| 1 | El indicador del vínculo y su detalle | Saber siempre si el celular y la computadora trabajan juntos y cómo se hablan; desde el detalle, vincular, leer el código, desconectar, reconectar, probar la conexión directa y desvincular (R4, R5) | **Versión 1.5**, en su kit: el marco de cualquier pantalla (computadora, celular). De consulta, la maqueta anterior y lo que Carlos pidió de ella: `mockups/device-link-indicator/final/`, la variante 1 del director («La ficha») con la tira del día de la variante 2. En la computadora, la ficha de 620 px entra sin desplazarse en 1366×657; el aviso «No se pudo» reemplaza la frase de «Por el servidor». El tramo gris de la tira se llama «Separados» y Desvincular va con Alt X (excepción a la letra de la palabra, porque las libres ya las usa el marco). En el celular, después de reemplazar el vínculo al entrar con el celular, la tostada «Ahora este celular está vinculado a Chrome en Windows» con «Desvincular», que dura 6 s (R1.5) |
+| 1 | El indicador del vínculo y su detalle | Saber siempre si el celular y la computadora trabajan juntos y cómo se hablan; desde el detalle, vincular, leer el código, desconectar, reconectar, probar la conexión directa y desvincular (R4, R5) | **Versión 1.5**, en su kit: el marco de cualquier pantalla (computadora, celular). De consulta, la maqueta anterior y lo que Carlos pidió de ella: `mockups/device-link-indicator/final/`, la variante 1 del director («La ficha») con la tira del día de la variante 2. En la computadora, la ficha de 620 px entra sin desplazarse en 1366×657; el aviso «No se pudo» reemplaza la frase de «Por el servidor». El tramo gris de la tira se llama «Separados» y, con «Atajos de teclado», Desvincular va con Alt X (excepción a la letra de la palabra, porque las libres ya las usa el marco). En el celular, después de reemplazar el vínculo al entrar con el celular, la tostada «Ahora este celular está vinculado a Chrome en Windows» con «Desvincular», que dura 6 s (R1.5) |
 | 2 | El lector de códigos | Leer el código de un artículo con la cámara del celular, o tipearlo, para la pantalla que lo pide; en la computadora, pedírselo al celular vinculado (R9) | **Versión 1.5**, en su kit (computadora, celular) |
 | 3 | La foto para la computadora | Sacar con el celular, o elegir de su galería, la foto que pide la computadora, y que llegue a la pantalla que la pidió (R10) | **Versión 1.5**, en su kit (el lector) y en la pantalla que la pide (computadora, celular) |
 
 ## 2. El lector de códigos
 
 Se abre encima de la pantalla que lo pide, con «Escanear» (en la computadora, con «Atajos de teclado», también Alt + E), y se
-cierra solo al leer uno; en las pantallas que leen de corrido queda abierto y lee uno tras otro (R9.2). Por su funcionalidad; cómo se ve, cuando se haga la interfaz.
+cierra solo al leer uno; en las pantallas que leen de corrido queda abierto y lee uno tras otro (R9.2). Cómo se ve, en la versión 1.5 (su kit).
 
 **Muestra, en el celular:**
 
@@ -37,8 +37,8 @@ dos (R9.5, R9.6).
 ## 3. La foto para la computadora
 
 Se abre encima de la pantalla que la pide, en los dos, cuando la computadora pide una foto (por ejemplo,
-«Sacar con el celular»), y se cierra sola al llegar la foto (R10.3). Por su funcionalidad;
-cómo se ve, cuando se haga la interfaz.
+«Sacar con el celular»), y se cierra sola al llegar la foto (R10.3). Cómo se ve, en la
+versión 1.5 (su kit y la pantalla que la pide).
 
 **Muestra, en el celular:**
 
