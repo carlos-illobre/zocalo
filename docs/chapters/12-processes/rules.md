@@ -109,12 +109,13 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
   pierde de la pantalla.
 - **R4.4** **«Deshacer» y «Rehacer»** valen para todos los cambios hechos desde que se abrió el
   editor, de a uno.
-- **R4.5** **En la computadora todo se hace con el teclado** (constitución, II): las flechas
-  recorren el dibujo siguiendo sus flechas, Enter cambia lo elegido, las acciones principales
-  tienen su letra fija y las demás están en «Otras cosas» de lo elegido o de la pantalla (00 · R2.8,
-  R2.14). Las letras fijas son Alt + P (agregar un paso), Alt + D (agregar una decisión), Alt + B
-  (borrar lo elegido) y Alt + U (publicar). En el celular, todo se hace tocando una caja y eligiendo qué hacer, con una mano; no hace
-  falta arrastrar nada.
+- **R4.5** **Todo se hace tocando una caja y eligiendo qué hacer:** en la computadora con el mouse, y
+  en el celular con una mano; no hace falta arrastrar nada. Las acciones principales están a la vista
+  y las demás en «Otras cosas» de lo elegido o de la pantalla (00 · R2.14). **Con la extensión
+  «Atajos de teclado»** (13), en la computadora todo se hace además con el teclado: las flechas
+  recorren el dibujo siguiendo sus flechas, Enter cambia lo elegido y los atajos de arranque son
+  Alt + P (agregar un paso), Alt + D (agregar una decisión), Alt + B (borrar lo elegido) y Alt + U
+  (publicar) (13 · R3.1).
 - **R4.6** **Un dibujo que no entra en la pantalla** se puede achicar, agrandar y recorrer, en el
   editor y al mirarlo.
 - **R4.7** **Si dos personas dibujan el mismo borrador a la vez,** no se pisan sin saberlo: el
@@ -166,6 +167,9 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
   otro dibujo de un proceso del sistema, el que nadie tocó se actualiza solo; el que el negocio
   adaptó queda como está y ofrece «Ver el que trae la aplicación», para compararlo y, si se
   quiere, tomarlo como borrador.
+- **R6.5** **Cada proceso del sistema dice de qué extensión depende,** si depende de alguna (punto
+  «Los procesos que trae»). Sin esa extensión instalada no aparece, tampoco el que el negocio adaptó, y
+  vuelve como estaba al instalarla de nuevo (07 · R4.5).
 - **R6.4** **Hasta que existan,** Más → Procesos arranca vacía y dice qué hacer.
 
 ## 7. Quién hizo qué y Administración
@@ -189,6 +193,7 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
 
 - **R8.1** **Este capítulo es la extensión «Procesos»:** entera. Sin ella no está Más → Procesos.
 - **R8.2** **Desinstalarla:** no deja mientras haya un borrador sin publicar (07 · R4.3); los dibujos vuelven al instalarla de nuevo (07 · R4.5).
+- **R8.3** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -273,7 +278,7 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
   sigue con el mismo color.
 - **E49** **Dado** un dibujo con pasos de cinco roles distintos, **cuando** se lo mira, **entonces**
   cada rol tiene uno de los cinco colores (rojo, amarillo, verde, celeste y negro), sin repetirse.
-- **E50** **Dado** el editor en la computadora con un paso elegido, **cuando** se toca Alt + P,
+- **E50** **Dado** el editor en la computadora con un paso elegido y «Atajos de teclado», **cuando** se toca Alt + P,
   **entonces** se agrega un paso después de él; Alt + D agrega una decisión, Alt + B lo borra y
   Alt + U publica el borrador.
 - **E45** **Dado** los pasos A, B y C seguidos, **cuando** se mueve B «después», **entonces** B y C
@@ -316,6 +321,8 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
   con la aplicación».
 - **E40** **Dado** E39, **cuando** quien dibuja cambia uno de ellos, «A», y lo publica, **entonces** deja de
   decir «Viene con la aplicación».
+- **E53** **Dado** un proceso del sistema «C» que depende de una extensión, **cuando** la extensión no
+  está instalada, **entonces** «C» no aparece en Más → Procesos; **y cuando** se la instala, aparece.
 - **E41** **Dado** E40 y una versión nueva de la aplicación con otros dibujos de «A» y de «B», **cuando**
   llega, **entonces** «B», que nadie tocó, queda con el dibujo nuevo, y «A» queda como lo dejó el
   negocio, con «Ver el que trae la aplicación».

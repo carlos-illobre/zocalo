@@ -226,6 +226,7 @@ Avisar tiene que costar menos que contarlo de palabra: dos toques y una frase.
 
 - **R11.1** **Este capítulo es la extensión «Mejoras y errores»:** entera. Sin ella no está Más → Mejoras y errores ni «Avisar», y «Algo salió mal» manda el error como un error sin aviso (00 · R12.4).
 - **R11.2** **Al desinstalarla:** los avisos se conservan y vuelven al instalarla de nuevo (07 · R4.5); los errores sin aviso se siguen guardando.
+- **R11.3** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 

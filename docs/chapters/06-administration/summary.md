@@ -20,7 +20,7 @@ pantalla IA llega con la extensión «IA» (R23).
   la aplicación marca como del Superadministrador; agrupada por tema, primero los grupos de la
   aplicación y después el negocio, el acceso, sin conexión, y mejoras y errores y procesos; cada
   capítulo suma acá sus ajustes para todos; a la vista, cada ajuste con su rango corto, y la línea
-  que explica qué cambia, en su ayuda «?»; sin conexión, gris; en la computadora, Alt + G lleva a los
+  que explica qué cambia, en su ayuda «?»; sin conexión, gris; en la computadora, con «Atajos de teclado», Alt + G lleva a los
   grupos, cada grupo con su letra sola, sin Alt, ↑ ↓ para sus ajustes y ← → para sus opciones; en el
   celular, una página por grupo; las pantallas de Administración tienen un acceso directo de una a
   otra (R1).
@@ -35,7 +35,7 @@ pantalla IA llega con la extensión «IA» (R23).
   (R7).
 - **Las anomalías:** lo que el sistema encontró y alguien tiene que mirar, en Más → Administración →
   Anomalías, con el permiso «Revisar las anomalías»; abiertas, revisadas (con una nota opcional, en
-  una hoja corta con «Listo», Alt + M en la computadora) o cerradas solas; cuántas hay abiertas se ve
+  una hoja corta con «Listo», Alt + M en la computadora con «Atajos de teclado») o cerradas solas; cuántas hay abiertas se ve
   en el menú, en Más y en Administración (no es una opción de Más); cada capítulo suma las suyas, y la
   aplicación, las suyas; «Hecho sin conexión» no se marca revisada: cada cosa se acepta o se
   rechaza, nunca por quien la hizo, y no se deshace; una «hora no confirmada» posible es solo una

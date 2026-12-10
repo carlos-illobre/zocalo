@@ -26,6 +26,6 @@ con los dos vinculados; si solo uno tiene la opción, lo hecho se guarda en ese 
 **Estados de siempre:** la pantalla 10 necesita conexión (gris con «Reintentar», 06 · R9.6) y solo
 la ve quien tiene «Revisar las anomalías». Las demás existen justamente sin conexión.
 
-**Teclado (computadora):** en la pantalla 10, ↑ ↓ recorren las cosas del envío; dos letras fijas
+**Atajos de arranque (computadora, con «Atajos de teclado»):** en la pantalla 10, ↑ ↓ recorren las cosas del envío; dos letras fijas
 aceptan y rechazan la elegida; aceptar y rechazar el envío entero están a la vista en el envío, sin
-letra, y en «Otras cosas» del envío (00 · R2.14). Los avisos 8 y 9 se cierran con Enter o Esc (00 · R2.7).
+letra, y en «Otras cosas» del envío (00 · R2.14). Los avisos 8 y 9 se cierran con Enter o Esc (13 · R2.6).

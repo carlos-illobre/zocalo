@@ -6,8 +6,9 @@ completas en [rules.md](rules.md); las pantallas, en [screens.md](screens.md).
 
 **Estado:** reglas y maqueta 1.5 aprobadas.
 
-**Lo que pone la aplicación:** sus extensiones («Las extensiones de la aplicación») y lo que cada
-una considera en curso para no desinstalarse («Lo que está en curso»).
+**Lo que pone la aplicación:** sus extensiones («Las extensiones de la aplicación»), lo que cada
+una considera en curso para no desinstalarse («Lo que está en curso») y cómo llama a su negocio en
+los textos («Cómo se llama el negocio»).
 
 **Entrega:** núcleo: sin la tienda no se suma ninguna extensión.
 
@@ -19,7 +20,7 @@ una considera en curso para no desinstalarse («Lo que está en curso»).
 - **Dónde y quién:** Más → Extensiones, para todos; las «Para vos» las instala cualquiera, solo para
   sí; las «Para todo el negocio», con «Instalar extensiones» (Administrador y Superadministrador),
   y quien no lo tiene se la pide al administrador; celular y computadora; necesita conexión; cada
-  ambiente tiene las suyas (R1, R11, R12).
+  ambiente tiene las suyas; los textos nombran al negocio como lo llama la aplicación (R1, R11, R12).
 - **Qué se ve:** de cada extensión, ícono, nombre, descripción corta y larga, qué agrega, qué
   necesita, precio («Gratis»), si está instalada y capturas (R2).
 - **Instalar:** se baja del catálogo de extensiones de la aplicación, firmada, con «Descargando…» e «Instalando…», todo
@@ -33,7 +34,7 @@ una considera en curso para no desinstalarse («Lo que está en curso»).
   no se borra (R4). Dos a la vez: vale la primera (R5).
 - **Sin cada extensión:** el núcleo anda solo; lo que no está instalado no aparece, sin hueco ni
   «Pronto» (R6).
-- **Las extensiones:** las nueve de Zócalo más las de la aplicación, todas propias, en su catálogo y
+- **Las extensiones:** las diez de Zócalo más las de la aplicación, todas propias, en su catálogo y
   en tren con cada versión; una nueva, con «Nueva» 30 días arriba de la lista y un punto en Más →
   Extensiones hasta abrir la tienda; ninguna se instala sola, nunca; el servidor tiene solo lo instalado, que se pone al día con la versión y vuelve
   atrás junto con ella; al desinstalarla de todos, su código se borra; terceros y las que arme una

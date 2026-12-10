@@ -37,7 +37,7 @@ son privados («Lo privado») y qué permisos incluye «Ver quién hizo qué» (
   siempre abierto; la cinta, a pantalla completa, muestra el día como una grabación (una fila por
   persona, líneas de quién a quién, el cabezal, «Reproducir el día» y aislar a alguien; en el
   celular, las seis personas con más acciones y una columna «Otras N» que se abre), desde la
-  tira en la computadora (con el teclado, se abre en la acción más nueva) y desde «Ver el día» en el
+  tira en la computadora (con el teclado, si está «Atajos de teclado», se abre en la acción más nueva) y desde «Ver el día» en el
   celular (R4).
 - **La conexión:** necesita conexión; sin ella, gris (R5).
 - **Lo que no se hace:** exportar, buscar por texto, la vista propia y esconder partes (sección 6).

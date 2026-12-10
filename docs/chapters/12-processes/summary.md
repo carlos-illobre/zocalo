@@ -24,6 +24,7 @@ Reglas completas en [rules.md](rules.md).
 - **Los procesos del sistema,** los que trae la aplicación, se dibujan al final,
   con el manual, cuando las reglas ya no cambian, y vienen cargados en el editor para adaptarlos.
 - **Un proceso del sistema que el negocio adaptó** no lo pisa una versión nueva de la aplicación.
+- **Un proceso del sistema que depende de una extensión** no aparece sin ella (R6.5).
 - **Si dos personas dibujan el mismo borrador,** el cambio de la segunda no se guarda.
 - **Topes,** que fija Administración (06): 50 procesos y 60 pasos por dibujo, de arranque.
 - **El editor:** mover un paso «antes» o «después» lo cambia con el de al lado, sin tocar las
@@ -31,8 +32,8 @@ Reglas completas en [rules.md](rules.md).
   qué respuesta?».
 - **Necesita conexión.** Sin ella, se ve gris lo último que se vio, con su fecha, y se puede bajar y
   reintentar: una excepción a la pantalla común de sin conexión.
-- **El editor en la computadora:** Alt + P agrega un paso, Alt + D una decisión, Alt + B borra y
-  Alt + U publica.
+- **El editor en la computadora:** con el mouse; con «Atajos de teclado», Alt + P agrega un paso,
+  Alt + D una decisión, Alt + B borra y Alt + U publica.
 
 ## Lo que falta decidir
 

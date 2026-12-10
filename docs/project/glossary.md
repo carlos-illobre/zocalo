@@ -16,6 +16,7 @@ En el código se escriben en `camelCase` (variables, funciones), `PascalCase` (t
 | Zócalo | La base sobre la que se arma una aplicación de gestión: lo que no depende del rubro | `zocalo` |
 | La aplicación | Lo que se arma sobre Zócalo para un rubro, con sus capítulos, su marca y sus extensiones | `app` |
 | El negocio | Quien usa una instalación de la aplicación: un local, una empresa, un estudio | `business` |
+| Datos del negocio | Lo que el negocio guarda en la aplicación: lo que cargan y hacen las personas. No se muestra sin haber entrado y solo queda en un dispositivo como dicen las reglas | `businessData` |
 | Lo que pone la aplicación | Un punto con nombre de un capítulo de Zócalo donde la aplicación suma lo suyo (la lista, en los capítulos) | `hook` |
 
 ## La aplicación
@@ -28,6 +29,8 @@ En el código se escriben en `camelCase` (variables, funciones), `PascalCase` (t
 | Pronto | La marca de lo que todavía no existe, en el ambiente de pruebas | `comingSoon` |
 | Minimizar el menú | Dejarlo con solo sus íconos, en la computadora | `collapse` |
 | Luz de conexión | Lo que dice si hay conexión y si queda algo por enviar | `connectionLight` |
+| Ojo (ocultar los importes) | El botón de la barra de arriba que oculta los importes sensibles en todas las pantallas, y los vuelve a mostrar | `amountsToggle` (oculto: `amountsHidden`) |
+| Importe sensible | Un importe que el ojo oculta como «$ ••••»; los marca la aplicación | `sensitiveAmount` |
 | Sin mandar / lo pendiente | Lo que queda guardado en el dispositivo por enviar | `unsent` |
 | Tarjeta de la persona / menú de la persona | Quién entró, con sus roles, «Avisar» y «Salir» | `personCard` |
 | Mejoras y errores | Donde se mandan y se ven los avisos | `tickets` |
@@ -160,6 +163,14 @@ En el código se escriben en `camelCase` (variables, funciones), `PascalCase` (t
 | Herramienta (de la IA) | Cada función de la aplicación que una IA conectada puede usar | `mcpTool` |
 | Vía IA | La marca en Quién hizo qué de lo que hizo una IA por una persona | `viaAi` |
 | Confirmación (de la IA) | El sí de la persona, antes de que se haga algo que pidió la IA y que cambia algo | `aiConfirmation` |
+| Lo que pide la IA | La lista de pedidos de una IA conectada que esperan la confirmación de la persona, con lo que cambia cada uno | `aiRequests` |
+| Atajos de teclado | La extensión «Para vos» que suma la navegación con las flechas, las letras con Alt y las teclas de cada pantalla, en la computadora | `keyboardShortcuts` |
+| Atajo | La tecla, o la combinación de teclas, que hace lo mismo que un botón | `shortcut` |
+| Atajos de arranque | Los atajos con los que viene la aplicación, antes de que la persona los cambie | `defaultShortcuts` |
+| Mapa de atajos | La lista de todos los atajos de la persona, en Configuración, que se puede imprimir | `shortcutMap` |
+| Marca (del teclado) | El foco que se mueve con las flechas, distinto del cursor de Tab y del mouse | `focusMark` |
+| Cambiarlas de lugar | Darle a una acción la tecla de otra, y a la otra la de la primera | `swapShortcuts` |
+| Volver a como viene | Dejar un atajo, o todos, como los de arranque | `resetShortcuts` |
 
 ## Auditoría, mejoras y procesos
 

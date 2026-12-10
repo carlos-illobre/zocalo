@@ -35,8 +35,8 @@ campo o por qué algo está ahí va en la ayuda «?», al lado de lo que explica
 fijo debajo. Lo que una regla obliga a mostrar siempre (un aviso, un error, un estado, un bloqueo y
 su motivo) se ve sin tocar nada, en una línea, y su porqué va en su «?». Una lista vacía muestra su
 título y la acción; el pie de una lista dice solo cuántas hay, chico y apagado. «opcional» no se
-escribe: el error de lo obligatorio lo dice. Las teclas se ven con Alt y en la ayuda, nunca en una
-fila fija al pie (00 · R2.8, R2.9).
+escribe: el error de lo obligatorio lo dice. Con «Atajos de teclado», las teclas se ven con Alt y en la ayuda, nunca en una
+fila fija al pie (13 · R3.1, R3.2).
 
 ## Nombres
 
@@ -108,8 +108,8 @@ Reglas:
   campos violeta hondo, el violeta más claro para que se lea. Sobre lo oscuro la sombra casi no se
   ve: separan el borde y la tarjeta más clara que el fondo.
 - **El botón del sol y la luna** está siempre a la vista (00 · R11.2): en la computadora, de 40 px,
-  arriba del menú lateral, entre el logo y el botón de minimizar (minimizado, debajo del logo), con
-  Alt O desde cualquier lugar; en el celular, en la cabecera de todas las pantallas (44 px en la
+  arriba del menú lateral, entre el logo y el botón de minimizar (minimizado, debajo del logo) y,
+  con «Atajos de teclado», también con Alt O desde cualquier lugar; en el celular, en la cabecera de todas las pantallas (44 px en la
   grande, 36 en la chica); en la entrada, en un rincón. Muestra el modo al que se pasa.
 - **Cambiar de modo o de paleta** es un fundido de 260 ms de la vista vieja a la nueva, sin mover
   nada de lugar; el sol y la luna se cruzan girando. Sin animaciones, en el acto (00 · R11.5).
@@ -184,7 +184,7 @@ Todas armadas en los muestrarios del kit; cómo se usa cada una, en las notas (�
 | Botón apagado | Hundido, letra `--disabled-text` | Lo que todavía no se puede |
 
 Altos: en la computadora 40 (normal), 34 (chico) y 56 (la acción grande); en el celular 44 como
-mínimo, 36 y 56. En la computadora la tecla de cada botón se ve solo con Alt apretado (`.key`).
+mínimo, 36 y 56. En la computadora, con «Atajos de teclado», la tecla de cada botón se ve solo con Alt apretado (`.key`).
 
 - **Pestañas y segmentos:** un interruptor segmentado sobre `--sunken`; lo elegido es una píldora
   llena de `--selected` con letra blanca, que se desliza a la elegida (solo `translateX`). Así se nota
@@ -243,7 +243,7 @@ Los dos marcos del kit (`frame.js`, `phone-frame.js`) lo arman con los permisos 
   tocarla, y sola mientras hay algo pendiente o el vínculo se cayó después de usarlo (03 · R4.6).
 - El área de trabajo, sobre `--wash`: la cabecera (título y las acciones a la derecha, la principal
   en `--action`) y debajo las pestañas segmentadas.
-- Teclado: ← va al menú, ↑ ↓ lo recorren, → entra a las pestañas; Alt muestra las letras.
+- Teclado, con «Atajos de teclado»: ← va al menú, ↑ ↓ lo recorren, → entra a las pestañas; Alt muestra las letras.
 
 **Celular (390 × 844)**
 

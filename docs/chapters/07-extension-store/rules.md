@@ -25,6 +25,11 @@ capítulo.
   no contesta; lo instalado sigue andando» y no se puede instalar; desinstalar, sí.
 - **R1.4** **Cada ambiente tiene sus extensiones:** lo instalado en pruebas no pasa a producción, ni
   al revés.
+- **R1.5** **Cómo se llama el negocio en los textos:** donde Zócalo dice «el negocio», la aplicación
+  pone cómo se nombra el suyo (punto «Cómo se llama el negocio»), y la tienda lleva el nombre de la
+  aplicación. Los textos cambian con eso: «Para todo el negocio» (R11) y «La tienda no contesta; lo
+  instalado sigue andando» (R1.3) dicen el nombre que pone la aplicación. Las reglas siguen
+  diciendo «el negocio».
 
 ## 2. Qué se ve
 
@@ -75,8 +80,9 @@ capítulo.
   desinstalar primero esa.
 - **R4.3** **No se desinstala con algo en curso:** dice qué hay que terminar antes. Qué es «en curso»
   lo dice el capítulo de cada extensión: en Zócalo, una persona activa con un rol que no es fijo
-  (02 · R8.9) o un borrador de un proceso (09 · R8.2); los de la aplicación, en su capítulo (punto
-  «Lo que está en curso»).
+  (02 · R8.9) o un borrador de un proceso (12 · R8.2); los de la aplicación, en su capítulo (punto
+  «Lo que está en curso»). Puede ser algo activo que solo existe con la extensión, o un documento
+  abierto que lo usa: mientras esté, la extensión no se desinstala, y la ficha dice cuántos hay y dónde.
 - **R4.4** **Lo desinstalado deja de verse en todos los dispositivos** con su próximo pedido. Sus
   permisos dejan de valer y de verse; los roles los conservan y vuelven a valer al instalarla de nuevo. Quien tiene abierta una pantalla de la extensión ve «Ya no está instalada» y a los 5 segundos vuelve a la primera opción del menú, como al perder un permiso (02 · R7.7).
 - **R4.5** **Los datos de una extensión desinstalada se conservan,** sin verse, y vuelven al
@@ -98,7 +104,7 @@ capítulo.
 - **R6.1** **El núcleo funciona solo, sin ninguna extensión,** y nunca depende de una.
 - **R6.2** **Lo que da una extensión que no está instalada no aparece,** para nadie: ni en el menú, ni
   en Más, ni en las pestañas, ni dentro de las pantallas; sin hueco, sin «Pronto» y sin «Instalá…»
-  (00 · R12.2). Quien no puede instalar no se entera de las extensiones que no están.
+  (00 · R12.2). Fuera de la tienda, quien no puede instalar no se entera de las extensiones que no están.
 - **R6.3** **Cada capítulo dice cómo andan sus pantallas sin cada extensión** que lo completa, en su
   sección «El núcleo y las extensiones».
 
@@ -120,8 +126,9 @@ capítulo.
   | IA | La clave, el tope y los usos de la IA de lo instalado (10) | — |
   | Sin conexión | Entrar y trabajar sin conexión (08) | — |
   | Mejoras y errores | Avisar un error o pedir una mejora (09) | — |
-  | Procesos | Los procesos del negocio, dibujados (09) | — |
+  | Procesos | Los procesos del negocio, dibujados (12) | — |
   | Conectar una IA | Que una IA de afuera use la aplicación por MCP (11) | — |
+  | Atajos de teclado | La navegación con las flechas, las letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar, en la computadora (13) | — |
 
   Las de la aplicación se suman a esta lista, en su capítulo (punto «Las extensiones de la
   aplicación»).
@@ -172,7 +179,7 @@ capítulo.
 
 - **R11.1** **Cada extensión dice para quién es.** **«Para vos»:** la instala cualquier persona, solo
   para ella, en todos sus dispositivos; no toca datos de los demás ni trae permisos. Son
-  «Configuración completa» (04 · R12.3) y «Espejo» (03 · R11.2). **«Para todo el negocio»:** las
+  «Configuración completa» (04 · R12.3), «Espejo» (03 · R11.2) y «Atajos de teclado» (13 · R1.1). **«Para todo el negocio»:** las
   demás; cambian lo que ven todos y necesitan «Instalar extensiones».
 - **R11.2** **Una «Para vos» instalada** se ve en la lista como «Instalada para vos»; quien no la
   tiene la ve sin instalar, aunque otros la tengan. Una «Para todo el negocio» se ve igual para
@@ -205,6 +212,9 @@ capítulo.
   «Sin conexión» y no se puede instalar ni desinstalar; vuelve sola al volver la conexión.
 - **E04** **Dado** «Procesos» instalada en pruebas, **cuando** se abre la tienda en producción,
   **entonces** «Procesos» no está instalada ahí.
+- **E47** **Dado** una aplicación que llama a su negocio «el estudio», **cuando** se abre la tienda y
+  el catálogo no contesta, **entonces** las extensiones dicen «Para todo el estudio» y el aviso dice
+  «La tienda de <nombre de la aplicación> no contesta; lo instalado sigue andando».
 
 ### Qué se ve
 

@@ -46,7 +46,8 @@ cuenta al espejar («Las fotos»).
   queda abierta; siempre se puede tipear. La computadora lo pide al celular por el espejo, sin
   modo aparte; sin celular ofrece vincularlo, con el celular cerrado dice que se lo abra y con el
   espejo en pausa ofrece reanudarlo. La cámara se prende con un toque y se apaga a los 2 minutos sin
-  leer; un pedido que espera se cierra a los 10 (R9).
+  leer; un pedido que espera se cierra a los 10. Un lector de mostrador anda en cualquier búsqueda,
+  porque escribe y aprieta Enter, con o sin «Atajos de teclado» (R9).
 - **Las fotos para la computadora:** la computadora le pide una foto al celular por el espejo; el
   celular la saca con su cámara propia o la elige de la galería, la achica en JPEG al tamaño que pide
   la pantalla y la manda directo o por el servidor, que no la guarda.

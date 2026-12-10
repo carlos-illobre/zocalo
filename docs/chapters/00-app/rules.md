@@ -1,14 +1,14 @@
 # 00 · El marco de la aplicación: reglas
 
-Lo que vale para toda aplicación hecha sobre Zócalo, sea cual sea el módulo: el marco y el menú, el teclado, los
-textos, la conexión, la versión nueva, el manual, las esperas, los formatos, los errores, el
+Lo que vale para toda aplicación hecha sobre Zócalo, sea cual sea el módulo: el marco y el menú, el foco y «Otras
+cosas», los textos, la conexión, la versión nueva, el manual, las esperas, los formatos, los errores, el
 ambiente de pruebas, el modo claro y el oscuro, y lo que no cambia entre las paletas de colores.
 
 **Lo que pone la aplicación,** cada cosa en su punto con nombre ([índice de capítulos](../README.md),
 «Lo que pone la aplicación»): las partes del menú y sus pestañas («El menú»), lo que cuenta el número
-de cada opción («Los números del menú»), cómo se escriben sus importes y sus cantidades («Los
+de cada opción («Los números del menú»), qué importes oculta el ojo («Los importes sensibles»), cómo se escriben sus importes y sus cantidades («Los
 formatos»), qué se tapa en una captura («Lo privado»), sus colores con significado («Los colores con
-significado») y su logo, su nombre y sus paletas («La marca»).
+significado») y su logo y su nombre («La marca»; las paletas son de Zócalo, 04 · R11).
 
 **Estado:** aprobado.
 
@@ -25,7 +25,7 @@ significado») y su logo, su nombre y sus paletas («La marca»).
   la parte. «Pestaña» nombra la vista, no su forma: el paso de una a otra puede ser una tira de
   pestañas, cajones u objetos, como lo elija el diseño. Lo fijo es que cada vista se ve con su nombre
   y su número de lo que hay para mirar (R1.9), en el orden que fija la aplicación, y se elige de un
-  toque o con ← y → (R2.3).
+  toque (con la extensión «Atajos de teclado», también con ← y →: 13 · R2.2).
   - Las partes de la aplicación y sus pestañas, en su orden, las pone la aplicación (punto «El
     menú»). Dos opciones no se llaman igual: si hace falta, llevan el nombre entero.
   - Más es de Zócalo: Procesos · Mejoras y errores · Usuarios · Configuración · Administración ·
@@ -64,108 +64,63 @@ significado») y su logo, su nombre y sus paletas («La marca»).
   persona pueda usar (el manual no cuenta: se abre encima de lo demás). No se recuerda la última
   parte usada ni cómo quedó el menú.
 - **R1.6** En la computadora, un botón minimiza el menú a solo sus íconos y lo vuelve a agrandar.
-  Minimizado, cada ícono dice su nombre al pasar el mouse o al llegar con la marca del teclado.
+  Minimizado, cada ícono dice su nombre al pasar el mouse o al llegar con Tab (o con la marca, 13 · R2.4).
   Cada vez que se abre la aplicación, el menú arranca agrandado (R1.4).
 - **R1.5** La aplicación es una sola para la computadora y el celular: la misma funcionalidad, con
   otra disposición. Se adapta a cualquier tamaño de pantalla, o al menos a los más
   comunes.
-- **R1.12** **Una sola acción principal por pantalla, la que más se destaca** (R2.6), para que se
+- **R1.12** **Una sola acción principal por pantalla, la que más se destaca**, para que se
   vea de un vistazo qué se hace ahí. En una lista con una acción por renglón, se destaca solo la del
   primer renglón; las de los demás renglones, como cualquier
   otra acción. Lo que se abre encima (una hoja, un aviso) es otra pantalla y tiene la suya.
+- **R1.13** **El ojo que oculta los importes,** como en las aplicaciones de los bancos: uno solo, en
+  la barra de arriba, en la computadora y en el celular, que vale para todas las pantallas. Al
+  tocarlo, los importes sensibles se ven como «$ ••••»; al tocarlo de nuevo, vuelven. Qué importes
+  son sensibles lo marca la aplicación (punto «Los importes sensibles»); los demás se ven siempre.
+  Su nombre dice qué hace («Ocultar los importes» o «Mostrar los importes»), al pasar el mouse o al
+  llegar con Tab.
+- **R1.14** **Queda como lo dejó la persona, en ese dispositivo,** también al salir y al volver a
+  entrar: no se vuelve a ocultar solo. Otro dispositivo, o otra persona en el mismo, tiene el suyo.
+- **R1.15** **Lo ve toda persona que pueda ver algún importe sensible;** si sus permisos no le dejan
+  ver ninguno, el ojo no está. El ojo no es un permiso: lo que un permiso no deja ver sigue sin verse,
+  con el ojo abierto o cerrado.
+- **R1.16** **Con la extensión «Atajos de teclado»,** el ojo tiene su tecla de arranque (13 · R3.5).
 
-## 2. El teclado
+## 2. El foco y «Otras cosas»
 
-Vale solo en la computadora: en el celular no hay atajos ni marca. La navegación (las flechas,
-Enter y Esc: R2.1 a R2.7; el menú: R2.13; y «Otras cosas»: R2.14 y R2.15) tiene las mismas reglas en toda
-la aplicación, y Carlos las va ajustando al usarla; las letras fijas (R2.8 a R2.11) son de cada
-pantalla.
+Sin la extensión «Atajos de teclado», todo se hace con el mouse o con el dedo, y el teclado hace solo
+lo que hace el navegador por defecto (R2.16). Con ella, además, la navegación con las flechas, las
+letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar (capítulo 13).
 
-- **R2.1** Hay dos focos: el **cursor**, que se mueve con Tab o con el mouse, y la **marca**, que se
-  mueve con las flechas. Las flechas nunca mueven el cursor a otro lugar.
-- **R2.2** Al abrir una pantalla, el cursor está en su caja de texto principal, si tiene una.
-- **R2.3** ← y → recorren las pestañas de la parte y, desde la primera, llegan al menú. Con el cursor
-  en una caja con texto, ← sale hacia las pestañas solo si el cursor está al principio del texto, y
-  → solo si está al final; si no, mueven el cursor dentro del texto. Con la caja vacía, salen
-  siempre.
-- **R2.4** ↑ y ↓ recorren el menú, y los renglones de las listas y las filas de las grillas y las
-  tablas de la pantalla. Con la marca en una fila de una grilla o una tabla, ← y → salen de la
-  grilla al menú del costado.
-- **R2.5** La marca se ve igual en todas las pantallas. Aparece al tocar una flecha y se esconde al
-  usar el mouse.
-- **R2.6** Enter abre o activa lo marcado. Con el cursor en la caja principal y nada marcado, hace
-  la acción principal de la pantalla.
-- **R2.7** Esc cierra lo que está encima (una hoja, un menú, un aviso). Si no hay nada encima, saca
-  la marca.
-- **R2.8** **Pocas letras fijas por pantalla.** Cada pantalla tiene **como mucho 8 letras fijas**:
-  Alt más una tecla, solo para sus acciones principales, las que se hacen muchas veces por día
-  (buscar, escanear, agregar, la cantidad, guardar). Todo lo demás
-  está en un menú «Otras cosas» (R2.14): el del renglón, el de la ficha o el de la pantalla.
-  - **Por qué 8:** las letras fijas sirven si se aprenden usándolas, sin tabla ni manual, y de una
-    pantalla se retienen de memoria unas siete u ocho teclas, no veinte ni treinta. Con Alt
-    apretado, ocho letras se leen de un vistazo; treinta tapan la pantalla. Y lo que se repite
-    en cualquier pantalla de uso diario entra en ocho: lo que queda afuera se usa poco
-    por día, y para eso alcanza con buscarlo en «Otras cosas».
-  - **Qué cuenta:** toda tecla propia de la pantalla, con Alt o sola (como «/» para buscar), salvo
-    la navegación (R2.1 a R2.7), las que valen igual en toda la aplicación (Alt 0, R2.13; Alt + .,
-    R2.14; Alt O, el sol y la luna, R11.2; la que abre «Avisar», 09 · pantalla 2), las letras de adentro de un menú «Otras cosas» (R2.15) y las de
-    editar texto. Una fila de teclas que hacen lo mismo con distinto número, como Alt + 1 a 5, cuenta como una sola. Lo que
-    se ve junto, como la lista con la ficha al lado, es una sola pantalla y suma junto. Una hoja o
-    un aviso que se abre encima es otra pantalla, con su propio tope. Tampoco cuentan las letras
-    solas, sin Alt, de una lista a la que lleva una letra fija, como los grupos de Administración
-    (Alt + G y después la letra del grupo, 06 · R1.8): se eligen como en el menú (R2.13).
-  - **Qué tecla:** de preferencia, una letra de su nombre; si no hay una libre, un número. Sin
-    teclas de función. La misma acción lleva, de preferencia, la misma letra en todas las pantallas
-    que la tienen, como Alt + E para escanear (03 · R9.7). Una letra que vale en toda la aplicación
-    (Alt O) no la usa ninguna pantalla para otra cosa.
-  - **Las ayudas «?» no llevan letra fija** (R3.2): se alcanzan con Tab, como cualquier botón.
-  - Un botón sin letra fija se alcanza igual con Tab y se activa con Enter. La entrada (01) tiene
-    sus propias teclas, y su botón de Google no tiene letra porque lo dibuja Google en su propio
-    marco (01 · R2.1); el menú tiene las suyas (R2.13).
-- **R2.9** Las letras fijas se ven de dos formas: sobre sus botones, solo mientras Alt está apretado
-  (al soltarlo, desaparecen), y en la ayuda. No hay una fila fija de teclas al pie de la pantalla.
-  Mientras Alt está apretado, el «Otras cosas» que abriría Alt + . muestra el punto.
-- **R2.10** Una letra fija vale solo en la pantalla que se ve (y en lo que está encima, si hay algo
-  abierto); las de un menú «Otras cosas», solo mientras está abierto. Dos pantallas pueden usar la misma letra
-  para cosas distintas.
-- **R2.11** Las letras fijas y Alt + . no pisan los atajos del navegador que una página no puede
-  cambiar, ni los de editar texto.
+- **R2.2** Al abrir una pantalla en la computadora, el cursor está en su caja de texto principal, si
+  tiene una.
 - **R2.12** En el celular el cursor nunca arranca en una caja de texto, para que no se abra el
   teclado solo.
-- **R2.13** Alt 0 lleva la marca al menú, a la parte abierta. Con la marca en el menú o en lo que
-  se abre desde él (Más, tu sesión, lo pendiente), cada opción se elige con su letra sola, sin Alt,
-  y las letras se ven sobre cada opción mientras la marca está ahí. Con Alt, las letras son todas de la pantalla que se ve: las del menú no las
-  pisan.
-- **R2.14** **«Otras cosas»** es el menú de las acciones que no tienen letra fija. Las de un
-  renglón están en «Otras cosas» de ese renglón, al final de él. Las de una ficha o un panel que no es un renglón (la ficha de
-  una persona, la de un dato), en «Otras cosas» de la ficha. Las que no son de un renglón ni de una ficha (un filtro,
-  «Actualizar», dar de alta), en «Otras cosas» de la pantalla. **Alt + .**
-  lo abre, con la misma tecla en toda la aplicación: el del renglón marcado; sin renglón marcado, o
-  si el renglón no tiene «Otras cosas», el de la ficha que se ve; sin ficha, el de la pantalla. Si la ficha
-  muestra el renglón marcado (la lista con la ficha al lado), los dos son uno solo: el de la ficha.
-  Un menú «Otras cosas» con muchas acciones las ordena en grupos, cada uno con su título.
-  **Una acción principal sin letra puede estar además a la vista:** una de las acciones
-  principales de la pantalla o de la ficha que no lleva letra fija (dar de alta en una lista, ver el
-  historial, bajar una planilla) puede verse como botón, sin letra, además de en «Otras cosas», y los
-  dos hacen lo mismo. Se ve menos que la acción principal (R1.12) y se alcanza con Tab, como
-  cualquier botón. El capítulo dice cuáles.
+- **R2.14** **«Otras cosas»** es el menú de las acciones de uso menos frecuente, que no están a la
+  vista. Las de un renglón están en «Otras cosas» de ese renglón, al final de él. Las de una ficha o
+  un panel que no es un renglón (la ficha de una persona, la de un dato), en «Otras cosas» de la
+  ficha. Las que no son de un renglón ni de una ficha (un filtro, «Actualizar», dar de alta), en
+  «Otras cosas» de la pantalla. Se abre tocándolo; con el teclado, como dice 13 · R2.8. Un menú
+  «Otras cosas» con muchas acciones las ordena en grupos, cada uno con su título.
+  **Una acción principal puede estar además a la vista:** una de las acciones principales de la
+  pantalla o de la ficha que está en «Otras cosas» (dar de alta en una lista, ver el historial, bajar
+  una planilla) puede verse además como botón, y los dos hacen lo mismo. Se ve menos que la acción principal (R1.12). El capítulo dice cuáles.
   **Un filtro puede estar además a la vista:** si es algo que se toca de una vez (un interruptor que se
   prende y se apaga, una marca con su nombre que se toca para elegirla), puede verse en la pantalla,
   además de en «Otras cosas», y los dos hacen lo mismo. Vale para todo filtro que un capítulo pone en
   «Otras cosas» de la pantalla.
-  **«Otras cosas» de una ficha puede ser su dorso:** la ficha se da vuelta con Alt + . (o tocando
-  «Otras cosas») y muestra atrás sus acciones, con las mismas reglas de R2.15; Esc la vuelve a dar
-  vuelta.
-  Abre aunque el cursor esté en una caja de texto, sin escribir nada en ella, así se usa sin soltar
-  el buscador. Con el mouse, se abre tocándolo.
-- **R2.15** **Adentro de «Otras cosas».** Se abre al lado de lo que lo abrió, con la primera opción marcada:
-  ↑ y ↓ recorren las opciones, Enter elige la marcada y Esc lo cierra sin hacer nada, con la marca
-  de vuelta donde estaba. Cada opción tiene además su letra sola, sin Alt, como el menú (R2.13): de
-  preferencia, una letra de su nombre, distinta de las demás del mismo menú; las letras se ven sobre
-  cada opción mientras está abierto. Mientras está abierto valen solo sus letras, las flechas, Enter
-  y Esc, y tocar afuera lo cierra. Elegir una opción cierra «Otras cosas» y hace lo mismo que su botón, con
-  sus mismas reglas: su permiso, si se apaga sin conexión y si pide confirmar. Las opciones van
-  siempre en el mismo orden, las más usadas arriba.
+  **«Otras cosas» de una ficha puede ser su dorso:** la ficha se da vuelta tocando «Otras cosas» y
+  muestra atrás sus acciones, con las mismas reglas de R2.15; tocar afuera la vuelve al frente.
+- **R2.15** **Adentro de «Otras cosas».** Se abre al lado de lo que lo abrió, y tocar afuera lo
+  cierra sin hacer nada. Elegir una opción cierra «Otras cosas» y hace lo mismo que su botón, con sus
+  mismas reglas: su permiso, si se apaga sin conexión y si pide confirmar. Las opciones van siempre en
+  el mismo orden, las más usadas arriba.
+- **R2.16** **Sin la extensión «Atajos de teclado» (13), el teclado hace solo lo del navegador:** Tab y
+  Mayús + Tab pasan de una cosa que se puede tocar a la otra, Enter y Espacio tocan el botón que
+  tiene el cursor, Enter manda la búsqueda en la que se escribió (la búsqueda es un formulario) y Esc
+  cierra lo que el navegador cierra solo. La aplicación no escucha ninguna otra tecla, y todo se puede
+  hacer con el mouse o con el dedo. Así anda también el lector de códigos de mostrador, que escribe el
+  código y aprieta Enter (03 · R9.9).
 
 ## 3. Los textos
 
@@ -175,7 +130,7 @@ pantalla.
 - **R3.2** **Los textos de las pantallas son cortos, en la computadora y en el celular:** a la vista va
   la corta, y cada pantalla destaca su tarea. Los textos que explican (las líneas que dicen para qué
   es un campo o por qué algo está ahí) van en una ayuda «?» o en un desplegable, al lado de lo que
-  explican, y dicen lo mismo en los dos dispositivos. La «?» no lleva letra fija (R2.8). La
+  explican, y dicen lo mismo en los dos dispositivos. La «?» no lleva letra fija (13 · R3.1). La
   excepción es la entrada, que vende la aplicación (01 · R7.1).
 - **R3.4** Lo que se explica solo no lleva ayuda.
 - **R3.5** **Lo que una regla obliga a mostrar siempre se ve sin tocar nada,** corto: un aviso, un
@@ -353,9 +308,8 @@ pantalla.
 - **R11.2** **Se cambia con un botón de sol y luna, siempre a la vista:** en la computadora, en el
   menú lateral, también con el menú minimizado (R1.6); en el celular, en la cabecera de cada
   pantalla; en la entrada (01 · R7.3), en un rincón. Un toque pasa al otro modo. Su nombre dice a
-  qué modo lleva, al pasar el mouse o al llegar con la marca. En la computadora lo cambia Alt O
-  desde cualquier pantalla, también la entrada, y se opera con el teclado como el resto del marco
-  (R2).
+  qué modo lleva, al pasar el mouse o al llegar con Tab. Con la extensión «Atajos de teclado», en la
+  computadora lo cambia también Alt O desde cualquier pantalla, menos la entrada (13 · R3.5, R1.5).
 - **R11.3** **Arranca como esté el dispositivo:** con el sistema en oscuro, oscuro; en claro, claro.
   Mientras nadie tocó el botón en ese dispositivo, sigue lo que diga el sistema.
 - **R11.4** **Una vez que se lo toca, el dispositivo recuerda la elección,** y lo que diga el sistema
@@ -394,16 +348,29 @@ pantalla.
 
 ## 12. El núcleo y las extensiones
 
-- **R12.1** **Este capítulo es del núcleo:** entero: el marco, el menú, el teclado, los textos, la conexión, la versión nueva, el manual, las esperas, los formatos y «Algo salió mal» valen en toda instalación (07 · R1.1).
+- **R12.1** **Este capítulo es del núcleo:** entero: el marco, el menú, el foco y «Otras cosas», los textos, la conexión, la versión nueva, el manual, las esperas, los formatos y «Algo salió mal» valen en toda instalación (07 · R1.1).
 - **R12.2** **Lo que trae una extensión que no está instalada no aparece:** en el menú, en Más, en las pestañas ni dentro de las pantallas, para nadie: sin hueco, sin «Pronto» y sin «Instalá…». «Pronto» (R1.3) queda solo para lo que todavía no existe. Las pestañas y las opciones de R1.2 que da una extensión se ven solo con ella instalada; las demás conservan su orden (07 · R6).
 - **R12.3** **Más → Extensiones:** es la tienda de extensiones (capítulo 07), para todos; quien tiene «Instalar extensiones» ve ahí el número de pedidos sin contestar (07 · R12.2); va después de Administración y antes del Manual.
 - **R12.4** **Sin la extensión «Mejoras y errores» (09):** «Algo salió mal» muestra qué pasó, el código del error y la hora, con un solo botón, «Seguir»: el error se manda como un error sin aviso (09 · R5.1), sin captura ni pasos. El menú de la persona no tiene «Avisar» (R1.10). Los errores sin aviso se guardan igual y se ven en «Errores sin aviso» cuando la extensión se instala.
 - **R12.5** **Sin la extensión «Sin conexión» (08):** ningún dispositivo guarda nada del negocio: al cortarse internet, lo que necesita conexión se pone gris con «Sin conexión» (R4.4) y lo que se estaba armando (un formulario a medio llenar) sigue en la pantalla, sin guardarse en el dispositivo, hasta que vuelve la conexión o se cierra la aplicación. La luz de conexión no tiene lo pendiente (R4.1).
 - **R12.6** **Instalar o desinstalar una extensión se ve en todos los dispositivos:** con su próximo pedido al servidor, sin recargar la aplicación (07 · R3.4).
+- **R12.7** **Sin la extensión «Atajos de teclado» (13):** todo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (R2.16): no hay marca, ni letras con Alt, ni teclas propias de las pantallas. Lo que los capítulos dicen de las teclas son sus atajos de arranque, que valen con la extensión.
 
 ## Escenarios
 
 ### El marco y el menú
+
+- **E99** **Dado** una persona que puede ver importes sensibles, **cuando** toca el ojo de la barra de
+  arriba, **entonces** en todas las pantallas esos importes se ven como «$ ••••» y los demás siguen a
+  la vista; **cuando** lo toca de nuevo, vuelven.
+- **E100** **Dado** los importes ocultos, **cuando** la persona sale y vuelve a entrar en ese
+  dispositivo, **entonces** siguen ocultos; **y dado** que los dejó a la vista, siguen a la vista.
+- **E101** **Dado** los importes ocultos en la computadora, **cuando** la misma persona entra en su
+  celular, **entonces** ahí se ven como los dejó en el celular.
+- **E102** **Dado** una persona cuyos permisos no le dejan ver ningún importe sensible, **cuando** se
+  mira la barra de arriba, **entonces** no hay ojo.
+- **E103** **Dado** el ojo abierto y una persona sin el permiso de ver un importe, **cuando** abre la
+  pantalla que lo tiene, **entonces** ese importe sigue sin verse.
 
 - **E01** **Dado** una aplicación con cuatro partes en su menú, **cuando** se abre, **entonces**
   muestra sus cuatro partes en el orden que fijó y Más al final, y abre la primera opción que exista.
@@ -447,67 +414,30 @@ pantalla.
 
 - **E63** **Dado** un diseño en el que las vistas de una parte son cajones en lugar de pestañas,
   **cuando** se abre esa parte, **entonces** cada cajón muestra su nombre y su número de lo que hay
-  para mirar, en su orden, y ← y → pasan de uno a otro como entre pestañas.
+  para mirar, en su orden, y se elige de un toque, como una pestaña.
 
-### El teclado
+### El foco y «Otras cosas»
 
 - **E05** **Dado** una pantalla con una caja principal en la computadora, **cuando** se abre,
   **entonces** el cursor está en esa caja.
-- **E06** **Dado** el cursor en la caja principal, **cuando** se tocan ↑ o ↓, **entonces** la marca
-  recorre los renglones de la lista y el cursor sigue en la caja.
-- **E07** **Dado** el cursor en la caja principal con «mapa» escrito y el cursor al final, **cuando**
-  se toca ←, **entonces** el cursor se mueve dentro del texto y la marca no se mueve.
-- **E08** **Dado** el cursor al principio del texto o la caja vacía, **cuando** se toca ←, **entonces**
-  la marca pasa a las pestañas; tocando ← otra vez desde la primera pestaña, pasa al menú.
-- **E09** **Dado** la marca en el menú, **cuando** se tocan ↑ o ↓, **entonces** recorre las partes;
-  Enter abre la marcada.
-- **E09b** **Dado** la marca en una fila de una grilla o una tabla, **cuando** se toca ← o →,
-  **entonces** la marca sale de la grilla y pasa al menú del costado.
-- **E10** **Dado** un renglón marcado, **cuando** se toca Enter, **entonces** se abre o se activa ese
-  renglón. Sin nada marcado, Enter en la caja principal hace la acción principal de la pantalla.
-- **E11** **Dado** cualquier pantalla, **cuando** se mantiene apretado Alt, **entonces** se ven las
-  letras fijas sobre sus botones y el punto sobre el «Otras cosas» que abriría Alt + .; al soltar Alt,
-  desaparecen.
-- **E12** **Dado** Alt apretado, **cuando** se toca una letra fija, **entonces** se hace lo mismo que
-  al tocar su botón.
-- **E12b** **Dado** cualquier pantalla de la aplicación, **cuando** se cuentan sus teclas propias
-  (R2.8), sumando la ficha que se ve al lado, **entonces** no pasan de ocho.
-- **E12c** **Dado** un renglón marcado que tiene «Otras cosas», **cuando** se toca Alt + ., **entonces** se abre
-  su menú «Otras cosas» con la primera opción marcada y la letra de cada opción a la vista; ↑ y ↓ recorren las
-  opciones, y Enter hace la marcada y cierra «Otras cosas».
-- **E12d** **Dado** un menú «Otras cosas» abierto, **cuando** se toca la letra de una opción, sin Alt, **entonces** se
-  hace esa opción; **y cuando** se toca Esc, se cierra sin hacer nada y la marca vuelve a donde
-  estaba.
-- **E12e** **Dado** el cursor en el buscador con «mapa» escrito y un renglón marcado, **cuando** se
-  toca Alt + ., **entonces** se abre «Otras cosas» de ese renglón y el buscador sigue diciendo «mapa».
-- **E12f** **Dado** una pantalla con una ficha y ningún renglón marcado, **cuando** se toca Alt + .,
-  **entonces** se abre «Otras cosas» de la ficha; **dado** una sin ficha, se abre el de la pantalla.
-- **E13** **Dado** dos pantallas que usan la misma tecla, **cuando** se la usa en una, **entonces**
-  hace solo lo de esa pantalla.
-- **E14** **Dado** una hoja abierta encima de la pantalla, **cuando** se toca Esc, **entonces** se
-  cierra y la pantalla queda como estaba.
-- **E15** **Dado** la marca visible, **cuando** se mueve el mouse, **entonces** la marca se esconde;
-  al tocar una flecha, vuelve.
-- **E16** **Dado** el cursor en una caja con texto, **cuando** se usan Ctrl+C, Ctrl+V, Ctrl+X, Ctrl+Z
-  o Ctrl+A, **entonces** hacen lo de siempre: ningún atajo los pisa.
 - **E17** **Dado** el celular, **cuando** se abre cualquier pantalla, **entonces** ninguna caja tiene
   el cursor y el teclado del celular no se abre solo.
-- **E17b** **Dado** cualquier pantalla en la computadora, **cuando** se toca Alt 0, **entonces** la
-  marca va a la parte abierta del menú y se ven las letras de sus opciones; **cuando** se toca la
-  letra de una opción, sin Alt, **entonces** se abre como si se la tocara.
-- **E17c** **Dado** una pantalla que usa Alt M para un botón suyo, **cuando** se toca Alt M,
-  **entonces** se hace lo de ese botón y no se abre Más.
-
+- **E12g** **Dado** un renglón con «Otras cosas», **cuando** se lo toca, **entonces** se abre al lado
+  del renglón; **cuando** se toca afuera, se cierra sin hacer nada; **y cuando** se elige una opción,
+  se hace lo mismo que con su botón y se cierra.
 - **E64** **Dado** una pantalla con un filtro en «Otras cosas» que además está a la vista como un
   interruptor, **cuando** se lo prende con un toque, **entonces** la lista se filtra igual que al
   elegirlo en «Otras cosas», y «Otras cosas» lo muestra prendido.
-- **E65** **Dado** una ficha cuyo «Otras cosas» es su dorso, **cuando** se toca Alt + ., **entonces**
-  la ficha se da vuelta y muestra sus acciones con la primera marcada; **cuando** se toca Esc, vuelve
-  a mostrar el frente y la marca queda donde estaba.
-- **E89** **Dado** una pantalla con una acción principal sin letra que su capítulo pone a la vista
-  (como «Nuevo rol» en Roles), **cuando** se la mira, **entonces** se ve como botón, sin letra
-  con Alt apretado y menos destacado que la acción principal; **y cuando** se la toca o se la elige en
-  «Otras cosas», hace lo mismo.
+- **E65** **Dado** una ficha cuyo «Otras cosas» es su dorso, **cuando** se toca «Otras cosas»,
+  **entonces** la ficha se da vuelta y muestra sus acciones; **cuando** se toca afuera, vuelve a
+  mostrar el frente.
+- **E89** **Dado** una pantalla con una acción principal de «Otras cosas» que su capítulo pone a la
+  vista (como «Nuevo rol» en Roles), **cuando** se la mira, **entonces** se ve como botón, menos
+  destacado que la acción principal; **y cuando** se la toca o se la elige en «Otras cosas», hace lo
+  mismo.
+- **E98** **Dado** «Atajos de teclado» sin instalar, **cuando** se usa cualquier pantalla de la
+  computadora solo con el mouse, **entonces** se puede hacer todo lo que la pantalla ofrece; **y
+  cuando** se aprietan las flechas o Alt con una letra, **entonces** la aplicación no hace nada.
 
 ### Los textos
 
@@ -678,10 +608,6 @@ pantalla.
   **entonces** la cinta de obra y el cartel son iguales que en claro.
 - **E77** **Dado** una ventana privada, **cuando** se toca el sol y la luna, **entonces** el modo
   cambia y vale mientras la aplicación siga abierta, sin ningún error.
-- **E81** **Dado** cualquier pantalla de la computadora, **cuando** se toca Alt O, **entonces** cambia el
-  modo, como al tocar el sol y la luna; **y cuando** se mantiene apretado Alt, **entonces** el sol y
-  la luna muestra la O, las ayudas «?» no muestran ninguna letra y no hay ninguna fila de teclas
-  al pie de la pantalla.
 - **E82** **Dado** un dispositivo con el sistema en oscuro en el que se eligió el modo claro, **cuando**
   se toca «Volver a como viene» en Configuración, **entonces** pasa a oscuro y desde ahí sigue lo que
   diga el sistema.

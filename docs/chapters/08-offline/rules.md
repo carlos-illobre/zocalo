@@ -215,7 +215,10 @@ capítulo, de Zócalo o de la aplicación; acá está lo común a todas.
   pone la aplicación (punto «La copia»), con lo que cada capítulo pida. Dice siempre de cuándo es, en
   cada pantalla que la usa sin conexión.
 - **R6.3** **Lo que esconde un permiso de ver no va en la copia,** tenga o no ese permiso la persona, ni
-  los datos privados de personas de afuera que no hacen falta para trabajar (00 · R9.4).
+  los datos privados de personas de afuera que no hacen falta para trabajar (00 · R9.4). **La
+  aplicación puede marcar excepciones,** cada una con su porqué escrito en su capítulo: un dato
+  privado que sí va en la copia porque sin él no se puede hacer algo de R4.1 (punto «Las excepciones
+  de la copia»). Sin una excepción escrita, el dato no va.
 - **R6.4** **Las fotos no se guardan:** sin conexión se ven solo las que ese dispositivo ya había
   mostrado; las demás, sin foto.
 - **R6.5** **La copia se pone al día sola solo por Wi-Fi,** cuando algo cambió, con los pedidos que
@@ -386,7 +389,8 @@ capítulo, de Zócalo o de la aplicación; acá está lo común a todas.
 
 - **R14.1** **Este capítulo es la extensión «Sin conexión»:** entera, las dos etapas: entrar sin conexión y trabajar sin conexión. Sin ella, ningún dispositivo guarda nada del negocio ni entra sin conexión (00 · R12.5, 01 · R8.2), y no están la opción «Trabajar sin conexión» de Configuración, el permiso «Trabajar sin conexión» ni la anomalía «Hecho sin conexión».
 - **R14.2** **El núcleo está hecho para sumarla sin rehacer nada:** al instalarla, cada dispositivo puede prender la opción, como dice R1 (constitución, IV).
-- **R14.3** **Desinstalarla se puede aunque haya cosas sin mandar en algún dispositivo,** que el servidor no conoce: la confirmación lo avisa. Lo que llegue después se recibe y va a la anomalía «Hecho sin conexión» (R11), para aceptarlo o rechazarlo.
+- **R14.3** **Desinstalarla se puede aunque haya cosas sin mandar en algún dispositivo,** que el servidor no conoce: la confirmación lo avisa. **Lo que llegue después se revisa como si la extensión siguiera instalada:** el servidor lo controla como dice R8; lo que pasa se aplica, y lo que no pasa va a la anomalía «Hecho sin conexión» (R11), para aceptarlo o rechazarlo. Esa anomalía y su tipo siguen, sin la extensión, mientras tengan algo abierto; cuando todo quedó aceptado o rechazado, dejan de verse.
+- **R14.4** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios de la etapa b
 
@@ -432,6 +436,8 @@ capítulo, de Zócalo o de la aplicación; acá está lo común a todas.
   guardó el dispositivo, **entonces** no está nada de lo que ese permiso esconde.
 - **E36** **Dado** la copia, **cuando** se mira lo guardado, **entonces** están solo las cosas y los
   datos que la aplicación puso en la copia, y ningún dato privado que no haga falta.
+- **E95** **Dado** una aplicación que marcó un dato privado como excepción de la copia, con su porqué,
+  **cuando** se mira lo guardado, **entonces** ese dato está, y ningún otro dato privado.
 - **E37** **Dado** un dispositivo con Wi-Fi y un dato de la copia que cambió en el servidor, **cuando**
   hace su próximo pedido, **entonces** la copia queda con el dato nuevo, trayendo solo lo que cambió.
 - **E38** **Dado** un celular con datos móviles y un dato de la copia que cambió, **cuando** hace su
@@ -572,5 +578,6 @@ capítulo, de Zócalo o de la aplicación; acá está lo común a todas.
 
 - **E90** **Dado** «Sin conexión» sin instalar, **cuando** se abre Configuración, **entonces** no está «Trabajar sin conexión».
 - **E91** **Dado** «Sin conexión» recién instalada, **cuando** quien tiene el permiso abre Configuración en su celular con la huella vinculada, **entonces** puede prender «Trabajar sin conexión».
-- **E92** **Dado** un celular con 2 cosas sin mandar, **cuando** se desinstala «Sin conexión» y el celular vuelve a tener conexión, **entonces** las 2 llegan y van a «Hecho sin conexión», sin aplicarse hasta que alguien las acepte.
+- **E92** **Dado** un celular con 2 cosas sin mandar, una que pasa los controles de R8 y otra que no, **cuando** se desinstala «Sin conexión» y el celular vuelve a tener conexión, **entonces** las 2 llegan: la primera se aplica, como si la extensión siguiera instalada, y la segunda va a «Hecho sin conexión», sin aplicarse hasta que alguien la acepte.
+- **E94** **Dado** E92, **cuando** se abre Anomalías, **entonces** «Hecho sin conexión» está, con la cosa abierta; **y cuando** se la rechaza, la anomalía se cierra y el tipo «Hecho sin conexión» deja de verse.
 - **E93** **Dado** «Sin conexión» instalada, **cuando** se toca «Desinstalar», **entonces** la confirmación avisa que lo que quede sin mandar en algún dispositivo va a «Hecho sin conexión» al llegar.

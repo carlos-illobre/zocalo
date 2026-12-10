@@ -55,8 +55,9 @@ dispositivo. Lo que un Administrador fija para todos está en Administración (c
   el celular, donde no se puede apuntar, el botón dice cuánto corta: «Se me perdió · corta 3». En
   los dos, después queda un recibo con lo cortado. Mientras alguna no exista, aparece con «Pronto»
   (00 · R1.3).
-- **R1.9** **En la computadora, cada preferencia tiene su atajo** con Alt + letra y se cambia con
-  Espacio, como el resto de la aplicación (00 · R2).
+- **R1.9** **En la computadora, cada preferencia se alcanza con Tab** y se cambia con Espacio, como lo
+  hace el navegador (00 · R2.16). Con la extensión «Atajos de teclado», cada una tiene además su atajo
+  de arranque con Alt + letra (13 · R3).
 - **R1.10** **«Así la tenés»:** arriba, un resumen de una línea con lo elegido en cada preferencia de
   este dispositivo, también los colores («Con movimiento · 14:30 · Lavanda · En el navegador»), para
   verlo todo de un vistazo. Dice
@@ -68,6 +69,10 @@ dispositivo. Lo que un Administrador fija para todos está en Administración (c
   colores son del dispositivo, no de la persona: vuelven para cualquiera que use ese dispositivo. No
   toca «Trabajar sin conexión», que tiene sus propias reglas (R5), ni instalar. Ya como viene
   (también el modo, sin elegir, y los colores en Lavanda), no aparece.
+- **R1.12** **«Atajos de teclado»,** en la computadora y con esa extensión instalada: el mapa de
+  atajos de la persona, donde cambia la tecla de cada acción (13 · R5, R6). No es una preferencia de
+  este dispositivo: vale en todas las computadoras de la persona. «Volver a como viene» de R1.11 no la
+  toca: tiene el suyo (13 · R5.6).
 
 ## 2. Animaciones
 
@@ -232,8 +237,9 @@ repite: lleva acá (02 · R5.1).
 - **R11.5** **El modo y los colores se eligen por separado** (00 · R11.9): cada paleta tiene su modo
   claro y su modo oscuro, y elegir una paleta deja el modo como estaba.
 - **R11.6** **«Volver a como viene» la deja en Lavanda** (R1.11).
-- **R11.7** **En la computadora,** «Colores» tiene su atajo con Alt + letra, como cada preferencia
-  (R1.9), y las flechas pasan de una paleta a la otra, como las opciones del formato de la hora.
+- **R11.7** **En la computadora,** «Colores» se alcanza con Tab, como cada preferencia (R1.9), y las
+  flechas pasan de una paleta a la otra, como en cualquier grupo de opciones del navegador y como las
+  del formato de la hora. Con «Atajos de teclado», tiene además su atajo de arranque con Alt + letra.
 
 ## 12. El núcleo y las extensiones
 
@@ -242,6 +248,7 @@ repite: lleva acá (02 · R5.1).
 - **R12.3** **La extensión «Configuración completa»,** «Para vos», que instala cada persona solo para sí (07 · R11): los colores (R11), las animaciones (R2), el formato de la hora (R3), el nombre del dispositivo (R9), «Así la tenés» y «Volver a como viene» (R1.11) y el recibo de lo cortado (R8).
 - **R12.4** **«Trabajar sin conexión» (R5):** está solo con la extensión «Sin conexión» (08).
 - **R12.5** **Al desinstalar «Configuración completa»:** cada dispositivo pasa a lo de R12.2 en su próximo pedido; lo que había elegido cada uno queda guardado y vuelve al instalarla de nuevo (07 · R4.5).
+- **R12.6** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -269,9 +276,10 @@ repite: lleva acá (02 · R5.1).
   **entonces** no figura.
 - **E10** **Dado** cualquier persona con sesión, **cuando** abre Configuración, **entonces** en «Lo tuyo»
   están sus celulares con huella, sus sesiones en otros dispositivos y el nombre de este dispositivo.
-- **E11** **Dado** la computadora en Configuración, **cuando** se aprieta Alt, **entonces** se ve la tecla
-  de cada preferencia; con Alt + esa letra, o llegando con Tab y apretando Espacio, la preferencia
-  cambia.
+- **E11** **Dado** la computadora en Configuración, **cuando** se llega a una preferencia con Tab y se
+  aprieta Espacio, **entonces** la preferencia cambia; **y dado** «Atajos de teclado» instalada,
+  **cuando** se aprieta Alt, **entonces** se ve la tecla de cada preferencia, y con Alt + esa letra la
+  preferencia cambia.
 
 - **E32** **Dado** las animaciones apagadas y «a. m./p. m.», **cuando** se abre Configuración,
   **entonces** «Así la tenés» lo dice; **cuando** se cambia una preferencia, el resumen cambia en el
@@ -311,9 +319,9 @@ repite: lleva acá (02 · R5.1).
   lo toca, **entonces** los colores vuelven a Lavanda y el botón desaparece.
 - **E73** **Dado** una ventana privada que no puede guardar nada, **cuando** se elige Bosque,
   **entonces** vale mientras la aplicación esté abierta y no aparece ningún error.
-- **E74** **Dado** la computadora en Configuración, **cuando** se aprieta Alt, **entonces** se ve la
-  tecla de «Colores»; **cuando** se la toca, o se llega con Tab, **entonces** las flechas pasan de una
-  paleta a otra y los colores cambian en el acto.
+- **E74** **Dado** la computadora en Configuración, **cuando** se llega a «Colores» con Tab (o, con
+  «Atajos de teclado», con su tecla), **entonces** las flechas pasan de una paleta a otra y los colores
+  cambian en el acto.
 
 ### Animaciones
 
@@ -465,7 +473,7 @@ repite: lleva acá (02 · R5.1).
   limpieza del día, **entonces** su nombre se borra.
 - **E59** **Dado** una computadora llamada «Compu de la entrada», **cuando** se la hace entrar con el
   celular, **entonces** el celular pregunta «¿Entrar en Compu de la entrada (Chrome en Windows)?».
-- **E60** **Dado** el celular en la mano vinculado con la computadora, **cuando** se le quita la huella
+- **E82** **Dado** el celular en la mano vinculado con la computadora, **cuando** se le quita la huella
   desde Configuración, **entonces** el vínculo sigue.
 
 ### El núcleo y las extensiones

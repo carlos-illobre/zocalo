@@ -6,9 +6,10 @@ Trabajar sin internet, en dos etapas. Reglas completas en [rules.md](rules.md).
 pantallas aprobadas (etapa 1).
 
 **Lo que pone la aplicación:** qué se hace sin conexión y qué hace el rechazo con cada cosa («Lo
-que se hace sin conexión») y qué va en la copia («La copia»).
+que se hace sin conexión») y qué va en la copia («La copia»), con los datos privados que van igual y su porqué («Las
+excepciones de la copia»).
 
-**Entrega:** Extensión «Sin conexión», entera, las dos etapas; el núcleo está hecho para sumarla sin rehacer nada; desinstalarla avisa, y lo que llegue sin mandar después va a «Hecho sin conexión» (R14; constitución, IV).
+**Entrega:** Extensión «Sin conexión», entera, las dos etapas; el núcleo está hecho para sumarla sin rehacer nada; desinstalarla avisa, y lo que llegue sin mandar después se revisa como si siguiera instalada: lo que no pasa va a «Hecho sin conexión», que sigue mientras tenga algo abierto (R14; constitución, IV).
 
 ## Cada regla en una línea
 

@@ -47,13 +47,14 @@ aprobada y programada.
 - **R1.7** **Con el celular y la computadora vinculados,** ir a Administración se espeja como
   cualquier pantalla (03 · R6). Un cambio hecho en uno se ve en los dos, porque es el mismo valor
   para todos.
-- **R1.8** **En la computadora, con el teclado se llega por grupo, no por ajuste:** Alt + G, su
-  letra fija (00 · R2.8), lleva la marca a la lista de los grupos, donde cada grupo se elige con su
-  letra sola, sin Alt, como en el menú (00 · R2.13); esas letras no cuentan en las 8 de la pantalla.
+- **R1.8** **En la computadora, con el teclado se llega por grupo, no por ajuste,** con la extensión
+  «Atajos de teclado» (13): Alt + G, su atajo de arranque (13 · R3.1), lleva la marca a la lista de los
+  grupos, donde cada grupo se elige con su letra sola, sin Alt, como en el menú (13 · R2.7); esas
+  letras no cuentan en las 8 de la pantalla. Sin la extensión, cada grupo se abre tocándolo.
   Adentro del grupo, ↑ y ↓ recorren sus ajustes, y ← y → las opciones de cada uno. Son decenas de
   ajustes en muchos grupos: no entran en las 8 letras fijas de una pantalla ni con una por grupo, y una
-  tecla por opción llenaría la pantalla de letras sin ahorrar nada. En el celular no hay teclado
-  (00 · R2): las letras no existen ahí.
+  tecla por opción llenaría la pantalla de letras sin ahorrar nada. En el celular no hay atajos
+  (13 · R1.2): las letras no existen ahí.
 - **R1.9** **En el celular, una página por grupo,** como los Ajustes del teléfono: Administración
   muestra la lista de los grupos (R1.3) y cada grupo se abre en su propia página, con sus ajustes;
   «‹ Atrás» vuelve a la lista. Lo de arriba de la pantalla (que vale para todos y, sin el permiso,
@@ -133,7 +134,7 @@ aprobada y programada.
 - **R9.11** **«Marcar revisada» abre una hoja corta** con la nota, que es opcional, y «Listo», en
   los dos dispositivos: así el teclado del celular no separa la nota del botón. «Listo» la marca
   revisada, con la nota si se escribió; cerrar la hoja sin «Listo» no marca nada. En la computadora,
-  Alt + M abre esa hoja para la anomalía elegida.
+  con «Atajos de teclado», Alt + M (su atajo de arranque) abre esa hoja para la anomalía elegida.
 - **R9.8** **Los tipos de anomalía,** cada uno con lo que muestra y cómo se cierra en su capítulo.
   Los de Zócalo:
 
@@ -143,7 +144,7 @@ aprobada y programada.
   | La IA (10 · R3.2) | «La IA llegó al 80 % del tope» · «Se alcanzó el tope de la IA» · «La clave de la IA no anda» |
 
   Los de la aplicación, cada uno en su capítulo, se suman a esta lista (punto «Los tipos de
-  anomalía»). Mejoras y errores (09) y Procesos (09) no suman anomalías. **Una «hora no confirmada»
+  anomalía»). Mejoras y errores (09) y Procesos (12) no suman anomalías. **Una «hora no confirmada»
   que es posible no es una anomalía:** queda solo como marca en Quién hizo qué (05 · R2.2); va a las
   anomalías solo la imposible, como «Hora imposible» (08 · R7.6).
 - **R9.9** **«Hecho sin conexión» no se marca «Revisada»: se decide.** Junta, por envío, lo que
@@ -203,6 +204,7 @@ aprobada y programada.
 - **R23.8** **Los ajustes de «Conectar una IA» (11):** los minutos para confirmar lo que pide una IA (11 · R6.4), cuántos pedidos por minuto acepta cada conexión y cuántos renglones trae cada respuesta (11 · R7.1) y cuántos días dura una conexión (11 · R3.4): 10 minutos (de 1 a 60), 30 pedidos por minuto (de 1 a 300), 100 renglones (de 10 a 1.000) y 30 días (de 1 a 365) de arranque.
 - **R23.9** **Al desinstalar «Administración completa»,** los ajustes que se cambiaron siguen valiendo con su valor, sin verse, y se vuelven a ver al instalarla de nuevo.
 - **R23.10** **La hora de actualizar:** la hora en punto en que el servidor se pone al día con una versión nueva, fuera del horario del negocio (ADR-021); de arranque, las 3, de 0 a 23. Con «Administración completa».
+- **R23.11** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -230,7 +232,7 @@ aprobada y programada.
 - **E91** **Dado** Administración en el celular, **cuando** se abre, **entonces** se ve la lista de
   los grupos; **cuando** se toca uno, **entonces** se abre una página con solo los ajustes de ese
   grupo, y «‹ Atrás» vuelve a la lista.
-- **E92** **Dado** Administración en la computadora, **cuando** se toca Alt + G y después la letra
+- **E92** **Dado** Administración en la computadora, con «Atajos de teclado», **cuando** se toca Alt + G y después la letra
   de un grupo, sola, sin Alt, **entonces** la marca va a ese grupo y ↑ ↓ recorren sus ajustes; en el
   celular no hay letras.
 - **E95** **Dado** el ajuste de los días del vínculo, **cuando** se lo mira, en la computadora o en
@@ -310,7 +312,7 @@ aprobada y programada.
 - **E93** **Dado** una anomalía abierta, en el celular o en la computadora, **cuando** se toca
   «Marcar revisada», **entonces** se abre una hoja corta con la nota vacía y «Listo»; **cuando** se
   toca «Listo» sin escribir nada, **entonces** queda revisada sin nota.
-- **E98** **Dado** una anomalía abierta elegida en la computadora, **cuando** se toca Alt + M,
+- **E98** **Dado** una anomalía abierta elegida en la computadora, con «Atajos de teclado», **cuando** se toca Alt + M,
   **entonces** se abre la hoja de «Marcar revisada» de esa anomalía.
 - **E94** **Dado** la hoja de «Marcar revisada» abierta con una nota escrita, **cuando** se la cierra
   sin tocar «Listo», **entonces** la anomalía sigue abierta.

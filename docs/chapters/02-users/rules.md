@@ -119,9 +119,9 @@ El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** ro
   para cortar, y de cada una, los celulares con una sesión abierta o con su huella; también los
   propios, salvo el que se está usando. En el celular es una fila de una línea arriba de la lista,
   que se distingue de las personas y se ve que se toca.
-- **R5.8** En la computadora, «Cerrar» y «Quitar» de la tarjeta no llevan atajo con Alt (son uno por
-  sesión o celular): se recorren con las flechas y se tocan con Enter, como cualquier lista
-  (00 · R2.4, R2.6).
+- **R5.8** En la computadora, «Cerrar» y «Quitar» de la tarjeta se tocan, y no llevan atajo de
+  arranque con Alt (son uno por sesión o celular): con la extensión «Atajos de teclado», se recorren
+  con las flechas y se tocan con Enter, como cualquier lista (13 · R2.3, R2.5).
 
 ## 6. Lo que queda anotado
 
@@ -156,7 +156,7 @@ El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** ro
   |---|---|---|
   | Usuarios | Los cuatro de arriba y «Ver quién hizo qué», que incluye «Ver las personas» y los permisos de la aplicación que dejan ver lo que muestra la auditoría | 05 · R3.1 |
   | Mejoras y errores | Atender mejoras y errores | 09 · R1.3 |
-  | Procesos | Ver procesos · Dibujar procesos | 09 · R1.2 |
+  | Procesos | Ver procesos · Dibujar procesos | 12 · R1.2 |
   | Sin conexión | Trabajar sin conexión | 08 · R1.2 |
   | Administración | Cambiar los ajustes · Revisar las anomalías · Cambiar la clave de la IA | 06 · R1.4, R9.3; 10 · R2.4 |
   | Extensiones | Instalar extensiones | 07 · R1.2 |
@@ -247,9 +247,11 @@ El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** ro
   aparecen y el servidor lo rechaza. Tampoco se le cambia el nombre: pide lo mismo que cambiarle los
   roles. Así nadie se da acceso cambiando el correo de alguien con más permisos ni saca a quien
   tiene más. **Al único Superadministrador activo** (R7.15) nadie le cierra las sesiones, le quita
-  el celular con huella ni lo da de baja, tampoco él mismo: los botones no aparecen, dicen por qué
-  («Es el único que puede cargar la clave de la IA», con lo que dan sus permisos propios), y el
-  servidor lo rechaza. Para hacerlo, primero se le da el rol a otra persona.
+  el celular con huella ni lo da de baja, tampoco él mismo: los botones no aparecen y el servidor lo
+  rechaza. Un aviso dice por qué, nombrando los permisos propios del Superadministrador que haya en
+  esta instalación (R7.4): «Es el único que puede cargar la clave de la IA», con la extensión «IA», y
+  los que ponga la aplicación. **Si no tiene ningún permiso propio, el aviso no aparece;** el rol y
+  esta protección siguen igual. Para hacerlo, primero se le da el rol a otra persona.
 
 ## 8. El núcleo y las extensiones
 
@@ -258,13 +260,14 @@ El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** ro
   pone la aplicación (punto «Los roles fijos»), cada uno con sus permisos, escritos en el capítulo de
   la aplicación. Sin la extensión «Usuarios completo», los roles no se arman, no se cambian, no se
   duplican ni se borran: solo se dan y se quitan a las personas.
-- **R8.3** **Los permisos que trae una extensión:** se les suman al Administrador y al Superadministrador al instalarla, como dice R7.4. Los roles fijos de la aplicación no reciben permisos de ninguna extensión (07 · R3.3). Las extensiones «Para vos» no traen permisos: las instala cualquiera, solo para sí (07 · R11).
+- **R8.3** **Los permisos que trae una extensión:** se les suman al Administrador y al Superadministrador al instalarla, como dice R7.4, salvo los del Superadministrador (R7.4), que se le suman solo a él. Los roles fijos de la aplicación no reciben permisos de ninguna extensión (07 · R3.3). Las extensiones «Para vos» no traen permisos: las instala cualquiera, solo para sí (07 · R11).
 - **R8.4** **La tarjeta de una persona, en el núcleo:** su nombre, su correo, sus roles y cuándo entró por última vez, con cambiarle los roles (R7.5), darla de baja o de alta. Sin sus sesiones ni sus celulares con huella.
 - **R8.5** **«Sin permiso», en el núcleo:** dice qué permiso falta, con «Ir a <primera opción>» y «Copiar el pedido»; sin el desplegable de quién lo tiene y quién lo da (R7.7).
 - **R8.6** **Los permisos de este capítulo en el núcleo:** «Ver las personas», «Administrar personas» y «Administrar roles», que en el núcleo da y quita los roles fijos. «Cortar sesiones y huellas» llega con la extensión.
 - **R8.7** **La extensión «Usuarios completo»:** la pestaña Roles (armar, cambiar, duplicar, buscar y borrar roles, también los fijos de la aplicación: R7.3, R7.12, R7.13), el filtro por rol, y en la tarjeta de cada persona sus sesiones y sus celulares con huella, con «Cerrar», «Cerrar todas», «Quitar» y «Se perdió un celular» (R5), con el permiso «Cortar sesiones y huellas»; y «Sin permiso» completo, con quién lo tiene y quién lo da (R7.7).
 - **R8.8** **Sin «Usuarios completo», un celular perdido:** se corta con «Se me perdió», desde Configuración de la persona en otro dispositivo (04 · R8), o dándola de baja, que corta todo, y de alta otra vez (R4).
 - **R8.9** **Desinstalar «Usuarios completo»** no deja mientras alguna persona activa tenga un rol que no sea fijo: dice quiénes, para darles roles fijos antes (07 · R4.3). Al desinstalarla, los roles fijos de la aplicación vuelven a sus permisos de R8.2; los roles armados se guardan y vuelven al instalarla de nuevo (07 · R4.5).
+- **R8.10** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -282,6 +285,13 @@ El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** ro
   no se guarda. Lo mismo con «Administrar roles».
 - **E05** **Dado** dos personas activas con «Administrar personas», **cuando** cada una da de baja a
   la otra al mismo tiempo, **entonces** solo una de las dos bajas se guarda.
+
+- **E92** **Dado** un único Superadministrador activo y «IA» instalada, **cuando** alguien abre su
+  tarjeta, **entonces** no están dar de baja, cerrar sesiones ni quitar el celular con huella, y un
+  aviso dice «Es el único que puede cargar la clave de la IA».
+- **E93** **Dado** un único Superadministrador activo, sin «IA» y en una aplicación que no le suma
+  permisos propios, **cuando** alguien abre su tarjeta, **entonces** esos botones tampoco están, no
+  hay aviso, y el servidor rechaza darlo de baja.
 
 ### Las personas
 

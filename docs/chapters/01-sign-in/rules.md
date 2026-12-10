@@ -1,7 +1,7 @@
 # 01 · Entrar: reglas
 
 Entrar y salir de la aplicación, y el marco vacío al que se llega. Las personas, los roles y las
-sesiones de otros dispositivos están en el capítulo 02. Las reglas generales (el marco, el teclado,
+sesiones de otros dispositivos están en el capítulo 02. Las reglas generales (el marco, el foco,
 la conexión, los formatos) están en el [capítulo 00](../00-app/rules.md).
 
 **Estado:** aprobado.
@@ -28,15 +28,15 @@ la conexión, los formatos) están en el [capítulo 00](../00-app/rules.md).
   mientras se ve, renueva sola lo que necesita Google antes de que venza, y al volver a la vista un
   dispositivo que estuvo dormido. Si igual llegara vencido, dice «Pasó mucho tiempo desde que se
   abrió la entrada: tocá «Continuar con Google» otra vez.».
-  - El botón de Google es el de Google, dibujado en su propio marco: no tiene letra con Alt
-    (00 · R2.8) ni lo recorren las flechas; se llega a él con Tab.
+  - El botón de Google es el de Google, dibujado en su propio marco: se llega a él con el
+    mouse o con Tab, como a cualquier botón. La entrada no tiene atajos de teclado (13 · R1.5).
   - Sigue el modo de la entrada (00 · R11): en modo claro, con el tema claro de Google; en modo
     oscuro, con el oscuro. Al cambiar de modo, cambia con él.
   - Mientras Google lo dibuja, su lugar, del mismo tamaño, muestra que está cargando, con las
     esperas de 00 · R7: nada antes de 300 ms; después, una línea fina con un tramo que la recorre;
     pasado 1 s, «Conectando con Google…». Cuando llega, la línea se completa y el botón aparece
     desde ella, sin que nada de la entrada se mueva. Si a los 8 s no llegó, dice «Google no
-    responde · Reintentar», y «Reintentar» (Alt R) lo pide de nuevo. Sin conexión dice «Sin
+    responde · Reintentar», y «Reintentar» lo pide de nuevo. Sin conexión dice «Sin
     internet, Google no carga», y al volver la conexión lo pide de nuevo solo.
 - **R2.2 La huella en el celular.** La primera vez que alguien entra con Google en un celular, la
   aplicación le ofrece, una sola vez, «¿Entrar con la huella la próxima vez?». Si dice que sí, el
@@ -224,6 +224,7 @@ enviar es «Salir» (R5.2).
 
 - **R8.1** **Este capítulo es del núcleo:** entero (07 · R1.1).
 - **R8.2** **Entrar sin conexión con la huella es de la extensión «Sin conexión» (08):** sin ella, sin conexión no se entra en ningún dispositivo: el celular dice «Sin conexión no se puede entrar» y la entrada vuelve sola al volver la conexión.
+- **R8.3** **Sin la extensión «Atajos de teclado» (13):** el marco vacío se usa con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). La entrada no tiene atajos, con o sin la extensión (13 · R1.5).
 
 ## Escenarios
 

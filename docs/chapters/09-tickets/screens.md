@@ -9,7 +9,7 @@ en [rules.md](rules.md); acá se nombran por su número.
 Valen para todas, salvo que se diga otra cosa:
 
 - **En el celular y en la computadora,** con las mismas reglas y los mismos textos, cortos en los
-  dos: lo que explica va en una ayuda «?» o en un desplegable (00 · R3.2). En la computadora todo se hace con el teclado; en el
+  dos: lo que explica va en una ayuda «?» o en un desplegable (00 · R3.2). En la computadora todo se hace con el mouse y, con la extensión «Atajos de teclado» (13), también con el teclado; en el
   celular, con una mano y sin desplazarse al costado.
 - **Los estados de siempre:** cargando (00 · R7), sin conexión (gris con lo último que se vio y
   «Reintentar», R1.6), sin permiso (00 · R1.8, 02 · R7.7) y vacía (su título y la acción; la explicación en «?», 00 · R3.6).
@@ -44,7 +44,7 @@ lo que se quiere mejorar), en su «?» (00 · R3.6).
 **Sin conexión:** la lista se ve gris, con «Reintentar»; los avisos «Sin mandar» y «Nuevo aviso»
 siguen andando.
 
-**Teclado (computadora):** una letra fija para «Nuevo aviso»; ↑ ↓ recorren los avisos; Enter abre
+**Atajos de arranque (computadora, con «Atajos de teclado»):** una letra fija para «Nuevo aviso»; ↑ ↓ recorren los avisos; Enter abre
 el elegido. En «Otras cosas» de un aviso «Sin mandar», cambiarlo y descartarlo; en «Otras cosas» de la pantalla,
 el paso a «Todos» y a «Errores sin aviso».
 
@@ -73,8 +73,8 @@ lo que se tenía, tal como estaba (R2.6).
 
 **Errores, en el lugar:** falta el texto; una foto de un formato que no se acepta; el tope de fotos.
 
-**Teclado (computadora):** una tecla abre «Avisar» desde cualquier pantalla, igual en toda la
-aplicación, y no cuenta en el tope de cada pantalla (00 · R2.8); una letra fija manda; Esc cierra
+**Atajos de arranque (computadora, con «Atajos de teclado»):** una tecla abre «Avisar» desde cualquier pantalla, igual en toda la
+aplicación, y no cuenta en el tope de cada pantalla (13 · R3.1); una letra fija manda; Esc cierra
 sin perder lo escrito. En «Otras cosas» del aviso, agregar fotos, «Qué pasos van», «Me frena el trabajo»
 y «Descartar».
 
@@ -111,7 +111,7 @@ Todo lo de un aviso. Se llega desde «Mis avisos» o desde «Todos».
 **Si otro lo cambió mientras tanto:** el cambio de estado no se guarda y se ve el estado nuevo
 (R6.8).
 
-**Teclado (computadora):** letras fijas para escribir un mensaje y para cambiar el estado; Esc
+**Atajos de arranque (computadora, con «Atajos de teclado»):** letras fijas para escribir un mensaje y para cambiar el estado; Esc
 vuelve a la lista. En «Otras cosas» del aviso, reabrirlo, «Igual al…», «Separar» y bajarlo en un
 archivo.
 
@@ -136,7 +136,7 @@ Los avisos de todas las personas. Con «Atender mejoras y errores».
 **Vacía:** «No hay avisos sin atender»; con filtros, «Ningún aviso con estos filtros», con «Sacar
 los filtros».
 
-**Teclado (computadora):** ↑ ↓ recorren; Espacio elige uno para bajar; Enter lo abre. Los filtros
+**Atajos de arranque (computadora, con «Atajos de teclado»):** ↑ ↓ recorren; Espacio elige uno para bajar; Enter lo abre. Los filtros
 (tipo, estado, persona y «Me frena el trabajo») y bajar los elegidos, en «Otras cosas» de la pantalla.
 
 **Celular:** a la vista, los tres números de arriba; los filtros, en «Otras cosas» de la pantalla (R6.2).

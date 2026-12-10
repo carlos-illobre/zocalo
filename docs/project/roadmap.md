@@ -4,18 +4,18 @@ Lo previsto, por etapa y por módulo. Lo que falta se hace en las etapas de trab
 [constitución](constitution.md) («Las etapas del proyecto»). Este archivo es la fuente de verdad de las
 tareas: los issues de GitHub no se usan.
 
-Zócalo nació separando lo genérico de Ferrebress, la primera aplicación hecha con él (ADR-022). Las
+Zócalo nació separando lo genérico de la primera aplicación hecha con él (ADR-022). Las
 reglas de cada capítulo ya estaban aprobadas allá y valen acá; el código, el kit visual, las maquetas
-y los diseños técnicos de los módulos siguen en Ferrebress hasta que se muden (etapa 2c, abajo).
-Mientras tanto, «Hecho» quiere decir hecho y probado por Carlos en Ferrebress.
+y los diseños técnicos de los módulos siguen en la primera aplicación hasta que se muden (etapa 2c, abajo).
+Mientras tanto, «Hecho» quiere decir hecho y probado por Carlos en la primera aplicación.
 
 ## Etapas de trabajo
 
 | Etapa | Qué abarca | Estado |
 |---|---|---|
-| 1. Análisis | Las reglas y las pantallas de los trece capítulos | Aprobado |
-| 2. Diseño gráfico | La maqueta de todas las pantallas, con el [lenguaje visual](../design/visual-language.md). Pendientes: la tienda de extensiones (07), conectar una IA (11) y lo que cambia en las versiones simplificadas de 02, 04 y 06 | La maqueta final está en Ferrebress; se muda con T002 |
-| 2c. Separar Zócalo | Lo genérico pasa de Ferrebress a Zócalo: la documentación, el kit visual y las maquetas genéricas, los diseños técnicos y el código | En curso: la documentación, hecha (T001); falta lo demás |
+| 1. Análisis | Las reglas y las pantallas de los catorce capítulos | Aprobado, salvo Atajos de teclado (13): reglas por aprobar |
+| 2. Diseño gráfico | La maqueta de todas las pantallas, con el [lenguaje visual](../design/visual-language.md). La tienda de extensiones (07) y conectar una IA (11), hechas en la maqueta 1.5. Pendientes: atajos de teclado (13) y lo que cambia en las versiones simplificadas de 02, 04 y 06 | La maqueta final está en la primera aplicación; se muda con T002 |
+| 2c. Separar Zócalo | Lo genérico pasa de la primera aplicación a Zócalo: la documentación, el kit visual y las maquetas genéricas, los diseños técnicos y el código | En curso: la documentación, hecha (T001); falta lo demás |
 | 3. Diseño técnico | El diseño de Zócalo como paquete: cómo se engancha la aplicación en cada punto con nombre, la aplicación de prueba mínima y las entregas | Pendiente |
 | 4. Construcción | Las entregas, en el orden que fije Carlos. La primera es mudar el código (T004) sin cambiar lo que hace | Pendiente |
 | 5. Manual | El manual de lo que trae Zócalo, que cada aplicación toma | Pendiente |
@@ -28,7 +28,7 @@ El mismo nombre se usa en el capítulo (`docs/chapters/NN-<module>/`), en el dis
 
 | # | Módulo | Qué cubre | Depende de | Estado |
 |---|---|---|---|---|
-| 00 | `app` | Las reglas generales: el marco, el menú, el teclado, la conexión, la versión nueva, el manual, las esperas, los formatos, los colores | — | Reglas aprobadas; cada regla se construye con el primer módulo que la necesita |
+| 00 | `app` | Las reglas generales: el marco, el menú, el foco y «Otras cosas», la conexión, la versión nueva, el manual, las esperas, los formatos, los colores | — | Reglas aprobadas; cada regla se construye con el primer módulo que la necesita |
 | 01 | `sign-in` | Entrar (Google, la huella del celular, la computadora con el celular) y salir | 00 | Hecho |
 | 02 | `users` | **a.** Personas y sesiones. **b.** Roles y permisos | a: 01; b: 02a | a y b hechas |
 | 03 | `device-link` | **a.** Vínculo y espejo entre el celular y la computadora. **b.** El lector de códigos y las fotos para la computadora | a: 01, 02b; b: 03a | a y b hechas |
@@ -41,6 +41,7 @@ El mismo nombre se usa en el capítulo (`docs/chapters/NN-<module>/`), en el dis
 | 10 | `ai` | La clave, los interruptores, el tope del gasto y el chat con la IA, para los usos que ponga la aplicación | 06a, 07 | Reglas aprobadas |
 | 11 | `mcp` | Conectar una IA de afuera por MCP, que usa las funciones de la aplicación como la persona que la conectó | 07, 02b, 05 | Reglas y maqueta 1.5 aprobadas |
 | 12 | `processes` | Los procesos del negocio, dibujados | 02b | Reglas aprobadas |
+| 13 | `keyboard-shortcuts` | La navegación con las flechas, las letras con Alt, las teclas de cada pantalla y cambiarlas, en la computadora | 00, 07 | Reglas por aprobar |
 
 ## El núcleo y las extensiones
 
@@ -63,24 +64,25 @@ la tienda (07). Cada aplicación suma las suyas (07 · R7.2, «Las extensiones d
 | 10 | `ai` | — | IA |
 | 11 | `mcp` | — | Conectar una IA |
 | 12 | `processes` | — | Procesos |
+| 13 | `keyboard-shortcuts` | — (sin ella, todo con el mouse y el teclado del navegador) | Atajos de teclado |
 
 ## Etapa 2c: separar Zócalo
 
 - [x] T001 [agente] La documentación genérica: los capítulos 00 a 12, reescritos sin palabras de un
   rubro y con sus puntos «Lo que pone la aplicación»; qué necesita internet; la constitución, el
-  glosario, la arquitectura, los ADR (001 a 022) y el lenguaje visual. Ferrebress quedó con lo suyo y
+  glosario, la arquitectura, los ADR (001 a 022) y el lenguaje visual. La primera aplicación quedó con lo suyo y
   nombra las reglas de Zócalo.
-- [ ] T002 [agente] Mudar el kit visual y las maquetas genéricas desde `docs/design/` de Ferrebress (el
+- [ ] T002 [agente] Mudar el kit visual y las maquetas genéricas desde `docs/design/` de la primera aplicación (el
   kit de la versión 1.5, sus muestrarios, sus notas de diseño y las maquetas de las pantallas de los
   capítulos de Zócalo), con el logo y los colores de ejemplo en un lugar marcado. Después de que
   termine el diseñador que hoy trabaja en esa carpeta.
 - [ ] T003 [agente] Mudar el diseño técnico de los módulos genéricos (`docs/technical/modules/` de
-  Ferrebress, con sus revisiones), los pedidos que la aplicación hace sola (`mobile-data.md`) y la
+  la primera aplicación, con sus revisiones), los pedidos que la aplicación hace sola (`mobile-data.md`) y la
   revisión de la separación de la vista. Con la etapa 3.
 - [ ] T004 [agente] Mudar el código (etapa 3, primera entrega): la plataforma del servidor y de la
-  aplicación, las piezas de la vista, los módulos de los capítulos 00 a 12, las capas enchufables
+  aplicación, las piezas de la vista, los módulos de los capítulos 00 a 13, las capas enchufables
   (`packages/`) y los controles de `pnpm check`, con una aplicación de prueba mínima que llena cada
-  punto con nombre. Ferrebress pasa a usar el paquete sin cambiar lo que hace. Depende de T005.
+  punto con nombre. La primera aplicación pasa a usar el paquete sin cambiar lo que hace. Depende de T005.
 - [x] T005 [carlos] Decidir dónde se publica el paquete de Zócalo y cómo se prueba un cambio en Zócalo
   y en una aplicación a la vez: en el registro de paquetes de GitHub, público, y con los dos
   repositorios en un mismo espacio de trabajo (ADR-022).

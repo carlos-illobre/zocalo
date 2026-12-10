@@ -253,8 +253,14 @@ quita, el resto sigue andando igual.
   - **con el espejo en pausa** (R6), dice «El espejo está en pausa», con «Reanudar»; al reanudar, el
     celular recibe el pedido.
   Cerrar el lector en cualquiera de los dos, o cambiar de pantalla, lo cierra en los dos.
-- **R9.7** **En la computadora,** Alt + E abre «Escanear» donde la pantalla lo ofrece, y Esc lo cierra.
+- **R9.7** **En la computadora,** «Escanear» y cerrar el lector se tocan; con la extensión «Atajos de
+  teclado», su atajo de arranque es Alt + E, y Esc lo cierra (13 · R3.5).
 - **R9.8** **Lo leído no va a la auditoría;** lo que se hace con eso, sí, si su capítulo lo dice.
+- **R9.9** **Un lector de códigos de mostrador** (el que se conecta a la computadora y escribe como un
+  teclado) anda en cualquier búsqueda, con o sin la extensión «Atajos de teclado»: escribe el código y
+  aprieta Enter, que manda la búsqueda porque la búsqueda es un formulario y eso lo hace el navegador
+  (00 · R2.16). No hace falta tenerlo, porque el lector es la cámara del celular (R9.1); qué hace la búsqueda
+  con un código entero lo dice cada pantalla.
 
 ## 10. Las fotos para la computadora
 
@@ -300,6 +306,7 @@ quita, el resto sigue andando igual.
 - **R11.1** **Del núcleo:** vincular, cuánto dura, la conexión entre los dos, el indicador, desconectar y desvincular, el mecanismo de conexión, lo que queda anotado, el lector de códigos (R9) y las fotos para la computadora (R10) (R1 a R5, R7 a R10).
 - **R11.2** **El espejo (R6) es la extensión «Espejo»,** «Para vos», que instala cada persona solo para sí (07 · R11): sin ella, vinculados, cada dispositivo muestra su propia pantalla: el vínculo sirve para que la cámara del celular lea códigos y saque fotos para la computadora, y el indicador no ofrece el espejo. Con la extensión instalada, vale R6.
 - **R11.3** **Al desinstalar «Espejo»:** los vínculos siguen y los dos dispositivos dejan de mostrar la misma pantalla en su próximo pedido: cada uno se queda en la que tenía.
+- **R11.4** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -460,7 +467,8 @@ quita, el resto sigue andando igual.
   lector, **entonces** dice «No se puede usar la cámara» y cómo darle permiso, y deja tipear.
 - **E51** **Dado** el celular sin internet, **cuando** se abre el lector y lee un código, **entonces**
   lo lee igual.
-- **E52** **Dado** la computadora con el celular vinculado y conectado, **cuando** se aprieta Alt + E,
+- **E52** **Dado** la computadora con el celular vinculado y conectado, **cuando** se toca «Escanear» (o,
+  con «Atajos de teclado», se aprieta Alt + E),
   **entonces** el celular dice «La computadora quiere escanear»; **y cuando** se toca «Abrir la
   cámara» y lee un código, **entonces** el código queda en los dos y el lector se cierra en los dos.
 - **E53** **Dado** la computadora sin celular vinculado, **cuando** se pide escanear, **entonces** dice
@@ -480,6 +488,10 @@ quita, el resto sigue andando igual.
 - **E68** **Dado** el lector abierto en una pantalla que lee de corrido, **cuando** lee un código,
   **entonces** la cámara sigue abierta y lee el siguiente sin volver a tocar «Escanear»; se cierra
   cuando la persona la cierra, o sola a los 2 minutos sin leer nada.
+
+- **E76** **Dado** «Atajos de teclado» sin instalar y un lector de códigos de mostrador en la
+  computadora, **cuando** lee un código con el cursor en una búsqueda, **entonces** el código queda
+  escrito y la búsqueda se manda con su Enter.
 
 ### Las fotos para la computadora
 

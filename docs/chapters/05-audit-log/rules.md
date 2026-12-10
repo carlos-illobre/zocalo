@@ -133,15 +133,17 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
     al tocar un número del resumen o al prender el selector.
   - **Oculta o sin conexión**, no hay canal abierto. Al volver a la vista, o al volver la conexión,
     si está prendido se pone al día una vez sola.
-  - Si mientras mira le sacan el permiso, el canal se corta y ve «Ya no tenés permiso» (02 · R6.6).
+  - Si mientras mira le sacan el permiso, el canal se corta y ve «Ya no tenés permiso» (02 · R7.8).
 - **R4.7** **El detalle:** en la computadora está siempre abierto al lado de la lista y muestra la
-  acción elegida, que cambia al recorrer la lista con el teclado; al abrir, la primera. En el celular
+  acción elegida, que cambia al tocar otra (con «Atajos de teclado», también al recorrer la lista con
+  las flechas); al abrir, la primera. En el celular
   se abre al tocar una acción. Se ve todo lo que se guardó de ella (R2): qué pasó,
   cuándo, quién, a quién o a qué, lo que había antes y lo que quedó, el dispositivo, el navegador y
   la dirección de internet. Los nombres de las personas son solo texto: tocarlos, una o dos veces,
   es tocar la acción y no filtra. Para ver lo de una persona están «Hecho por» y «Hecho a».
-- **R4.8** En la computadora todo se hace con el teclado: recorrer la lista, abrir el detalle,
-  cambiar de página y llegar a los filtros (00 · capítulo 2).
+- **R4.8** En la computadora todo se hace con el mouse; con la extensión «Atajos de teclado», también
+  con el teclado: recorrer la lista, abrir el detalle, cambiar de página y llegar a los filtros (13 ·
+  R2).
 
 - **R4.9** **Arriba de la lista, un resumen** del período que muestran los filtros de fecha (al
   abrir, de hoy):
@@ -153,14 +155,14 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
     tramo de horas que tiene acciones (con más de 2.000 acciones en el día, que no entran en ese
     ancho, una raya por minuto, la más nueva de ese minuto); tocar la tira en cualquier punto abre
     la cinta en la acción más cercana a ese punto, sin tener que acertarle a una raya (R4.11). Con
-    el teclado, la abre en la más nueva.
+    «Atajos de teclado», el teclado la abre en la más nueva.
 - **R4.10** **Cada tipo de acción tiene su ícono,** que no se repite entre tipos y es el mismo en
   todas partes. Lo elige el capítulo que anota la acción, junto con su texto (R2.1). Un intento
   rechazado tiene su propio tipo y, por lo tanto, su propio ícono.
 - **R4.11** **La cinta: el día como una grabación.** Se abre en la computadora tocando la tira,
-  posada en la acción más cercana a donde se tocó, o con el teclado, posada en la acción más nueva
+  posada en la acción más cercana a donde se tocó, o con el teclado (con «Atajos de teclado»), posada en la acción más nueva
   (R4.9); y en el celular con «Ver el día», al lado del resumen. Ocupa toda la pantalla, sin el
-  menú; la × o Escape (en el celular, también atrás) vuelven a la lista como estaba.
+  menú; la × (con «Atajos de teclado», también Esc; en el celular, también atrás) vuelven a la lista como estaba.
   - Muestra un día entero, sin los filtros de la lista: el de la tira tocada o, con «Ver el día», el
     del resumen (si el período es de varios días, hoy). Arriba, los 7 días de la semana del día que
     se muestra, cada uno con su cantidad y sus colores; tocar uno cambia de día.
@@ -173,16 +175,16 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
     líneas. Tocar «Otras N» la abre: muestra una columna por cada una de esas personas, y tocarla de
     nuevo la vuelve a juntar. Con seis o menos, no hay «Otras». Aislar a alguien (abajo) vale
     también para una persona de «Otras».
-  - **El cabezal** está siempre en una acción: se arrastra (y se pega a la más cercana) o se pasa de a
-    una con ← → (en el celular, con los botones o deslizando). La acción del cabezal se lee entera
+  - **El cabezal** está siempre en una acción: se arrastra (y se pega a la más cercana) o, con
+    «Atajos de teclado», se pasa de a una con ← → (en el celular, de a una con los botones o deslizando). La acción del cabezal se lee entera
     abajo, como un subtítulo, con lo mismo que el detalle (R4.7).
   - **«Reproducir el día»** pasa el cabezal solo por todas las acciones, en orden (en la computadora,
     el día entero en unos 14 segundos; en el celular, una acción por segundo), y se detiene al tocar
     cualquier cosa o al llegar a la última. Con «reducir movimiento» en el dispositivo, salta de una a
     otra sin deslizarse.
   - **Aislar a alguien:** tocar la fila de una persona deja en primer plano lo que hizo y lo que
-    recibió, y el resto se apaga; ← → y «Reproducir» recorren solo eso. Tocarla de nuevo, o Escape, la
-    suelta.
+    recibió, y el resto se apaga; «Reproducir» (y ← →) recorren solo eso. Tocarla de nuevo (o, con «Atajos de teclado»,
+    Esc) la suelta.
   - Si el día tiene más de 2.000 acciones, la cinta no se abre y dice que hay demasiadas para verlas
     así, y que conviene usar la lista con filtros.
 
@@ -212,6 +214,7 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
 - **R7.2** **Lo que se anota no se borra al desinstalar una extensión:** ni al borrar sus datos (07 · R4.6): lo anotado de una extensión desinstalada se sigue viendo, con su grupo.
 - **R7.3** **Lo que hace una IA conectada (capítulo 11):** se anota como de la persona que la conectó, marcado «vía IA», con el nombre de la IA. Es la única excepción a «mirar no se anota» (R1): también se anota lo que la IA solo leyó, con qué consultó y no lo que le contestó la aplicación (11 · R8).
 - **R7.4** **Se puede filtrar «vía IA»:** para ver solo lo que hicieron las IA conectadas, con la extensión «Conectar una IA» instalada.
+- **R7.5** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -328,10 +331,10 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
 - **E35c** **Dado** el resumen con 4 rechazos, **cuando** se toca «Rechazos», **entonces** la lista
   muestra solo los rechazos del período del resumen, sin filtro por tipo; al tocarlo de nuevo, saca
   ese filtro.
-- **E35d** **Dado** la computadora, **cuando** se abre Quién hizo qué y se baja por la lista con el
+- **E35d** **Dado** la computadora con «Atajos de teclado», **cuando** se abre Quién hizo qué y se baja por la lista con el
   teclado, **entonces** el detalle muestra la primera acción y después cada acción a la que se llega,
   sin tocar nada más.
-- **E35** **Dado** la computadora, **cuando** se usa solo el teclado, **entonces** se recorre la
+- **E35** **Dado** la computadora con «Atajos de teclado», **cuando** se usa solo el teclado, **entonces** se recorre la
   lista, se abre el detalle, se cambia de página y se llega a cada filtro.
 
 - **E49** **Dado** Quién hizo qué recién abierto, **cuando** se mira el selector, **entonces** en la
@@ -364,16 +367,16 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
   texto abajo.
 - **E41** **Dado** el celular, **cuando** se toca «Ver el día», **entonces** se abre la cinta vertical
   del día del resumen; con un período de varios días, la de hoy.
-- **E42** **Dado** la cinta abierta, **cuando** se toca la ×, Escape o atrás, **entonces** se vuelve a
+- **E42** **Dado** la cinta abierta, **cuando** se toca la ×, Esc (con «Atajos de teclado») o atrás, **entonces** se vuelve a
   la lista con los mismos filtros, la misma página y la misma acción elegida.
 - **E43** **Dado** una acción de Graciela a Martín, **cuando** el cabezal está en ella, **entonces** una
   línea une la fila de Graciela con la de Martín y el subtítulo dice la acción entera.
-- **E44** **Dado** la cinta en una acción, **cuando** se pulsa →, **entonces** el cabezal pasa a la
+- **E44** **Dado** la cinta en una acción, con «Atajos de teclado», **cuando** se pulsa →, **entonces** el cabezal pasa a la
   acción siguiente del día; en la última, no se mueve.
 - **E45** **Dado** «Reproducir el día», **cuando** se toca, **entonces** el cabezal recorre las
   acciones en orden, cada una con su subtítulo, y se detiene en la última o al tocar cualquier cosa.
 - **E46** **Dado** la fila de Martín, **cuando** se toca, **entonces** quedan en primer plano lo que hizo
-  y lo que recibió, el resto se apaga, y ← → y «Reproducir» recorren solo eso; tocándola de nuevo se
+  y lo que recibió, el resto se apaga, y «Reproducir» (y, con «Atajos de teclado», ← →) recorren solo eso; tocándola de nuevo se
   suelta.
 - **E47** **Dado** los días de la semana arriba, **cuando** se toca «ayer», **entonces** la cinta muestra
   el día de ayer, con el cabezal en su primera acción.
@@ -382,7 +385,7 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
   «Otras 4», **entonces** se ven las cuatro por separado, y tocándola de nuevo se juntan.
 - **E48** **Dado** un día con más de 2.000 acciones, **cuando** se quiere abrir la cinta, **entonces** no
   se abre y dice que conviene usar la lista con filtros.
-- **E64** **Dado** la tira del día en la computadora, **cuando** se abre la cinta con el teclado,
+- **E64** **Dado** la tira del día en la computadora, con «Atajos de teclado», **cuando** se abre la cinta con el teclado,
   **entonces** el cabezal está en la acción más nueva del día.
 
 ### La conexión y la seguridad

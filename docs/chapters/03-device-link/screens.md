@@ -8,7 +8,7 @@
 
 ## 2. El lector de códigos
 
-Se abre encima de la pantalla que lo pide, con «Escanear» (en la computadora, también Alt + E), y se
+Se abre encima de la pantalla que lo pide, con «Escanear» (en la computadora, con «Atajos de teclado», también Alt + E), y se
 cierra solo al leer uno; en las pantallas que leen de corrido queda abierto y lee uno tras otro (R9.2). Por su funcionalidad; cómo se ve, cuando se haga la interfaz.
 
 **Muestra, en el celular:**
@@ -28,7 +28,8 @@ cierra solo al leer uno; en las pantallas que leen de corrido queda abierto y le
 - Vinculado y sin conectar: «Abrí la aplicación en el celular», y la caja para tipear (R9.6).
 - Con el espejo en pausa: «El espejo está en pausa», con «Reanudar», y la caja para tipear (R9.6).
 
-**Teclado (computadora):** el cursor arranca en la caja; Enter manda lo tipeado y Esc cierra.
+**Teclado (computadora):** el cursor arranca en la caja y Enter manda lo tipeado, como cualquier
+formulario; con «Atajos de teclado», Esc cierra (13).
 
 **Se espeja:** abierto en la computadora, se abre en el celular, y cerrarlo en uno lo cierra en los
 dos (R9.5, R9.6).
@@ -65,7 +66,7 @@ En la computadora es una franja abajo, encima de la pantalla que la pidió, que 
 mientras se ve, la pantalla deja lugar abajo para correr arriba de la franja lo que tapa (en una ficha, su
 acción principal).
 
-**Teclado (computadora):** Esc cancela el pedido.
+**Atajos de arranque (computadora, con «Atajos de teclado», 13):** Esc cancela el pedido.
 
 **Se espeja:** abierto en la computadora, se abre en el celular, y cancelarlo en uno lo cancela en los
 dos; cambiar de pantalla en la computadora también lo cierra (R10.7).

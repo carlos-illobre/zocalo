@@ -9,7 +9,7 @@ en [rules.md](rules.md); acá se nombran por su número.
 Valen para todas, salvo que se diga otra cosa:
 
 - **En el celular y en la computadora,** con las mismas reglas y los mismos textos, cortos en los
-  dos: lo que explica va en una ayuda «?» o en un desplegable (00 · R3.2). En la computadora todo se hace con el teclado; en el
+  dos: lo que explica va en una ayuda «?» o en un desplegable (00 · R3.2). En la computadora todo se hace con el mouse y, con la extensión «Atajos de teclado» (13), también con el teclado; en el
   celular, con una mano y sin desplazarse al costado, salvo el dibujo, que se recorre para los
   cuatro lados (R4.6).
 - **Los estados de siempre:** cargando (00 · R7), sin conexión (gris con lo último que se vio, la
@@ -39,7 +39,7 @@ La lista de los procesos. Con «Ver procesos».
 **Vacía:** dice que todavía no hay procesos dibujados; con «Dibujar procesos», ofrece crear el
 primero (R6.4).
 
-**Teclado (computadora):** letras fijas para crear un proceso y para ir al buscador; ↑ ↓ recorren
+**Atajos de arranque (computadora, con «Atajos de teclado»):** letras fijas para crear un proceso y para ir al buscador; ↑ ↓ recorren
 los procesos sin sacar el cursor del buscador; Enter abre el elegido.
 
 ## 2. El proceso
@@ -59,9 +59,10 @@ La versión vigente de un proceso, para leerla. Se llega desde la pantalla 1.
 - Con «Dibujar procesos»: «Dibujar» (pantalla 3), cambiar el nombre y para qué es, que se guardan
   al cambiarlos con «Deshacer» (R2.3), y borrar el proceso, con confirmación (R2.4).
 
-**Teclado (computadora):** las flechas recorren el dibujo siguiendo sus flechas; letras fijas para
-bajar y para dibujar; + y − agrandan y achican. En «Otras cosas» de la pantalla, cambiar el nombre y para
-qué es, y borrar el proceso.
+**Atajos de arranque (computadora, con «Atajos de teclado»):** las flechas recorren el dibujo siguiendo sus flechas; letras fijas para
+bajar y para dibujar; + y − agrandan y achican.
+
+**«Otras cosas» de la pantalla** (00 · R2.14): cambiar el nombre y para qué es, y borrar el proceso.
 
 ## 3. El editor
 
@@ -104,11 +105,12 @@ con «Reintentar» (R4.3); otra persona cambió el borrador, con quién y el bor
 
 **En el celular:** se toca una caja y se elige qué hacer con ella; nada pide arrastrar (R4.5).
 
-**Teclado (computadora):** las flechas recorren el dibujo siguiendo sus flechas; Enter cambia lo
+**Atajos de arranque (computadora, con «Atajos de teclado»):** las flechas recorren el dibujo siguiendo sus flechas; Enter cambia lo
 elegido; letras fijas Alt + P para agregar un paso, Alt + D para agregar una decisión, Alt + B para
 borrar y Alt + U para publicar (R4.5);
-↑ ↓ con Alt mueven lo elegido; los de siempre para deshacer y rehacer. En «Otras cosas» de lo elegido,
-cambiar quién lo hace, las respuestas de una decisión (agregar, cambiar y quitar) y a dónde va una
+↑ ↓ con Alt mueven lo elegido; los de siempre para deshacer y rehacer.
+
+**«Otras cosas»** (00 · R2.14): en la de lo elegido, cambiar quién lo hace, las respuestas de una decisión (agregar, cambiar y quitar) y a dónde va una
 flecha; en «Otras cosas» de la pantalla, ver la vigente, «Descartar el borrador» (o borrar el proceso),
 bajar el borrador y, en un proceso del sistema adaptado, «Ver el que trae la aplicación». «Ver la
 vigente» y «Ver el que trae la aplicación» están además a la vista, sin letra (00 · R2.14).

@@ -15,7 +15,8 @@ en [rules.md](rules.md).
   en ese dispositivo (los colores, del dispositivo), se guarda en el dispositivo y vale en el momento; con el espejo, cada uno
   muestra y cambia lo suyo; no va a Quién hizo qué; arriba «Así la
   tenés» y «Volver a como viene», que también devuelve el modo claro u oscuro a como está el
-  dispositivo, y los colores a Lavanda (R1).
+  dispositivo, y los colores a Lavanda; en la computadora, con la extensión «Atajos de teclado», el
+  mapa de atajos de la persona, para cambiar la tecla de cada acción (R1.12; 13).
 - **Animaciones:** prendidas de arranque; apagadas, nada se mueve por adorno, salvo la marca de
   espera y la barra de avance; si el sistema pide no animar, manda el sistema (R2).
 - **Colores:** cuatro paletas para elegir por su muestra (Lavanda, de arranque; Arcilla, Acero y
