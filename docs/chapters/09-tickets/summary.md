@@ -1,11 +1,13 @@
 # 09 · Mejoras y errores: resumen
 
-Avisar desde la aplicación que algo anda mal o pedir una mejora, y seguir qué pasa con el aviso.
-Reglas completas en [rules.md](rules.md).
+La librería «Mejoras y errores»: avisar desde la aplicación que algo anda mal o pedir una mejora, y
+seguir qué pasa con el aviso. Reglas completas en [rules.md](rules.md).
 
 **Estado:** reglas y pantallas aprobadas (etapa 1).
 
-**Entrega:** Extensión «Mejoras y errores», entera (R11).
+**Fija o como extensión:** «Mejoras y errores», entera, va fija o como extensión («Para todo el
+negocio»), como decida la aplicación; necesita entrar (01) y Personas (02); como extensión, al
+desinstalarla los avisos se guardan (R11).
 
 ## Lo decidido hasta ahora
 

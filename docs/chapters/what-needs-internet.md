@@ -1,9 +1,9 @@
 # Qué necesita internet
 
-Qué funciona sin conexión y qué no, en lo que trae Zócalo. **Cada capítulo actualiza esta tabla en su
+Qué funciona sin conexión y qué no, en cada librería de Zócalo. **Cada capítulo actualiza esta tabla en su
 paso 1**, y cada aplicación tiene la suya, con lo que ella suma.
 
-«Sin conexión» vale solo en un dispositivo, celular o computadora, que tiene prendido «Trabajar sin
+Con la librería «Sin conexión» (08), trabajar sin conexión vale solo en un dispositivo, celular o computadora, que tiene prendido «Trabajar sin
 conexión» en su Configuración (08 · R5), y hasta el tope de horas desde su último contacto con el
 servidor (08 · R4.3). Un dispositivo que no lo prendió necesita internet para todo: sin conexión,
 la pantalla se pone gris y solo deja salir o mandar un aviso de error o de mejora (09 · R4.1).
@@ -25,7 +25,7 @@ la pantalla se pone gris y solo deja salir o mandar un aviso de error o de mejor
 | 05 · Quién hizo qué | Consultar lo que hizo cada persona | No | El registro está en el servidor |
 | 06 · Administración | Ver y cambiar los ajustes para todos | No | Están en el servidor y valen para todos; sin conexión se ve gris lo último que se vio, con «Reintentar» |
 | 06 · Administración | Ver y revisar las anomalías, también «Hecho sin conexión» | No | Están en el servidor; sin conexión se ve gris lo último que se vio, con «Reintentar» |
-| 07 · Tienda de extensiones | Ver la tienda, instalar y desinstalar | No | Las extensiones se bajan del catálogo y se instalan en el servidor (07 · R1.3) |
+| 07 · Extensiones | Ver la tienda, instalar y desinstalar | No | Las extensiones se bajan del catálogo y se instalan en el servidor (07 · R1.3) |
 | 08 · Sin conexión | Entrar con la huella en el celular con «Trabajar sin conexión» prendido | Sí, hasta las horas que fija Administración desde el último contacto (de arranque, 24) | El celular verifica la huella y el servidor lo confirma al volver la conexión |
 | 08 · Sin conexión | Prender «Trabajar sin conexión» y bajar o poner al día la copia | No | La copia viene del servidor; sola se baja solo por Wi-Fi (08 · R5.5, R6.5) |
 | 08 · Sin conexión | Trabajar sin conexión: todo lo que esta tabla marca «Sí» | Sí, en el celular y en la computadora, hasta las horas que fija Administración desde el último contacto (de arranque, 24) | Pasado el tope hace falta que el servidor vuelva a ver el dispositivo (08 · R4.3) |

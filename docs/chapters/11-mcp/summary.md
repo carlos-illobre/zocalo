@@ -1,6 +1,6 @@
 # 11 · Conectar una IA: resumen
 
-Una IA de afuera, la de la persona, se conecta a la aplicación por MCP (el protocolo estándar para que
+La librería «Conectar una IA»: una IA de afuera, la de la persona, se conecta a la aplicación por MCP (el protocolo estándar para que
 una IA use las funciones de otro sistema) y hace lo que la persona le pide. Reglas completas en
 [rules.md](rules.md); las pantallas, en [screens.md](screens.md).
 
@@ -9,7 +9,9 @@ una IA use las funciones de otro sistema) y hace lo que la persona le pide. Regl
 **Lo que pone la aplicación:** sus funciones para una IA conectada, qué datos no salen nunca y qué
 textos son de afuera («Las funciones para una IA conectada»).
 
-**Entrega:** extensión «Conectar una IA». Se construye después del núcleo, primero solo para leer.
+**Fija o como extensión:** «Conectar una IA», entera, va fija o como extensión («Para todo el
+negocio»), como decida la aplicación; necesita Personas (02), Configuración (04), Quién hizo qué (05)
+y Administración (06). Se construye después de las que necesita, primero solo para leer.
 
 ## Cada regla en una línea
 

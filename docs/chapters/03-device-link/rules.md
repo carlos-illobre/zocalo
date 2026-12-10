@@ -1,12 +1,13 @@
 # 03 · Celular y computadora: reglas
 
-El celular y la computadora de una misma persona trabajan juntos. Se construye en dos etapas
+La librería del vínculo: el celular y la computadora de una misma persona trabajan juntos, y con la
+parte «Espejo», en la misma pantalla. Se construye en dos etapas
 (roadmap): **a. Vínculo y espejo** y **b. Lector de códigos y fotos** (la cámara del celular lee
 códigos y saca fotos para la computadora): primero el lector de códigos (sección 9) y después las
 fotos (sección 10, que la computadora se la pida al celular).
 
-**Lo que pone la aplicación:** qué pantallas leen códigos y cuáles leen de corrido (punto «El
-lector»), qué pantallas piden una foto, para qué y de qué tamaño (punto «Las fotos»), y qué se hace
+**Lo que pone la aplicación:** qué pantallas leen códigos y cuáles leen de corrido («El
+lector»), qué pantallas piden una foto, para qué y de qué tamaño («Las fotos»), y qué se hace
 con lo leído y con la foto, en el capítulo de cada pantalla.
 
 **Estado:** etapa a, aprobada; el lector de códigos, aprobado; las fotos, aprobadas.
@@ -181,7 +182,7 @@ quita, el resto sigue andando igual.
   confirmación) y lo escrito en un buscador o en un campo.
   - **Por la conexión directa,** el otro no repite lo que se pide al servidor: recibe lo que trajo el
     que lo pidió, así espejar no gasta datos de internet. **Salvo las fotos que la aplicación marque
-    así** (punto «Las fotos»), que pide cada uno.
+    así** («Las fotos»), que pide cada uno.
   - **Por el servidor,** cada uno pide lo suyo y viaja solo lo que se ve (lo escrito, lo abierto, lo
     elegido): reenviar por internet una respuesta costaría más que pedirla de nuevo.
   - **Se espeja lo que eligió la persona; lo que cada pantalla elige sola por su forma, no** (cuántos
@@ -231,7 +232,7 @@ quita, el resto sigue andando igual.
 - **R9.2** **Lee uno y se cierra solo:** vuelve a la pantalla con lo leído, en el lugar que lo pidió
   (una búsqueda o una caja). Para leer otro, se lo abre de nuevo. No hay botón «Enviar». La cámara se
   prende siempre con un toque de la persona, y se apaga sola a los 2 minutos sin leer nada.
-  **En las pantallas que la aplicación marca para leer de corrido** (punto «El lector»), **la cámara
+  **En las pantallas que la aplicación marca para leer de corrido** («El lector»), **la cámara
   queda abierta:** lee un código tras otro hasta que se la cierra, y qué hace con cada lectura lo
   dice su capítulo. Vale también
   cuando lee para la computadora (R9.5).
@@ -253,11 +254,11 @@ quita, el resto sigue andando igual.
   - **desconectados con «Desconectar»** (R5.1), dice «Están desconectados: reconectá para usar el celular», con «Reconectar» (R5.2); al
     reconectar, el celular recibe el pedido.
   Cerrar el lector en cualquiera de los dos, o cambiar de pantalla, lo cierra en los dos.
-- **R9.7** **En la computadora,** «Escanear» y cerrar el lector se tocan; con la extensión «Atajos de
+- **R9.7** **En la computadora,** «Escanear» y cerrar el lector se tocan; con «Atajos de
   teclado», su atajo de arranque es Alt + E, y Esc lo cierra (13 · R3.5).
 - **R9.8** **Lo leído no va a la auditoría;** lo que se hace con eso, sí, si su capítulo lo dice.
 - **R9.9** **Un lector de códigos de mostrador** (el que se conecta a la computadora y escribe como un
-  teclado) anda en cualquier búsqueda, con o sin la extensión «Atajos de teclado»: escribe el código y
+  teclado) anda en cualquier búsqueda, con o sin «Atajos de teclado»: escribe el código y
   aprieta Enter, que manda la búsqueda porque la búsqueda es un formulario y eso lo hace el navegador
   (00 · R2.16). No hace falta tenerlo, porque el lector es la cámara del celular (R9.1); qué hace la búsqueda
   con un código entero lo dice cada pantalla.
@@ -265,7 +266,7 @@ quita, el resto sigue andando igual.
 ## 10. Las fotos para la computadora
 
 - **R10.1** **La computadora le pide una foto al celular vinculado, por el espejo (R6),** para la
-  pantalla que la pide: las pantallas de la aplicación que piden una foto (punto «Las fotos»). El
+  pantalla que la pide: las pantallas de la aplicación que piden una foto («Las fotos»). El
   celular dice «La computadora quiere una foto» y para qué (lo dice la pantalla: «de Mesa ratona»), con «Sacar la foto», «Elegir de la galería» y «Cancelar»; la
   computadora dice «Esperando la foto del celular…», con «Cancelar». No hay un modo aparte ni un código
   que leer para empezar.
@@ -301,12 +302,12 @@ quita, el resto sigue andando igual.
 - **R10.9** **El pedido y la foto que viaja no van a la auditoría;** lo que se hace con la foto, sí, si
   su capítulo lo dice, como si se hubiera elegido en la computadora: es la misma persona.
 
-## 11. El núcleo y las extensiones
+## 11. Fija o como extensión
 
-- **R11.1** **Del núcleo:** vincular, cuánto dura, la conexión entre los dos, el indicador, desconectar y desvincular, el mecanismo de conexión, lo que queda anotado, el lector de códigos (R9) y las fotos para la computadora (R10) (R1 a R5, R7 a R10).
-- **R11.2** **El espejo (R6) es la extensión «Espejo»,** «Para vos», que instala cada persona solo para sí (07 · R11): sin ella, vinculados, cada dispositivo muestra su propia pantalla: el vínculo sirve para que la cámara del celular lea códigos y saque fotos para la computadora, y el indicador no ofrece el espejo. Con la extensión instalada, vale R6.
+- **R11.1** **La base de la librería va fija** en la aplicación que la toma; no cumple el molde de una extensión (07 · R13.3). Es: vincular, cuánto dura, la conexión entre los dos, el indicador, desconectar y desvincular, el mecanismo de conexión, lo que queda anotado, el lector de códigos (R9) y las fotos para la computadora (R10) (R1 a R5, R7 a R10). Necesita entrar (01) y Personas (02). **Si la aplicación no toma esta librería,** cada dispositivo trabaja solo: no hay vínculo, ni lector con la cámara del celular, ni fotos pedidas al celular, y el indicador del vínculo no está.
+- **R11.2** **El espejo (R6) es la parte «Espejo»,** que la aplicación suma fija o como extensión; como extensión es «Para vos», y la instala cada persona solo para sí (07 · R11). No necesita otra pieza; qué pasa al desinstalarla, en R11.3. Sin ella, vinculados, cada dispositivo muestra su propia pantalla: el vínculo sirve para que la cámara del celular lea códigos y saque fotos para la computadora, y el indicador no ofrece el espejo. Con «Espejo», vale R6.
 - **R11.3** **Al desinstalar «Espejo»:** los vínculos siguen y los dos dispositivos dejan de mostrar la misma pantalla en su próximo pedido: cada uno se queda en la que tenía.
-- **R11.4** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
+- **R11.4** **Sin «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con «Atajos de teclado» y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -547,7 +548,7 @@ quita, el resto sigue andando igual.
 - **E42** **Dado** dos dispositivos que se desconectan, se reconectan o pasan de directo a por el
   servidor, **cuando** se mira la auditoría, **entonces** no aparece nada de eso.
 
-### El núcleo y las extensiones
+### Fija o como extensión
 
 - **E72** **Dado** «Espejo» sin instalar y el celular y la computadora vinculados, **cuando** en la computadora se abre otra pantalla, **entonces** el celular sigue en su pantalla.
 - **E73** **Dado** «Espejo» sin instalar y el celular y la computadora vinculados, **cuando** en una pantalla de la computadora se pide leer un código, **entonces** el celular abre la cámara, lo lee y el código llega a esa pantalla de la computadora.

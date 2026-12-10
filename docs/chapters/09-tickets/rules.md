@@ -1,7 +1,7 @@
 # 09 · Mejoras y errores: reglas
 
-Avisar desde la aplicación que algo anda mal o pedir una mejora, y seguir qué pasa con el aviso.
-Avisar tiene que costar menos que contarlo de palabra: dos toques y una frase.
+La librería «Mejoras y errores»: avisar desde la aplicación que algo anda mal o pedir una mejora, y
+seguir qué pasa con el aviso. Avisar tiene que costar menos que contarlo de palabra: dos toques y una frase.
 
 **Estado:** reglas y pantallas aprobadas (etapa 1).
 
@@ -77,7 +77,7 @@ Avisar tiene que costar menos que contarlo de palabra: dos toques y una frase.
 
 ## 3. La captura, las fotos y los pasos
 
-- **R3.1** **La captura tapa lo privado,** lo que marca la aplicación (punto «Lo privado»,
+- **R3.1** **La captura tapa lo privado,** lo que marca la aplicación («Lo privado»,
   00 · R9.4): los datos de las personas de afuera y lo que pide un permiso de ver. Se tapa siempre,
   también si quien avisa tiene ese permiso: la captura la va a ver quien atiende y quien programa.
 - **R3.2** **La persona ve la captura ya tapada antes de mandar,** y la puede quitar. Lo que se
@@ -222,11 +222,11 @@ Avisar tiene que costar menos que contarlo de palabra: dos toques y una frase.
 - **R10.3** **Este capítulo no suma anomalías** (06 · R9): lo que alguien tiene que mirar ya está en
   su lista.
 
-## 11. El núcleo y las extensiones
+## 11. Fija o como extensión
 
-- **R11.1** **Este capítulo es la extensión «Mejoras y errores»:** entera. Sin ella no está Más → Mejoras y errores ni «Avisar», y «Algo salió mal» manda el error como un error sin aviso (00 · R12.4).
-- **R11.2** **Al desinstalarla:** los avisos se conservan y vuelven al instalarla de nuevo (07 · R4.5); los errores sin aviso se siguen guardando.
-- **R11.3** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
+- **R11.1** **Esta librería es «Mejoras y errores»,** entera. La aplicación la toma fija o como extensión, «Para todo el negocio» (07 · R13). Necesita entrar (01) y Personas (02). Sin ella no está Más → Mejoras y errores ni «Avisar», y «Algo salió mal» manda el error como un error sin aviso (00 · R12.4).
+- **R11.2** **Al desinstalarla,** si va como extensión: los avisos se conservan y vuelven al instalarla de nuevo (07 · R4.5); los errores sin aviso se siguen guardando.
+- **R11.3** **Sin «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con «Atajos de teclado» y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -428,7 +428,7 @@ Avisar tiene que costar menos que contarlo de palabra: dos toques y una frase.
   **cuando** alguien lee lo guardado sin entrar como quien lo escribió, **entonces** no puede leer
   el texto, la captura ni las fotos.
 
-### El núcleo y las extensiones
+### Fija o como extensión
 
 - **E74** **Dado** «Mejoras y errores» con 4 avisos, **cuando** se desinstala y se vuelve a instalar, **entonces** están los 4 avisos, con sus estados y sus mensajes.
 - **E75** **Dado** «Mejoras y errores» sin instalar, **cuando** se abre Más, **entonces** no está «Mejoras y errores».

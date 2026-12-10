@@ -1,11 +1,13 @@
 # 02 · Personas: resumen
 
-Quién puede entrar, autorizar y dar de baja, y las sesiones y celulares con huella de cada persona.
+La librería de las personas: quién puede entrar, autorizar y dar de baja, roles y permisos, y las
+sesiones y celulares con huella de cada persona.
 Reglas completas en [rules.md](rules.md).
 
 **Estado:** etapa a (personas y sesiones), aprobada. Etapa b (roles y permisos), aprobada; la pantalla de roles se rehace (R7.12 y R7.13, aprobadas).
 
-**Entrega:** Núcleo, en su versión simplificada; «Usuarios completo» es una extensión (R8).
+**Fija o como extensión:** la base va fija (es seguridad); «Usuarios completo» va fija o como
+extensión, como decida la aplicación (R8). Necesita entrar (01) y Quién hizo qué (05).
 
 **Lo que pone la aplicación:** sus grupos y sus permisos, cuáles incluyen a otros («Los permisos»),
 los que solo tiene el Superadministrador («Los permisos del Superadministrador») y sus roles fijos
@@ -51,14 +53,14 @@ los que solo tiene el Superadministrador («Los permisos del Superadministrador�
   cosas»; «Ya no tenés permiso» espera 5 s, y la cuenta se detiene mientras se tiene el mouse o el
   dedo encima (R7, R1.3, R4.3).
 
-## El núcleo y la extensión
+## Fija o como extensión
 
-- **El núcleo y «Usuarios completo»:** en el núcleo, la pestaña Usuarios (y Quién hizo qué): la lista, autorizar con
+- **La base y «Usuarios completo»:** en la base, la pestaña Usuarios (y Quién hizo qué): la lista, autorizar con
   roles fijos, cambiar nombre y correo, borrar a quien nunca entró, baja y alta; la tarjeta, sin sesiones ni
   huellas; «Sin permiso» corto. Roles fijos: Superadministrador, Administrador y los que pone la aplicación;
-  los permisos de una extensión van al Administrador y al Superadministrador, nunca a un rol fijo de la
-  aplicación. No se desinstala con una persona activa con un rol armado; al desinstalarla, los roles fijos de
-  la aplicación vuelven a lo de fábrica. La extensión suma Roles, el filtro por rol, las sesiones y huellas de
+  los permisos de una pieza van al Administrador y al Superadministrador, nunca a un rol fijo de la
+  aplicación. Como extensión, no se desinstala con una persona activa con un rol armado; al desinstalarla, los roles fijos de
+  la aplicación vuelven a lo de fábrica. «Usuarios completo» suma Roles, el filtro por rol, las sesiones y huellas de
   cada persona con «Se perdió un celular» y «Sin permiso» completo. Sin ella, un celular perdido se corta con
   «Se me perdió» o con baja y alta (R8).
 

@@ -1,6 +1,6 @@
 # 13 · Atajos de teclado: reglas
 
-Todo lo del teclado que no es lo que el navegador hace solo: la navegación con las flechas, las
+La librería «Atajos de teclado»: todo lo del teclado que no es lo que el navegador hace solo: la navegación con las flechas, las
 letras con Alt y sus marcas, las teclas de cada pantalla, el mapa de atajos y cambiar la tecla de cada
 acción. El resumen está en [summary.md](summary.md); las pantallas, en [screens.md](screens.md).
 
@@ -11,24 +11,25 @@ arranque»), con las mismas reglas que las de Zócalo.
 
 ## 1. Qué es
 
-- **R1.1** **Es la extensión «Atajos de teclado»,** «Para vos» (07 · R11): la instala cada persona,
-  solo para sí, y vale en todas las computadoras donde entra. No trae permisos ni toca lo de los
-  demás.
+- **R1.1** **Esta librería es «Atajos de teclado»,** que la aplicación toma fija o como extensión
+  (07 · R13). Como extensión es «Para vos» (07 · R11): la instala cada persona, solo para sí, y vale
+  en todas las computadoras donde entra; fija, la tiene cada persona sin instalarla. No trae permisos
+  ni toca lo de los demás.
 - **R1.2** **Vale solo en la computadora:** en el celular no aparece nada de ella, ni sus teclas, ni
-  sus marcas, ni su lugar en Configuración. En la tienda se ve igual en los dos, para instalarla desde
-  cualquiera.
+  sus marcas, ni su lugar en Configuración. Como extensión, en la tienda se ve igual en los dos, para
+  instalarla desde cualquiera.
 - **R1.3** **Sin ella, todo se hace con el mouse o con el dedo,** y con el teclado solo lo que el
   navegador hace por defecto (00 · R2.16): Tab y Mayús + Tab pasan de una cosa que se puede tocar a la
   otra, Enter y Espacio tocan el botón que tiene el cursor, Enter manda la búsqueda en la que se
   escribió (la búsqueda es un formulario) y Esc cierra lo que el navegador cierra solo (una lista
   desplegable, una ventana del propio navegador). La aplicación no escucha ninguna otra tecla.
-  **El lector de códigos de mostrador anda igual,** con o sin la extensión: escribe el código en la
+  **El lector de códigos de mostrador anda igual,** con o sin «Atajos de teclado»: escribe el código en la
   búsqueda y aprieta Enter, que la manda (03 · R9.9).
 - **R1.4** **Una tecla hace siempre lo mismo que su botón,** con sus mismas reglas: su permiso, si se
   apaga sin conexión y si pide confirmar. Nada se hace solo con el teclado: todo lo que tiene una
   tecla se puede hacer también con el mouse.
-- **R1.5** **En la entrada (01), antes de saber quién es, no hay atajos:** se usa como sin la
-  extensión. Los atajos valen desde que la persona entró.
+- **R1.5** **En la entrada (01), antes de saber quién es, no hay atajos:** se usa como sin «Atajos
+  de teclado». Los atajos valen desde que la persona entró.
 
 ## 2. La navegación
 
@@ -112,7 +113,7 @@ las flechas no se cambia (R5.2).
   | Alt + . | Abre «Otras cosas» (R2.8) |
   | Alt O | Cambia el modo, como el sol y la luna (00 · R11.2) |
   | Alt + Mayús + O | Oculta o muestra los importes sensibles, como el ojo (00 · R1.13) |
-  | Alt + Mayús + A | Abre «Avisar», con la extensión «Mejoras y errores» (09 · pantalla 2) |
+  | Alt + Mayús + A | Abre «Avisar», con «Mejoras y errores» (09 · pantalla 2) |
   | Alt + E | Abre «Escanear» donde la pantalla lo ofrece (03 · R9.5); Esc lo cierra |
 
 ## 4. Las teclas de cada pantalla
@@ -120,15 +121,15 @@ las flechas no se cambia (R5.2).
 - **R4.1** **Cada capítulo dice los atajos de arranque de sus pantallas:** las letras con Alt, una
   tecla sola que use una pantalla (como «/» para ir a la búsqueda o + y − para agrandar y achicar un
   dibujo), Enter para la acción de una hoja (como confirmar) y una tecla de función, si alguna pantalla
-  la usa. Los de Zócalo, en sus capítulos; los de la aplicación, en los suyos (punto «Los atajos de
+  la usa. Los de Zócalo, en sus capítulos; los de la aplicación, en los suyos («Los atajos de
   arranque»). Todos siguen R3 y se cambian como dice R5.
 - **R4.2** **Una tecla sola, sin Alt ni Ctrl,** vale solo cuando el cursor no está en una caja de
   texto, para no escribir en ella; con el cursor en una caja, la tecla escribe.
 
 ## 5. Cambiar los atajos
 
-- **R5.1** **En Configuración → Atajos de teclado** (04), en la computadora, con la extensión
-  instalada, haya o no «Configuración completa»: la lista de las acciones con su tecla, primero las
+- **R5.1** **En Configuración → Atajos de teclado** (04), en la computadora, con «Atajos de
+  teclado», haya o no «Configuración completa»: la lista de las acciones con su tecla, primero las
   que valen en toda la aplicación y después las de cada pantalla, agrupadas por parte del menú. **Se
   toca una, se aprieta la tecla nueva y queda,** sin «Guardar». Mientras espera la tecla, el renglón
   dice «Apretá la tecla nueva» y Esc lo deja como estaba. Tiene un buscador por el nombre de la
@@ -171,22 +172,22 @@ las flechas no se cambia (R5.2).
   (00 · R11.8).
 - **R6.2** **El manual y las ayudas muestran las teclas de la persona:** las que eligió o, si no
   tocó nada, las de arranque. Abierto sin haber entrado (00 · R6.2), el manual muestra las de
-  arranque. Sin la extensión, el manual y las ayudas no muestran teclas, salvo en el capítulo que
-  explica la extensión; con el manual en «Celular», tampoco.
+  arranque. Sin «Atajos de teclado», el manual y las ayudas no muestran teclas, salvo en el capítulo
+  que la explica; con el manual en «Celular», tampoco.
 
-## 7. El núcleo y las extensiones
+## 7. Fija o como extensión
 
-- **R7.1** **Este capítulo es la extensión «Atajos de teclado»:** entera.
-- **R7.2** **Al instalarla,** los atajos valen en todas las computadoras de la persona con su próximo
+- **R7.1** **Esta librería es «Atajos de teclado»,** entera, fija o como extensión. Necesita el marco (00) y Configuración (04), donde está su mapa de atajos.
+- **R7.2** **Al instalarla,** si va como extensión, los atajos valen en todas las computadoras de la persona con su próximo
   pedido al servidor, sin recargar (00 · R12.6).
-- **R7.3** **Al desinstalarla,** cada computadora de la persona vuelve a lo de R1.3 con su próximo
+- **R7.3** **Al desinstalarla,** si va como extensión, cada computadora de la persona vuelve a lo de R1.3 con su próximo
   pedido; lo que había elegido queda guardado y vuelve al instalarla de nuevo (07 · R4.5).
 - **R7.4** **Con «Espejo»** (03 · R6), cada dispositivo usa sus teclas: el celular no tiene, y lo que
   hace una tecla en la computadora se espeja como si se hubiera tocado su botón.
 
 ## Escenarios
 
-### Sin la extensión
+### Sin «Atajos de teclado»
 
 - **E01** **Dado** «Atajos de teclado» sin instalar, **cuando** se mantiene apretado Alt en cualquier
   pantalla de la computadora, **entonces** no se ve ninguna letra y Alt + cualquier letra no hace nada
@@ -195,14 +196,14 @@ las flechas no se cambia (R5.2).
   aprieta Enter o Espacio sobre un botón, **entonces** se hace lo de ese botón.
 - **E03** **Dado** «Atajos de teclado» sin instalar y un lector de códigos de mostrador, **cuando** se
   lee un código con el cursor en la búsqueda, **entonces** el lector lo escribe, aprieta Enter y la
-  búsqueda se manda, como con la extensión.
+  búsqueda se manda, como con «Atajos de teclado».
 - **E04** **Dado** «Atajos de teclado» sin instalar, **cuando** se aprietan las flechas en una lista,
   **entonces** no aparece la marca, y cada renglón se abre tocándolo con el mouse.
 
 ### La navegación
 
 - **E05** **Dado** una pantalla con una caja principal en la computadora, **cuando** se abre,
-  **entonces** el cursor está en esa caja (00 · R2.2), y con la extensión ↑ y ↓ ya mueven la marca.
+  **entonces** el cursor está en esa caja (00 · R2.2), y con «Atajos de teclado» ↑ y ↓ ya mueven la marca.
 - **E06** **Dado** el cursor en la caja principal, **cuando** se tocan ↑ o ↓, **entonces** la marca
   recorre los renglones de la lista y el cursor sigue en la caja.
 - **E07** **Dado** el cursor en la caja principal con «mapa» escrito y el cursor al final, **cuando**
@@ -311,15 +312,15 @@ las flechas no se cambia (R5.2).
   esa pantalla, **entonces** dice Alt + Y.
 - **E45** **Dado** el manual abierto desde la entrada, sin haber entrado, **cuando** se lee una tarea
   con teclas, **entonces** muestra las de arranque.
-- **E46** **Dado** el celular con la extensión instalada, **cuando** se abre Configuración,
+- **E46** **Dado** el celular con «Atajos de teclado» instalada, **cuando** se abre Configuración,
   **entonces** no está «Atajos de teclado»; y en la computadora, sí.
 
-### La extensión
+### Como extensión
 
 - **E47** **Dado** «Atajos de teclado» sin instalar, **cuando** la persona la instala desde la tienda,
   **entonces** con el próximo pedido de cada computadora donde tiene sesión, sin recargar, valen las
   letras con Alt y la navegación con las flechas; las demás personas siguen sin ella.
-- **E48** **Dado** tres atajos cambiados, **cuando** la persona desinstala la extensión y la vuelve a
+- **E48** **Dado** tres atajos cambiados, **cuando** la persona desinstala «Atajos de teclado» y la vuelve a
   instalar, **entonces** los tres están como los había dejado.
 - **E49** **Dado** la entrada abierta en una computadora, **cuando** se aprieta Alt O, **entonces** no
   pasa nada; el sol y la luna se toca con el mouse o se alcanza con Tab.

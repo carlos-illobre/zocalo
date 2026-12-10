@@ -1,6 +1,6 @@
 # 04 · Configuración del dispositivo: reglas
 
-Lo que cada persona elige para sí misma. Se construye en dos etapas (roadmap): **a. Preferencias
+La librería de la configuración del dispositivo: lo que cada persona elige para sí misma. Se construye en dos etapas (roadmap): **a. Preferencias
 del dispositivo** (R1 a R5, y los colores, R11) y **b. Lo tuyo** (R6 a R10): mis celulares con
 huella, mis sesiones en otros dispositivos, cortar mi propio celular perdido y el nombre del
 dispositivo. Lo que un Administrador fija para todos está en Administración (capítulo 06).
@@ -12,7 +12,7 @@ dispositivo. Lo que un Administrador fija para todos está en Administración (c
 - **El vínculo entre celular y computadora** no se repite en Configuración: se ve y se maneja
   entero desde su indicador (03 · R4), como eligió Carlos.
 - **Ver los importes con decimales no es una preferencia de cada persona:** cuántos decimales lleva
-  cada importe lo fija la aplicación, igual para todos (punto «Los formatos», 00 · R8.2).
+  cada importe lo fija la aplicación, igual para todos («Los formatos», 00 · R8.2).
 - **El formato de la fecha no se elige:** en el país todos los dispositivos la muestran igual (día,
   mes y año) y la opción cambiaría poco. Va en el orden día, mes y año: en las listas, «hoy», «ayer» y
   el día y el mes; en las fichas, las planillas y lo impreso, entera (00 · R8.5).
@@ -56,7 +56,7 @@ dispositivo. Lo que un Administrador fija para todos está en Administración (c
   los dos, después queda un recibo con lo cortado. Mientras alguna no exista, aparece con «Pronto»
   (00 · R1.3).
 - **R1.9** **En la computadora, cada preferencia se alcanza con Tab** y se cambia con Espacio, como lo
-  hace el navegador (00 · R2.16). Con la extensión «Atajos de teclado», cada una tiene además su atajo
+  hace el navegador (00 · R2.16). Con «Atajos de teclado», cada una tiene además su atajo
   de arranque con Alt + letra (13 · R3).
 - **R1.10** **«Así la tenés»:** arriba, un resumen de una línea con lo elegido en cada preferencia de
   este dispositivo, también los colores («Con movimiento · 14:30 · Lavanda · En el navegador»), para
@@ -69,7 +69,7 @@ dispositivo. Lo que un Administrador fija para todos está en Administración (c
   colores son del dispositivo, no de la persona: vuelven para cualquiera que use ese dispositivo. No
   toca «Trabajar sin conexión», que tiene sus propias reglas (R5), ni instalar. Ya como viene
   (también el modo, sin elegir, y los colores en Lavanda), no aparece.
-- **R1.12** **«Atajos de teclado»,** en la computadora y con esa extensión instalada: el mapa de
+- **R1.12** **«Atajos de teclado»,** en la computadora y con «Atajos de teclado»: el mapa de
   atajos de la persona, donde cambia la tecla de cada acción (13 · R5, R6). No es una preferencia de
   este dispositivo: vale en todas las computadoras de la persona. «Volver a como viene» de R1.11 no la
   toca: tiene el suyo (13 · R5.6).
@@ -111,7 +111,7 @@ dispositivo. Lo que un Administrador fija para todos está en Administración (c
 - **R4.4** **Se desinstala desde el sistema,** como cualquier aplicación. La aplicación no tiene un
   botón para eso.
 - **R4.5** **En el celular, una sola vez después de entrar,** si se puede instalar y no está instalada,
-  un aviso lo ofrece: «Instalá Nombre para abrirla desde un ícono», con el nombre de la aplicación (punto «La marca»), con «Instalar» y «Ahora no».
+  un aviso lo ofrece: «Instalá Nombre para abrirla desde un ícono», con el nombre de la aplicación («La marca»), con «Instalar» y «Ahora no».
   Cerrado de cualquier forma, no vuelve en ese celular: con «Ahora no», bajándolo, tocando afuera o con
   el botón «atrás» del celular, y
   también si se toca «Instalar» y después se cancela en el navegador. Al cerrarlo sin instalar, un
@@ -241,14 +241,14 @@ repite: lleva acá (02 · R5.1).
   flechas pasan de una paleta a la otra, como en cualquier grupo de opciones del navegador y como las
   del formato de la hora. Con «Atajos de teclado», tiene además su atajo de arranque con Alt + letra.
 
-## 12. El núcleo y las extensiones
+## 12. Fija o como extensión
 
-- **R12.1** **Del núcleo, la versión simplificada:** Más → Configuración con «Instalar en este dispositivo» (R4) y «Lo tuyo»: mis celulares con huella (R6), mis sesiones, con «Cerrar» y «Cerrar todas» (R7), y «Se me perdió» (R8), que al cortar dice en una línea qué cortó, sin el recibo. Cerrar las sesiones a distancia es del núcleo porque es seguridad (constitución, VIII).
-- **R12.2** **Sin la extensión «Configuración completa»:** todo dispositivo tiene los colores Lavanda, con el modo claro u oscuro (00 · R11); las animaciones prendidas, salvo que el sistema pida no animar (R2.3); la hora en 24 horas (R3); y como nombre, el que arma el sistema con su navegador y su sistema («Chrome en Windows», R9).
-- **R12.3** **La extensión «Configuración completa»,** «Para vos», que instala cada persona solo para sí (07 · R11): los colores (R11), las animaciones (R2), el formato de la hora (R3), el nombre del dispositivo (R9), «Así la tenés» y «Volver a como viene» (R1.11) y el recibo de lo cortado (R8).
-- **R12.4** **«Trabajar sin conexión» (R5):** está solo con la extensión «Sin conexión» (08).
-- **R12.5** **Al desinstalar «Configuración completa»:** cada dispositivo pasa a lo de R12.2 en su próximo pedido; lo que había elegido cada uno queda guardado y vuelve al instalarla de nuevo (07 · R4.5).
-- **R12.6** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
+- **R12.1** **La base de la librería va fija** en la aplicación que la toma; no cumple el molde de una extensión (07 · R13.3). Es: Más → Configuración con «Instalar en este dispositivo» (R4) y «Lo tuyo»: mis celulares con huella (R6), mis sesiones, con «Cerrar» y «Cerrar todas» (R7), y «Se me perdió» (R8), que al cortar dice en una línea qué cortó, sin el recibo. Cerrar las sesiones a distancia va en la base porque es seguridad (constitución, VIII). Necesita entrar (01) y Personas (02).
+- **R12.2** **Sin «Configuración completa»:** todo dispositivo tiene los colores Lavanda, con el modo claro u oscuro (00 · R11); las animaciones prendidas, salvo que el sistema pida no animar (R2.3); la hora en 24 horas (R3); y como nombre, el que arma el sistema con su navegador y su sistema («Chrome en Windows», R9).
+- **R12.3** **«Configuración completa»,** la parte que la aplicación suma fija o como extensión, sin necesitar otra pieza; como extensión es «Para vos», y la instala cada persona solo para sí (07 · R11). Suma los colores (R11), las animaciones (R2), el formato de la hora (R3), el nombre del dispositivo (R9), «Así la tenés» y «Volver a como viene» (R1.11) y el recibo de lo cortado (R8).
+- **R12.4** **«Trabajar sin conexión» (R5):** está solo con «Sin conexión» (08).
+- **R12.5** **Al desinstalar «Configuración completa»,** si va como extensión: cada dispositivo pasa a lo de R12.2 en su próximo pedido; lo que había elegido cada uno queda guardado y vuelve al instalarla de nuevo (07 · R4.5).
+- **R12.6** **Sin «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con «Atajos de teclado» y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -476,7 +476,7 @@ repite: lleva acá (02 · R5.1).
 - **E82** **Dado** el celular en la mano vinculado con la computadora, **cuando** se le quita la huella
   desde Configuración, **entonces** el vínculo sigue.
 
-### El núcleo y las extensiones
+### Fija o como extensión
 
 - **E76** **Dado** «Configuración completa» sin instalar, **cuando** se abre Más → Configuración, **entonces** se ven «Instalar en este dispositivo», mis celulares con huella, mis sesiones y «Se me perdió», sin colores, animaciones, formato de la hora ni nombre del dispositivo.
 - **E77** **Dado** «Configuración completa» sin instalar, **cuando** se usa «Se me perdió» en un celular propio, **entonces** se corta todo y una línea dice qué se cortó, sin recibo.

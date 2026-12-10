@@ -9,7 +9,7 @@ en [rules.md](rules.md); acá se nombran por su número.
 Valen para todas, salvo que se diga otra cosa:
 
 - **En el celular y en la computadora,** con las mismas reglas y los mismos textos, cortos en los
-  dos: lo que explica va en una ayuda «?» o en un desplegable (00 · R3.2). En la computadora todo se hace con el mouse y, con la extensión «Atajos de teclado» (13), también con el teclado; en el
+  dos: lo que explica va en una ayuda «?» o en un desplegable (00 · R3.2). En la computadora todo se hace con el mouse y, con «Atajos de teclado» (13), también con el teclado; en el
   celular, con una mano y sin desplazarse al costado, salvo el dibujo, que se recorre para los
   cuatro lados (R4.6).
 - **Los estados de siempre:** cargando (00 · R7), sin conexión (gris con lo último que se vio, la

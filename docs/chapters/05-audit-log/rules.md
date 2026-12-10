@@ -1,7 +1,7 @@
 # 05 · Quién hizo qué: reglas
 
-El registro de lo que hace cada persona en el sistema, y cómo se consulta. Lo anotan todos los
-capítulos; este dice qué se guarda de cada acción, quién lo ve y cómo.
+La librería de Quién hizo qué: el registro de lo que hace cada persona en el sistema, y cómo se
+consulta. Lo anotan todas las librerías que la aplicación toma, y lo suyo; este dice qué se guarda de cada acción, quién lo ve y cómo.
 
 **Estado:** reglas aprobadas.
 
@@ -32,7 +32,7 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
 - **R2.1** **Qué pasó:** el tipo de acción, con un texto que se entiende sin saber de sistemas
   («Le dio el rol Administrador a Marcos»), escrito por el capítulo que la conoce, y su grupo (la
   parte de la aplicación): Entrar, Usuarios, Roles, Sin conexión, Rechazos, Administración, Mejoras y
-  errores, Procesos y los que pone la aplicación, uno por cada parte suya (punto «Los grupos de Quién
+  errores, Procesos y los que pone la aplicación, uno por cada parte suya («Los grupos de Quién
   hizo qué»). Qué acciones anota cada capítulo, y en qué grupo, lo dice ese capítulo.
 - **R2.2** **Cuándo:** la fecha y la hora del servidor (constitución, principio VI). **Lo hecho sin
   conexión** lleva la marca «Hecho sin conexión» y dos horas: **cuándo se hizo** y **cuándo llegó**
@@ -54,7 +54,7 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
 - **R2.5** **Qué cambió:** de cada cambio, solo lo que cambió, con lo que había antes y lo que
   quedó («Nombre: Marcos → Marcos Pérez»). No se guarda la cosa entera. **De los datos personales
   de alguien de afuera se guarda qué dato cambió, sin sus valores;** cuáles son esos datos lo dice la
-  aplicación (punto «Lo privado», 00 · R9.4). El dato de una empresa, que no es de una persona, se
+  aplicación («Lo privado», 00 · R9.4). El dato de una empresa, que no es de una persona, se
   guarda con su valor. Como el registro no se cambia ni se borra, es la forma de que borrar a pedido
   los datos de alguien de afuera sirva.
 - **R2.6** **Desde dónde:** el tipo de dispositivo (celular o computadora), su nombre si tiene
@@ -71,7 +71,7 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
 
   Incluye «Ver las personas» (02 · R7.1): Quién hizo qué es una pestaña de Usuarios, y quien ve
   todas las acciones ya ve a todas las personas. Incluye también los permisos de ver que la
-  aplicación le sume (punto «Los permisos», 02 · R7.1), cuando sus acciones muestran lo que esos
+  aplicación le sume («Los permisos», 02 · R7.1), cuando sus acciones muestran lo que esos
   permisos esconden.
 
   Al instalar lo tiene el rol Administrador, como todo permiso (02 · R7.4).
@@ -141,7 +141,7 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
   cuándo, quién, a quién o a qué, lo que había antes y lo que quedó, el dispositivo, el navegador y
   la dirección de internet. Los nombres de las personas son solo texto: tocarlos, una o dos veces,
   es tocar la acción y no filtra. Para ver lo de una persona están «Hecho por» y «Hecho a».
-- **R4.8** En la computadora todo se hace con el mouse; con la extensión «Atajos de teclado», también
+- **R4.8** En la computadora todo se hace con el mouse; con «Atajos de teclado», también
   con el teclado: recorrer la lista, abrir el detalle, cambiar de página y llegar a los filtros (13 ·
   R2).
 
@@ -208,13 +208,13 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
 - **Que cada persona vea lo suyo sin permiso:** nadie lo pidió y sería una pantalla más para todos.
 - **Esconder parte de una acción** a quien no puede usar ese capítulo: R3.2.
 
-## 7. El núcleo y las extensiones
+## 7. Fija o como extensión
 
-- **R7.1** **Este capítulo es del núcleo:** entero: anotar cada acción y la pantalla Quién hizo qué (07 · R1.1).
+- **R7.1** **Esta librería va fija** en la aplicación que la toma, entera: anotar cada acción y la pantalla Quién hizo qué. Es seguridad y no cumple el molde de una extensión (07 · R13). Necesita entrar (01); la pantalla está en Más → Usuarios, con Personas (02 · R2.1).
 - **R7.2** **Lo que se anota no se borra al desinstalar una extensión:** ni al borrar sus datos (07 · R4.6): lo anotado de una extensión desinstalada se sigue viendo, con su grupo.
 - **R7.3** **Lo que hace una IA conectada (capítulo 11):** se anota como de la persona que la conectó, marcado «vía IA», con el nombre de la IA. Es la única excepción a «mirar no se anota» (R1): también se anota lo que la IA solo leyó, con qué consultó y no lo que le contestó la aplicación (11 · R8).
-- **R7.4** **Se puede filtrar «vía IA»:** para ver solo lo que hicieron las IA conectadas, con la extensión «Conectar una IA» instalada.
-- **R7.5** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
+- **R7.4** **Se puede filtrar «vía IA»:** para ver solo lo que hicieron las IA conectadas, con «Conectar una IA».
+- **R7.5** **Sin «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con «Atajos de teclado» y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -400,7 +400,7 @@ El registro se guarda entero 5 años; lo más viejo se archiva fuera de la base.
 - **E39** **Dado** un pedido de acciones con un filtro o una página que no existe, **cuando** llega
   al servidor, **entonces** lo rechaza diciendo qué está mal, sin dar datos.
 
-### El núcleo y las extensiones
+### Fija o como extensión
 
 - **E65** **Dado** «Conteos» desinstalada con sus datos borrados, **cuando** se abre Quién hizo qué, **entonces** siguen los conteos anotados, con su grupo.
 - **E66** **Dado** una IA conectada por una persona, **cuando** consulta una lista de la semana, **entonces** queda anotado que esa persona, vía IA, consultó esa lista, sin lo que le contestó la aplicación.

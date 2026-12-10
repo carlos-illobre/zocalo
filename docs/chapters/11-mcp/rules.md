@@ -1,13 +1,13 @@
 # 11 · Conectar una IA: reglas
 
-Una IA de afuera, la de la persona, se conecta a la aplicación por MCP, el protocolo estándar para que
+La librería «Conectar una IA»: una IA de afuera, la de la persona, se conecta a la aplicación por MCP, el protocolo estándar para que
 una IA use las funciones de otro sistema, y hace lo que la persona le pide. El resumen está en
 [summary.md](summary.md); las pantallas, en [screens.md](screens.md).
 
 ## 1. Qué es
 
 - **R1.1** **Cualquier asistente de IA que hable MCP** se puede conectar; se prueba con Claude.
-- **R1.2** **Es la extensión «Conectar una IA»** (07 · R7.2). Se construye después del núcleo.
+- **R1.2** **Esta librería es «Conectar una IA»,** entera. La aplicación la toma fija o como extensión, «Para todo el negocio» (07 · R7.2, R13). Necesita Personas (02), Configuración (04, «Lo tuyo»), Quién hizo qué (05) y Administración (06), e internet. Se construye después de las que necesita.
 - **R1.3** **La IA es de la persona, no de la aplicación:** el costo de la IA lo paga la persona, y no
   usa la clave de la IA ni cuenta en el tope de Administración (10; constitución, XIV). Lo que la IA
   lee sale de la aplicación hacia la empresa de esa IA. La pantalla de autorizar dice las dos cosas
@@ -18,7 +18,8 @@ una IA use las funciones de otro sistema, y hace lo que la persona le pide. El r
 ## 2. El permiso
 
 - **R2.1** **«Conectar una IA»,** del grupo Conectar una IA (02 · R7.1): deja conectar una IA propia.
-  Al instalar la extensión lo tienen el Administrador y el Superadministrador (07 · R3.3).
+  Cuando llega la librería (al instalarla, o desde que la aplicación la trae fija) lo tienen el
+  Administrador y el Superadministrador (07 · R3.3; 02 · R8.3).
 - **R2.2** **La IA actúa como la persona que la conectó:** ve y hace solo lo que esa persona puede,
   con sus permisos de ese momento, que el servidor controla en cada pedido. Si la persona pierde un
   permiso, la IA también; si la dan de baja, sus conexiones se cortan (R3.7).
@@ -38,18 +39,18 @@ una IA use las funciones de otro sistema, y hace lo que la persona le pide. El r
 - **R3.3** **Cada conexión es de una persona y una IA.** Una persona puede tener varias.
 - **R3.4** **Una conexión dura los días que fija Administración** (06 · R23.8); vencida, la IA lleva
   a autorizar de nuevo.
-- **R3.5** **«Mis IA conectadas»,** en Configuración → Lo tuyo (04), con la extensión instalada: cada
+- **R3.5** **«Mis IA conectadas»,** en Configuración → Lo tuyo (04), con «Conectar una IA»: cada
   conexión de la persona, con la IA, desde cuándo, si es «Solo leer», cuándo se usó por última vez y
   cuándo vence, y «Cortar». Ahí está también la dirección para conectar una IA nueva.
 - **R3.6** **Más → Administración → IA conectadas:** las conexiones de todas las personas, con lo
   mismo que R3.5 y de quién es cada una; quien tiene «Cambiar los ajustes» corta cualquiera.
 - **R3.7** **Una conexión se corta** con «Cortar», al vencer, al dar de baja a la persona (02 · R4) y al
-  desinstalar la extensión (R10.2). Cortada, el próximo pedido de la IA se rechaza. No se deshace: se
+  desinstalar «Conectar una IA» (R10.2). Cortada, el próximo pedido de la IA se rechaza. No se deshace: se
   autoriza de nuevo.
 
 ## 4. Lo que la IA puede leer
 
-- **R4.1** **Las funciones de la primera versión son solo de leer,** y las pone la aplicación (punto
+- **R4.1** **Las funciones de la primera versión son solo de leer,** y las pone la aplicación (
   «Las funciones para una IA conectada»); de Zócalo, las anomalías abiertas. Cada una con los permisos
   de la persona (R2.2): lo que un permiso esconde no llega sin ese permiso.
 - **R4.2** **Lo que nunca sale hacia la IA:** los datos privados de las personas de afuera que marca la
@@ -65,7 +66,7 @@ una IA use las funciones de otro sistema, y hace lo que la persona le pide. El r
 ## 6. Lo que cambia algo
 
 - **R6.1** **Llega después de las funciones de leer.** Las que cambian algo las pone la aplicación
-  (punto «Las funciones para una IA conectada»).
+  («Las funciones para una IA conectada»).
 - **R6.2** **Una IA nunca** administra personas ni roles, cambia ajustes, ni instala o desinstala
   extensiones (07 · R10.4), ni hace lo que la aplicación marque como prohibido para una IA.
 - **R6.3** **Nada que cambie algo se hace sin la confirmación de la persona, en la aplicación y no en el
@@ -104,11 +105,11 @@ una IA use las funciones de otro sistema, y hace lo que la persona le pide. El r
 - **R9.3** **Ninguna instrucción escondida cambia algo:** todo cambio pasa por la confirmación de la
   persona en la aplicación (R6.3), que ve exactamente qué cambia.
 
-## 10. Sin conexión y la extensión
+## 10. Sin conexión y al desinstalarla
 
 - **R10.1** **La IA se conecta al servidor, no al negocio:** sin internet en el negocio, la IA llega igual.
   No hay sin conexión para la IA: si el servidor no contesta, la IA recibe el error.
-- **R10.2** **Desinstalar la extensión corta todas las conexiones;** al instalarla de nuevo hay que
+- **R10.2** **Desinstalar «Conectar una IA»,** si va como extensión, **corta todas las conexiones;** al instalarla de nuevo hay que
   autorizarlas otra vez. Lo anotado en Quién hizo qué se conserva.
 
 ## 11. Seguridad
@@ -210,7 +211,7 @@ una IA use las funciones de otro sistema, y hace lo que la persona le pide. El r
 - **E31** **Dado** una IA conectada, **cuando** pide mandar un WhatsApp o un correo, **entonces** no
   hay función para eso.
 
-### Sin conexión, la extensión y seguridad
+### Sin conexión, desinstalarla y seguridad
 
 - **E32** **Dado** el negocio sin internet, **cuando** la IA de la persona pide algo desde su celular
   con datos, **entonces** el servidor contesta como siempre.

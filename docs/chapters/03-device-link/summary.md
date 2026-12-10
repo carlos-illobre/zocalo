@@ -1,6 +1,7 @@
 # 03 · Celular y computadora: resumen
 
-El celular y la computadora de una misma persona trabajan juntos, en dos etapas. Reglas completas
+La librería del vínculo: el celular y la computadora de una misma persona trabajan juntos, en dos
+etapas. Reglas completas
 en [rules.md](rules.md).
 
 **Estado:** etapa a (vínculo y espejo), aprobada. Etapa b: el lector de códigos (R9), aprobado; las fotos (R10) (que la computadora se la pida al celular), aprobadas.
@@ -9,7 +10,9 @@ en [rules.md](rules.md).
 lector»), y qué pantallas piden una foto, de qué tamaño, y qué fotos pide cada dispositivo por su
 cuenta al espejar («Las fotos»).
 
-**Entrega:** Núcleo: el vínculo, el lector de códigos y las fotos para la computadora. El espejo es la extensión «Espejo»; sin ella, vinculados, cada uno muestra su pantalla (R11).
+**Fija o como extensión:** la base (el vínculo, el lector de códigos y las fotos para la computadora)
+va fija; la parte «Espejo» va fija o como extensión («Para vos»), como decida la aplicación; sin ella,
+vinculados, cada uno muestra su pantalla (R11). Necesita entrar (01) y Personas (02).
 
 ## Cada regla en una línea
 

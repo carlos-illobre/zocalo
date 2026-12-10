@@ -1,11 +1,13 @@
 # 12 · Procesos: resumen
 
-Los procesos del negocio, dibujados: cómo se hace cada trabajo de todos los días.
+La librería «Procesos»: los procesos del negocio, dibujados: cómo se hace cada trabajo de todos los
+días.
 Reglas completas en [rules.md](rules.md).
 
 **Estado:** reglas y pantallas aprobadas (etapa 1).
 
-**Entrega:** Extensión «Procesos», entera (R8).
+**Fija o como extensión:** «Procesos», entera, va fija o como extensión («Para todo el negocio»), como
+decida la aplicación; necesita Personas (02), Quién hizo qué (05) y Administración (06) (R8).
 
 ## Lo decidido hasta ahora
 
@@ -24,7 +26,7 @@ Reglas completas en [rules.md](rules.md).
 - **Los procesos del sistema,** los que trae la aplicación, se dibujan al final,
   con el manual, cuando las reglas ya no cambian, y vienen cargados en el editor para adaptarlos.
 - **Un proceso del sistema que el negocio adaptó** no lo pisa una versión nueva de la aplicación.
-- **Un proceso del sistema que depende de una extensión** no aparece sin ella (R6.5).
+- **Un proceso del sistema que depende de una pieza** no aparece sin ella (R6.5).
 - **Si dos personas dibujan el mismo borrador,** el cambio de la segunda no se guarda.
 - **Topes,** que fija Administración (06): 50 procesos y 60 pasos por dibujo, de arranque.
 - **El editor:** mover un paso «antes» o «después» lo cambia con el de al lado, sin tocar las

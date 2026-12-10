@@ -1,18 +1,23 @@
-# 07 · Tienda de extensiones: reglas
+# 07 · Extensiones: reglas
 
-Donde se ven las extensiones de la aplicación y se bajan e instalan, o se desinstalan, en este
-negocio, para todo el negocio o solo para quien la instala. El
+La librería de las extensiones: la tienda donde se ven las extensiones de la aplicación y se bajan e
+instalan, o se desinstalan, en este negocio, para todo el negocio o solo para quien la instala; el
+catálogo del que se bajan; los paquetes firmados; y el molde que cumple una librería para poder ir
+como extensión. La toma la aplicación que quiere que cada negocio, o cada persona, elija qué tiene. El
 resumen está en [summary.md](summary.md); las pantallas, en [screens.md](screens.md).
 
-**El núcleo** es lo que no puede faltar: lo tiene toda instalación y no se desinstala. **Las
-extensiones** son todo lo demás, más las versiones completas de lo que el núcleo trae simplificado.
-Qué es núcleo y qué extensión lo dice la sección «El núcleo y las extensiones» de las reglas de cada
-capítulo.
+**Fija o como extensión.** Cada aplicación decide, por cada pieza que toma de Zócalo (una librería
+entera, o una parte suya como «Usuarios completo»), si va **fija** (la tiene toda instalación y no se
+desinstala) o **como extensión** (se instala y se desinstala desde la tienda). Lo dice la aplicación,
+no Zócalo (R13). **Lo fijo de la aplicación** es lo que ella toma fijo más lo suyo que no es una
+extensión. Cómo se usa cada pieza fija o como extensión lo dice la sección «Fija o como extensión» de
+las reglas de cada capítulo.
 
 ## 1. La tienda y el permiso
 
-- **R1.1** **La tienda es del núcleo:** sin ella no se suma ninguna extensión. El núcleo no aparece en
-  la tienda y no se desinstala.
+- **R1.1** **La tienda es fija** en la aplicación que toma esta librería: sin ella no se suma ninguna
+  extensión. Lo fijo de la aplicación no aparece en la tienda y no se desinstala. **Si la aplicación
+  no toma esta librería,** todo lo que toma va fijo: no hay tienda, ni Más → Extensiones, ni catálogo.
 - **R1.2** **Más → Extensiones** (00 · R12.3) lo ve **toda persona que entró.** Qué puede hacer cada
   una depende de para quién es la extensión (R11): las **«Para vos»** las instala y las desinstala
   cualquiera, solo para sí; las **«Para todo el negocio»** necesitan **«Instalar extensiones»**,
@@ -26,7 +31,7 @@ capítulo.
 - **R1.4** **Cada ambiente tiene sus extensiones:** lo instalado en pruebas no pasa a producción, ni
   al revés.
 - **R1.5** **Cómo se llama el negocio en los textos:** donde Zócalo dice «el negocio», la aplicación
-  pone cómo se nombra el suyo (punto «Cómo se llama el negocio»), y la tienda lleva el nombre de la
+  pone cómo se nombra el suyo («Cómo se llama el negocio»), y la tienda lleva el nombre de la
   aplicación. Los textos cambian con eso: «Para todo el negocio» (R11) y «La tienda no contesta; lo
   instalado sigue andando» (R1.3) dicen el nombre que pone la aplicación. Las reglas siguen
   diciendo «el negocio».
@@ -80,7 +85,7 @@ capítulo.
   desinstalar primero esa.
 - **R4.3** **No se desinstala con algo en curso:** dice qué hay que terminar antes. Qué es «en curso»
   lo dice el capítulo de cada extensión: en Zócalo, una persona activa con un rol que no es fijo
-  (02 · R8.9) o un borrador de un proceso (12 · R8.2); los de la aplicación, en su capítulo (punto
+  (02 · R8.9) o un borrador de un proceso (12 · R8.2); los de la aplicación, en su capítulo (
   «Lo que está en curso»). Puede ser algo activo que solo existe con la extensión, o un documento
   abierto que lo usa: mientras esté, la extensión no se desinstala, y la ficha dice cuántos hay y dónde.
 - **R4.4** **Lo desinstalado deja de verse en todos los dispositivos** con su próximo pedido. Sus
@@ -99,25 +104,27 @@ capítulo.
 - **R5.1** **Si dos personas instalan o desinstalan lo mismo a la vez,** vale la primera; la segunda ve
   el estado nuevo y decide de nuevo, como un ajuste (06 · R2).
 
-## 6. El núcleo sin cada extensión
+## 6. Lo fijo sin cada extensión
 
-- **R6.1** **El núcleo funciona solo, sin ninguna extensión,** y nunca depende de una.
+- **R6.1** **Lo fijo de la aplicación funciona solo, sin ninguna extensión,** y nunca depende de una.
 - **R6.2** **Lo que da una extensión que no está instalada no aparece,** para nadie: ni en el menú, ni
   en Más, ni en las pestañas, ni dentro de las pantallas; sin hueco, sin «Pronto» y sin «Instalá…»
   (00 · R12.2). Fuera de la tienda, quien no puede instalar no se entera de las extensiones que no están.
 - **R6.3** **Cada capítulo dice cómo andan sus pantallas sin cada extensión** que lo completa, en su
-  sección «El núcleo y las extensiones».
+  sección «Fija o como extensión».
 
 ## 7. Las extensiones
 
 - **R7.1** **Solo extensiones propias de la aplicación,** que se bajan de su **catálogo de
   extensiones**: un servicio en la nube de quien publica la aplicación, que guarda cada extensión como
-  un paquete firmado. El servidor del negocio trae solo el núcleo y lo que se instaló. No se sube ni
+  un paquete firmado. El servidor del negocio trae solo lo fijo de la aplicación y lo que se instaló. No se sube ni
   se baja ninguna de otro lado. Las de terceros y las que arme una IA no están: quedan para más
   adelante.
-- **R7.2** **Las extensiones de Zócalo,** que trae toda aplicación hecha con Zócalo:
+- **R7.2** **Las piezas de Zócalo que pueden ir como extensión,** porque cumplen el molde (R13.3).
+  La aplicación que toma una como extensión la publica en su catálogo; la que la toma fija, o no la
+  toma, no la tiene en la tienda:
 
-  | Extensión | Qué agrega | Necesita |
+  | Pieza | Qué agrega | Necesita |
   |---|---|---|
   | Usuarios completo | Los roles armables y las sesiones y huellas de cada persona (02 · R8.7) | — |
   | Configuración completa | Colores, animaciones, formato de la hora, nombre del dispositivo (04 · R12.3) | — |
@@ -130,9 +137,10 @@ capítulo.
   | Conectar una IA | Que una IA de afuera use la aplicación por MCP (11) | — |
   | Atajos de teclado | La navegación con las flechas, las letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar, en la computadora (13) | — |
 
-  Las de la aplicación se suman a esta lista, en su capítulo (punto «Las extensiones de la
-  aplicación»).
-- **R7.3** **Cada extensión depende solo del núcleo** y de las que dice que necesita (R7.2). Una
+  Las extensiones propias de la aplicación se suman a las suyas, en su capítulo («Las extensiones de
+  la aplicación»).
+- **R7.3** **Cada extensión depende solo de lo fijo de la aplicación** y de las que dice que necesita
+  (R7.2); si una que necesita va fija, ya está. Una
   parte de una extensión puede pedir además otra, sin necesitarla para lo demás: esa parte está solo
   con la otra instalada, y lo dice su capítulo.
 - **R7.4** **Van en tren con la aplicación:** cada versión de la aplicación se publica con su juego de
@@ -141,9 +149,9 @@ capítulo.
   la versión nueva de la aplicación (00 · R5). Un arreglo de una extensión llega con la próxima
   versión.
 - **R7.5** **Lo instalado se pone al día solo,** a la «Hora de actualizar» (06 · R23.10): el servidor
-  baja el núcleo nuevo y la misma versión de cada extensión instalada, y si algo no contesta bien
+  baja lo fijo nuevo y la misma versión de cada extensión instalada, y si algo no contesta bien
   vuelve todo junto a lo anterior.
-- **R7.6** **Corren adentro del servidor del negocio,** junto al núcleo, porque son de la aplicación;
+- **R7.6** **Corren adentro del servidor del negocio,** junto a lo fijo, porque son de la aplicación;
   ninguna se sale de lo que su ficha dice que agrega. Una extensión que necesite su propio programa
   corriendo aparte no existe hoy (ADR-021, «Lo que falta decidir»).
 - **R7.7** **Una extensión nueva se ve como nueva:** aparece en la tienda con la marca «Nueva»
@@ -200,6 +208,25 @@ capítulo.
   pedidos contestados.
 - **R12.4** **Se anotan** pedir, instalar por un pedido y «Ahora no», con quién y cuándo (05).
 
+## 13. Fija o como extensión
+
+- **R13.1** **Cada aplicación decide, por cada pieza que toma, si va fija o como extensión,** y lo
+  escribe en su plan. La regla para decidirlo: si quien usa la aplicación tiene que poder elegir, va
+  como extensión; si es infraestructura o seguridad (entrar, las sesiones, roles y permisos, Quién hizo
+  qué), va fija. La misma pieza puede ir fija en una aplicación y como extensión en otra.
+- **R13.2** **Una pieza fija está siempre,** en toda instalación y para todas las personas, desde que
+  la aplicación la trae: no aparece en la tienda y no se desinstala. Vale lo que su capítulo dice de
+  ella instalada; una «Para vos» fija la tiene cada persona, sin instalarla.
+- **R13.3** **El molde de una extensión:** una pieza que puede ir como extensión dice en su capítulo,
+  en la sección «Fija o como extensión», qué necesita (otras piezas, internet, la IA), qué pantallas,
+  permisos y ajustes suma, para quién es (R11), qué pasa sin ella y qué pasa con sus datos al
+  desinstalarla. Una pieza que no lo dice va solo fija.
+- **R13.4** **«Con» y «sin» una pieza:** una pieza **está** cuando la aplicación la tomó fija, o como
+  extensión y está instalada (para una «Para vos», instalada por esa persona). «Sin» una pieza vale
+  igual para la aplicación que no la tomó y para la que la tomó como extensión sin instalar. En los
+  escenarios de todos los capítulos, las piezas que se nombran van como extensión, salvo que el
+  escenario diga otra cosa.
+
 ## Escenarios
 
 ### La tienda y el permiso
@@ -223,8 +250,8 @@ capítulo.
   «Gratis» y si está instalada.
 - **E06** **Dado** la ficha de una extensión que necesita «IA», **cuando** se abre, **entonces** dice qué
   agrega, que necesita «IA» e internet, y tiene capturas.
-- **E07** **Dado** la tienda, **cuando** se busca el núcleo, **entonces** no está: no se instala ni
-  se desinstala.
+- **E07** **Dado** la tienda, **cuando** se busca algo fijo de la aplicación, **entonces** no está:
+  no se instala ni se desinstala.
 
 ### Instalar
 
@@ -259,11 +286,11 @@ capítulo.
   **entonces** los procesos se borran y al reinstalarla no hay ninguno; en Quién hizo qué siguen los
   cambios de los procesos y queda quién borró los datos.
 
-### Dos a la vez, el núcleo y el precio
+### Dos a la vez, lo fijo y el precio
 
 - **E21** **Dado** dos Administradores con la ficha de «Procesos» abierta, **cuando** uno la instala y
   el otro toca «Instalar» después, **entonces** el segundo ve que ya está instalada.
-- **E22** **Dado** ninguna extensión instalada, **cuando** se usa todo lo del núcleo de la aplicación,
+- **E22** **Dado** ninguna extensión instalada, **cuando** se usa todo lo fijo de la aplicación,
   **entonces** todo anda.
 - **E23** **Dado** cualquier extensión, **cuando** se mira su precio, **entonces** dice «Gratis» y al
   instalarla no se pide ningún pago.
@@ -328,3 +355,15 @@ capítulo.
 - **E46** **Dado** la ficha de una extensión instalada, **cuando** se la mira, **entonces** «Desinstalar»
   es su acción principal pero se ve con un color suave de advertencia, no con el de la acción
   principal.
+
+### Fija o como extensión
+
+- **E48** **Dado** una aplicación que toma «Procesos» fija, **cuando** se abre la tienda, **entonces**
+  «Procesos» no está; **y cuando** un Administrador abre Más, **entonces** está Procesos, sin haber
+  instalado nada.
+- **E49** **Dado** una aplicación que no toma «Procesos», **cuando** se abre la tienda o Más,
+  **entonces** «Procesos» no está en ningún lado, sin hueco ni «Pronto».
+- **E50** **Dado** una aplicación que no toma esta librería, **cuando** se abre Más, **entonces** no
+  está Extensiones, y todo lo que la aplicación toma está para quien tiene su permiso.
+- **E51** **Dado** una aplicación que toma «Atajos de teclado» fija, **cuando** cualquier persona entra
+  en la computadora, **entonces** tiene los atajos sin instalarlos, y la tienda no los muestra.

@@ -1,6 +1,6 @@
 # 08 · Sin conexión: reglas
 
-Trabajar sin internet. Tiene dos partes, que se construyen en dos etapas:
+La librería «Sin conexión»: trabajar sin internet. Tiene dos partes, que se construyen en dos etapas:
 **a. Entrar sin conexión**, con la huella del celular (secciones 1 a 3), y **b. Trabajar sin
 conexión**: guardar lo que se hace, mandarlo al volver la conexión y las anomalías (secciones 4 a
 14). Entrar con conexión está en el [capítulo 01](../01-sign-in/rules.md). Qué se hace sin conexión, qué
@@ -168,7 +168,7 @@ capítulo, de Zócalo o de la aplicación; acá está lo común a todas.
 ## 4. Qué se puede hacer sin conexión
 
 - **R4.1** **Sin conexión, en un dispositivo con la opción prendida, se puede hacer lo que la aplicación
-  marca** (punto «Lo que se hace sin conexión»), cada cosa con sus reglas en su capítulo; de Zócalo,
+  marca** («Lo que se hace sin conexión»), cada cosa con sus reglas en su capítulo; de Zócalo,
   mandar un aviso de error o de mejora (09). Cada cosa pide el mismo permiso que con conexión, con los
   últimos permisos que el dispositivo conoció (02 · R7).
 - **R4.2** **Todo lo demás necesita conexión:** lo que la aplicación no marcó en R4.1 y lo que cada
@@ -212,12 +212,12 @@ capítulo, de Zócalo o de la aplicación; acá está lo común a todas.
 - **R6.1** **Solo con la opción prendida,** el dispositivo guarda: la copia (R6.2), los ajustes de
   Administración que usan las pantallas de R4.1, y lo hecho sin mandar.
 - **R6.2** **La copia trae lo mínimo para hacer lo de R4.1:** qué cosas y qué datos de cada una lo
-  pone la aplicación (punto «La copia»), con lo que cada capítulo pida. Dice siempre de cuándo es, en
+  pone la aplicación («La copia»), con lo que cada capítulo pida. Dice siempre de cuándo es, en
   cada pantalla que la usa sin conexión.
 - **R6.3** **Lo que esconde un permiso de ver no va en la copia,** tenga o no ese permiso la persona, ni
   los datos privados de personas de afuera que no hacen falta para trabajar (00 · R9.4). **La
   aplicación puede marcar excepciones,** cada una con su porqué escrito en su capítulo: un dato
-  privado que sí va en la copia porque sin él no se puede hacer algo de R4.1 (punto «Las excepciones
+  privado que sí va en la copia porque sin él no se puede hacer algo de R4.1 («Las excepciones
   de la copia»). Sin una excepción escrita, el dato no va.
 - **R6.4** **Las fotos no se guardan:** sin conexión se ven solo las que ese dispositivo ya había
   mostrado; las demás, sin foto.
@@ -352,7 +352,7 @@ capítulo, de Zócalo o de la aplicación; acá está lo común a todas.
 - **R11.4** **Acepta y rechaza quien tiene «Revisar las anomalías»** (06 · R9.3). Nadie acepta ni
   rechaza lo que hizo él mismo.
 - **R11.5** **Rechazar** deja la cosa sin efecto en los números, pero no esconde lo que pasó fuera del
-  sistema: qué hace el rechazo con cada cosa lo dice su capítulo (punto «Lo que se hace sin
+  sistema: qué hace el rechazo con cada cosa lo dice su capítulo («Lo que se hace sin
   conexión»). Quien la hizo recibe el aviso de R10.4.
 - **R11.6** **Aceptar** la aplica (R9.2). Si al aceptarla ya no se puede aplicar (lo que
   corregía se anuló mientras tanto), se dice por qué y sigue abierta.
@@ -385,12 +385,12 @@ capítulo, de Zócalo o de la aplicación; acá está lo común a todas.
 - **R13.2** **No hay permisos nuevos:** prender la opción pide «Trabajar sin conexión» (R1.2), y
   aceptar o rechazar, «Revisar las anomalías» (06 · R9.3).
 
-## 14. El núcleo y las extensiones
+## 14. Fija o como extensión
 
-- **R14.1** **Este capítulo es la extensión «Sin conexión»:** entera, las dos etapas: entrar sin conexión y trabajar sin conexión. Sin ella, ningún dispositivo guarda nada del negocio ni entra sin conexión (00 · R12.5, 01 · R8.2), y no están la opción «Trabajar sin conexión» de Configuración, el permiso «Trabajar sin conexión» ni la anomalía «Hecho sin conexión».
-- **R14.2** **El núcleo está hecho para sumarla sin rehacer nada:** al instalarla, cada dispositivo puede prender la opción, como dice R1 (constitución, IV).
-- **R14.3** **Desinstalarla se puede aunque haya cosas sin mandar en algún dispositivo,** que el servidor no conoce: la confirmación lo avisa. **Lo que llegue después se revisa como si la extensión siguiera instalada:** el servidor lo controla como dice R8; lo que pasa se aplica, y lo que no pasa va a la anomalía «Hecho sin conexión» (R11), para aceptarlo o rechazarlo. Esa anomalía y su tipo siguen, sin la extensión, mientras tengan algo abierto; cuando todo quedó aceptado o rechazado, dejan de verse.
-- **R14.4** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
+- **R14.1** **Esta librería es «Sin conexión»,** entera, las dos etapas: entrar sin conexión y trabajar sin conexión. La aplicación la toma fija o como extensión, «Para todo el negocio» (07 · R13). Necesita entrar (01), Personas (02), Configuración (04) y las anomalías de Administración (06). Sin ella, ningún dispositivo guarda nada del negocio ni entra sin conexión (00 · R12.5, 01 · R8.2), y no están la opción «Trabajar sin conexión» de Configuración, el permiso «Trabajar sin conexión» ni la anomalía «Hecho sin conexión».
+- **R14.2** **Lo fijo de la aplicación está hecho para sumarla sin rehacer nada:** cuando llega (al instalarla, o desde que la aplicación la trae fija), cada dispositivo puede prender la opción, como dice R1 (constitución, IV).
+- **R14.3** **Desinstalarla, si va como extensión, se puede aunque haya cosas sin mandar en algún dispositivo,** que el servidor no conoce: la confirmación lo avisa. **Lo que llegue después se revisa como si siguiera instalada:** el servidor lo controla como dice R8; lo que pasa se aplica, y lo que no pasa va a la anomalía «Hecho sin conexión» (R11), para aceptarlo o rechazarlo. Esa anomalía y su tipo siguen, sin «Sin conexión», mientras tengan algo abierto; cuando todo quedó aceptado o rechazado, dejan de verse.
+- **R14.4** **Sin «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con «Atajos de teclado» y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios de la etapa b
 
@@ -574,10 +574,10 @@ capítulo, de Zócalo o de la aplicación; acá está lo común a todas.
 - **E89** **Dado** el celular y la computadora vinculados y sin internet, ninguno con la opción,
   **cuando** se quiere hacer algo, **entonces** no se puede: todo está gris y no se guarda nada.
 
-### El núcleo y las extensiones
+### Fija o como extensión
 
 - **E90** **Dado** «Sin conexión» sin instalar, **cuando** se abre Configuración, **entonces** no está «Trabajar sin conexión».
 - **E91** **Dado** «Sin conexión» recién instalada, **cuando** quien tiene el permiso abre Configuración en su celular con la huella vinculada, **entonces** puede prender «Trabajar sin conexión».
-- **E92** **Dado** un celular con 2 cosas sin mandar, una que pasa los controles de R8 y otra que no, **cuando** se desinstala «Sin conexión» y el celular vuelve a tener conexión, **entonces** las 2 llegan: la primera se aplica, como si la extensión siguiera instalada, y la segunda va a «Hecho sin conexión», sin aplicarse hasta que alguien la acepte.
+- **E92** **Dado** un celular con 2 cosas sin mandar, una que pasa los controles de R8 y otra que no, **cuando** se desinstala «Sin conexión» y el celular vuelve a tener conexión, **entonces** las 2 llegan: la primera se aplica, como si «Sin conexión» siguiera instalada, y la segunda va a «Hecho sin conexión», sin aplicarse hasta que alguien la acepte.
 - **E94** **Dado** E92, **cuando** se abre Anomalías, **entonces** «Hecho sin conexión» está, con la cosa abierta; **y cuando** se la rechaza, la anomalía se cierra y el tipo «Hecho sin conexión» deja de verse.
 - **E93** **Dado** «Sin conexión» instalada, **cuando** se toca «Desinstalar», **entonces** la confirmación avisa que lo que quede sin mandar en algún dispositivo va a «Hecho sin conexión» al llegar.

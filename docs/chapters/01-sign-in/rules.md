@@ -1,6 +1,7 @@
 # 01 · Entrar: reglas
 
-Entrar y salir de la aplicación, y el marco vacío al que se llega. Las personas, los roles y las
+La librería de entrar: entrar y salir de la aplicación (con Google, con la huella del celular, y la
+computadora con el celular), la sesión propia y el marco vacío al que se llega. Las personas, los roles y las
 sesiones de otros dispositivos están en el capítulo 02. Las reglas generales (el marco, el foco,
 la conexión, los formatos) están en el [capítulo 00](../00-app/rules.md).
 
@@ -119,7 +120,7 @@ la conexión, los formatos) están en el [capítulo 00](../00-app/rules.md).
   Lo que una pantalla pide sola, sin que nadie la toque, no cuenta: por ejemplo, Quién hizo qué
   poniéndose al día con «Actualizar solo» (05 · R4.6).
 - **R3.4** Cuando la sesión termina, la aplicación muestra la entrada encima de lo que había, sin
-  borrarlo, salvo lo privado que pide un permiso para verse (punto «Lo privado», 00 · R9.4), que deja
+  borrarlo, salvo lo privado que pide un permiso para verse («Lo privado», 00 · R9.4), que deja
   de estar en la pantalla en ese momento, así nadie lo lee debajo de la entrada; vuelve al entrar. Si vuelve a
   entrar la misma persona, sigue donde estaba. Si entra otra, lo que la
   anterior tenía a medio hacer se descarta, y lo que tenía sin enviar se manda igual
@@ -167,7 +168,7 @@ enviar es «Salir» (R5.2).
 - **R7.1** **La entrada es la excepción al minimalismo** (00 · R3.2): es la puerta que vende la
   aplicación a otros negocios. Quien ya es cliente entra sin buscar; quien no lo es, ve qué hace la
   aplicación y abre el manual. Es una sola pantalla que se adapta al ancho; cómo se entra depende
-  del dispositivo y no del ancho. **Lo que dice la pone la aplicación** (punto «La entrada»): su
+  del dispositivo y no del ancho. **Lo que dice la pone la aplicación** («La entrada»): su
   promesa, su marca y su lema, sus tres funcionalidades y sus tres características técnicas, la foto
   de la escena y la muestra de la aplicación en uso; la forma, los lugares y los botones son de Zócalo.
   - **Lo que tiene, en la computadora y en el celular:**
@@ -220,11 +221,11 @@ enviar es «Salir» (R5.2).
   modo oscuro, como toda la aplicación (00 · R11). Antes de saber quién es, vale lo del dispositivo:
   lo último que se eligió en él o, si nunca se eligió, lo que diga el sistema.
 
-## 8. El núcleo y las extensiones
+## 8. Fija o como extensión
 
-- **R8.1** **Este capítulo es del núcleo:** entero (07 · R1.1).
-- **R8.2** **Entrar sin conexión con la huella es de la extensión «Sin conexión» (08):** sin ella, sin conexión no se entra en ningún dispositivo: el celular dice «Para entrar hace falta internet» (R2.8) y la entrada vuelve sola al volver la conexión.
-- **R8.3** **Sin la extensión «Atajos de teclado» (13):** el marco vacío se usa con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). La entrada no tiene atajos, con o sin la extensión (13 · R1.5).
+- **R8.1** **Esta librería va fija** en la aplicación que la toma: es seguridad, y no cumple el molde de una extensión (07 · R13): si se pudiera desinstalar la única forma de entrar, nadie volvería a entrar. Necesita el marco (00) y las personas autorizadas (02).
+- **R8.2** **Entrar sin conexión con la huella es de «Sin conexión» (08):** sin ella, sin conexión no se entra en ningún dispositivo: el celular dice «Para entrar hace falta internet» (R2.8) y la entrada vuelve sola al volver la conexión.
+- **R8.3** **Sin «Atajos de teclado» (13):** el marco vacío se usa con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). La entrada no tiene atajos, con o sin «Atajos de teclado» (13 · R1.5).
 
 ## Escenarios
 
@@ -374,7 +375,7 @@ enviar es «Salir» (R5.2).
 - **E44** **Dado** cualquier entrada, salida o intento rechazado, **cuando** pasa, **entonces** queda
   anotado con quién, cuándo y desde qué dispositivo, para la auditoría (capítulo 05).
 
-### El núcleo y las extensiones
+### Fija o como extensión
 
 - **E50** **Dado** «Sin conexión» sin instalar y un celular con huella sin internet, **cuando** se quiere entrar, **entonces** dice «Para entrar hace falta internet» y no deja entrar.
 - **E51** **Dado** «Sin conexión» instalada y la opción prendida en ese celular, **cuando** se entra sin internet con la huella, **entonces** entra como dice el capítulo 08.

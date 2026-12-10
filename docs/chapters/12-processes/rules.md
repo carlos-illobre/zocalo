@@ -1,6 +1,6 @@
 # 12 · Procesos: reglas
 
-Los procesos del negocio, dibujados: cómo se hace cada trabajo de todos los días. Sirven para
+La librería «Procesos»: los procesos del negocio, dibujados: cómo se hace cada trabajo de todos los días. Sirven para
 explicarle cómo se trabaja a quien empieza y para que el dueño vea dónde se puede mejorar. Los
 dibuja y los cambia el negocio, en un editor dentro de la aplicación.
 
@@ -111,7 +111,7 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
   editor, de a uno.
 - **R4.5** **Todo se hace tocando una caja y eligiendo qué hacer:** en la computadora con el mouse, y
   en el celular con una mano; no hace falta arrastrar nada. Las acciones principales están a la vista
-  y las demás en «Otras cosas» de lo elegido o de la pantalla (00 · R2.14). **Con la extensión
+  y las demás en «Otras cosas» de lo elegido o de la pantalla (00 · R2.14). **Con
   «Atajos de teclado»** (13), en la computadora todo se hace además con el teclado: las flechas
   recorren el dibujo siguiendo sus flechas, Enter cambia lo elegido y los atajos de arranque son
   Alt + P (agregar un paso), Alt + D (agregar una decisión), Alt + B (borrar lo elegido) y Alt + U
@@ -158,7 +158,7 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
 
 ## 6. Los procesos del sistema
 
-- **R6.1** **La aplicación trae dibujados sus procesos del sistema** (punto «Los procesos que
+- **R6.1** **La aplicación trae dibujados sus procesos del sistema** («Los procesos que
   trae»): los trabajos principales que hace con ella el negocio. Se dibujan al final, junto con el
   manual (constitución, etapa 5), cuando las reglas ya no cambian.
 - **R6.2** **Vienen cargados en el editor, como vigentes, para adaptarlos:** el negocio los
@@ -168,8 +168,8 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
   otro dibujo de un proceso del sistema, el que nadie tocó se actualiza solo; el que el negocio
   adaptó queda como está y ofrece «Ver el que trae la aplicación», para compararlo y, si se
   quiere, tomarlo como borrador.
-- **R6.5** **Cada proceso del sistema dice de qué extensión depende,** si depende de alguna (punto
-  «Los procesos que trae»). Sin esa extensión instalada no aparece, tampoco el que el negocio adaptó, y
+- **R6.5** **Cada proceso del sistema dice de qué pieza depende,** si depende de alguna (
+  «Los procesos que trae»). Sin esa pieza no aparece, tampoco el que el negocio adaptó, y
   vuelve como estaba al instalarla de nuevo (07 · R4.5).
 - **R6.4** **Hasta que existan,** Más → Procesos arranca vacía y dice qué hacer.
 
@@ -190,11 +190,11 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
 
   Bajar un tope no borra nada: lo que ya lo pasa queda, y no deja agregar más.
 
-## 8. El núcleo y las extensiones
+## 8. Fija o como extensión
 
-- **R8.1** **Este capítulo es la extensión «Procesos»:** entera. Sin ella no está Más → Procesos.
-- **R8.2** **Desinstalarla:** no deja mientras haya un borrador sin publicar (07 · R4.3); los dibujos vuelven al instalarla de nuevo (07 · R4.5).
-- **R8.3** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
+- **R8.1** **Esta librería es «Procesos»,** entera. La aplicación la toma fija o como extensión, «Para todo el negocio» (07 · R13). Necesita Personas (02), Quién hizo qué (05) y Administración (06). Sin ella no está Más → Procesos.
+- **R8.2** **Desinstalarla,** si va como extensión: no deja mientras haya un borrador sin publicar (07 · R4.3); los dibujos vuelven al instalarla de nuevo (07 · R4.5).
+- **R8.3** **Sin «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con «Atajos de teclado» y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -326,8 +326,8 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
   con la aplicación».
 - **E40** **Dado** E39, **cuando** quien dibuja cambia uno de ellos, «A», y lo publica, **entonces** deja de
   decir «Viene con la aplicación».
-- **E53** **Dado** un proceso del sistema «C» que depende de una extensión, **cuando** la extensión no
-  está instalada, **entonces** «C» no aparece en Más → Procesos; **y cuando** se la instala, aparece.
+- **E53** **Dado** un proceso del sistema «C» que depende de una pieza, **cuando** esa pieza no
+  está, **entonces** «C» no aparece en Más → Procesos; **y cuando** se la instala, aparece.
 - **E41** **Dado** E40 y una versión nueva de la aplicación con otros dibujos de «A» y de «B», **cuando**
   llega, **entonces** «B», que nadie tocó, queda con el dibujo nuevo, y «A» queda como lo dejó el
   negocio, con «Ver el que trae la aplicación».
@@ -340,7 +340,7 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
 - **E43** **Dado** quien tiene «Cambiar los ajustes», **cuando** baja el tope de pasos a 40 habiendo
   un dibujo con 55, **entonces** el dibujo queda como está y no deja agregarle más.
 
-### El núcleo y las extensiones
+### Fija o como extensión
 
 - **E51** **Dado** un proceso con un borrador sin publicar, **cuando** se quiere desinstalar «Procesos», **entonces** no deja y dice qué borrador hay que publicar o descartar.
 - **E52** **Dado** «Procesos» sin instalar, **cuando** se abre Más, **entonces** no está «Procesos».

@@ -1,14 +1,15 @@
 # 10 · La IA: resumen
 
-La clave, los modelos, el tope y los interruptores de la IA del sistema, en Más → Administración → IA.
+La librería «IA»: la clave, los modelos, el tope y los interruptores de la IA del sistema, en Más → Administración → IA.
 Reglas completas en [rules.md](rules.md).
 
-**Estado:** aprobado y programado en el código de la primera aplicación.
+**Estado:** aprobado.
 
 **Lo que pone la aplicación:** sus usos de la IA, cada uno con qué hace la IA, su camino sin IA y su
 modelo («Los usos de la IA»), y los ajustes de cada uso.
 
-**Entrega:** extensión «IA» (R4).
+**Fija o como extensión:** «IA», entera, va fija o como extensión («Para todo el negocio»), como
+decida la aplicación; necesita Personas (02) y Administración (06); sin ella, nada usa IA (R4).
 
 ## Cada regla en una línea
 

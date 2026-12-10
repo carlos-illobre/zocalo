@@ -1,7 +1,8 @@
 # Zócalo
 
-La base de las aplicaciones de gestión de Carlos: lo que no depende del rubro. **La documentación
-manda; el código es secundario.**
+Una colección de librerías independientes para las aplicaciones de gestión de Carlos: lo que no
+depende del rubro, para que nada se programe dos veces (ADR-023). **La documentación manda; el código
+es secundario.**
 
 ## Por dónde empezar
 
@@ -11,16 +12,20 @@ manda; el código es secundario.**
    las tareas.
 3. [docs/project/glossary.md](docs/project/glossary.md): cómo se dice cada palabra en el código. Una
    palabra que no está, se agrega antes de usarla.
-4. [docs/chapters/](docs/chapters/README.md): el `summary.md` del capítulo que vas a tocar; el
-   `rules.md`, solo en la parte que vas a cambiar. El índice tiene la lista de «Lo que pone la
-   aplicación».
+4. [docs/chapters/](docs/chapters/README.md): un capítulo por librería. El `summary.md` del capítulo
+   que vas a tocar; el `rules.md`, solo en la parte que vas a cambiar. El índice tiene las librerías,
+   de cuáles depende cada una y lo que pone la aplicación al usarlas.
 5. [docs/technical/architecture.md](docs/technical/architecture.md) y los ADR.
 
 ## Reglas que no se olvidan
 
 - **Zócalo no conoce a la aplicación:** ningún capítulo, diseño ni archivo nombra un rubro ni una
-  aplicación hecha con él. Lo que cambia de una aplicación a otra va en un punto con nombre («Lo que
-  pone la aplicación»), que se agrega al índice de capítulos antes de usarlo.
+  aplicación hecha con él. Lo que cambia de una aplicación a otra lo pone la aplicación al usar la
+  librería («Lo que pone la aplicación», en el índice de capítulos, donde se agrega antes de usarlo).
+- **Cada aplicación toma solo las librerías que usa** y decide, por cada pieza, si va fija o como
+  extensión: si quien usa la aplicación tiene que poder elegir, extensión; si es infraestructura o
+  seguridad, fija. Lo dice cada aplicación, no Zócalo. Una librería que puede ir como extensión cumple
+  el molde de una extensión (capítulo 07).
 - **Idiomas:** el código en inglés (variables, funciones, tipos, archivos, carpetas, tablas,
   columnas, rutas y parámetros de la API), también los nombres de archivos y carpetas de la
   documentación. El contenido de la documentación, los comentarios, los commits y los textos que

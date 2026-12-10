@@ -1,10 +1,10 @@
 # 00 · El marco de la aplicación: reglas
 
-Lo que vale para toda aplicación hecha sobre Zócalo, sea cual sea el módulo: el marco y el menú, el foco y «Otras
+La librería del marco de la aplicación: lo que vale para toda pantalla de la aplicación que la toma, sea cual sea el módulo: el marco y el menú, el foco y «Otras
 cosas», los textos, la conexión, la versión nueva, el manual, las esperas, los formatos, los errores, el
 ambiente de pruebas, el modo claro y el oscuro, y lo que no cambia entre las paletas de colores.
 
-**Lo que pone la aplicación,** cada cosa en su punto con nombre ([índice de capítulos](../README.md),
+**Lo que pone la aplicación** al usar esta librería, cada cosa con su nombre ([índice de capítulos](../README.md),
 «Lo que pone la aplicación»): las partes del menú y sus pestañas («El menú»), lo que cuenta el número
 de cada opción («Los números del menú»), qué importes oculta el ojo («Los importes sensibles»), cómo se escriben sus importes y sus cantidades («Los
 formatos»), qué se tapa en una captura («Lo privado»), sus colores con significado («Los colores con
@@ -14,10 +14,10 @@ significado») y su logo y su nombre («La marca»; las paletas son de Zócalo, 
 
 ## 1. El marco y el menú
 
-- **R1.1** **Las partes del menú las pone la aplicación** (punto «El menú»), en su orden, con **Más
+- **R1.1** **Las partes del menú las pone la aplicación** («El menú»), en su orden, con **Más
   siempre al final**. En el celular el menú de abajo tiene cinco partes como mucho, como piden las
   guías de los teléfonos: si la aplicación tiene más, dice cuál va como pestaña de otra. La aplicación
-  puede fijar una pestaña al lado de la primera de su parte (punto «El menú»): esa pestaña no va nunca
+  puede fijar una pestaña al lado de la primera de su parte («El menú»): esa pestaña no va nunca
   a «Más» (R1.11), aunque no entren las demás.
   En la computadora va a la izquierda; en el celular, abajo. Dónde va el menú no es una regla que
   limite al director de arte: es la elección de hoy.
@@ -25,12 +25,12 @@ significado») y su logo y su nombre («La marca»; las paletas son de Zócalo, 
   la parte. «Pestaña» nombra la vista, no su forma: el paso de una a otra puede ser una tira de
   pestañas, cajones u objetos, como lo elija el diseño. Lo fijo es que cada vista se ve con su nombre
   y su número de lo que hay para mirar (R1.9), en el orden que fija la aplicación, y se elige de un
-  toque (con la extensión «Atajos de teclado», también con ← y →: 13 · R2.2).
-  - Las partes de la aplicación y sus pestañas, en su orden, las pone la aplicación (punto «El
+  toque (con «Atajos de teclado», también con ← y →: 13 · R2.2).
+  - Las partes de la aplicación y sus pestañas, en su orden, las pone la aplicación («El
     menú»). Dos opciones no se llaman igual: si hace falta, llevan el nombre entero.
-  - Más es de Zócalo: Procesos · Mejoras y errores · Usuarios · Configuración · Administración ·
-    Extensiones · Manual (07 · R1.2). Cada parte, pestaña u opción que da una extensión se ve solo
-    con ella instalada (R12.2). Las anomalías no son una opción de Más: están dentro de
+  - Más es de esta librería: Procesos · Mejoras y errores · Usuarios · Configuración · Administración ·
+    Extensiones · Manual (07 · R1.2). Cada parte, pestaña u opción que da una pieza se ve solo
+    con ella (R12.2). Las anomalías no son una opción de Más: están dentro de
     Administración (06 · R9.2). Usuarios tiene sus pestañas: Usuarios · Roles · Quién hizo qué (la
     auditoría registra lo que hacen las personas; administrarlas y ver lo que hicieron no es parte
     del negocio). En el celular, Más es una sola lista, sin grupos, en este mismo orden.
@@ -45,7 +45,7 @@ significado») y su logo y su nombre («La marca»; las paletas son de Zócalo, 
   define el capítulo de esa opción: las anomalías abiertas en Más, en Administración y en su opción
   Anomalías (06 · R9.5), los pedidos de extensiones sin contestar en Más y en Extensiones (07 · R12.2), lo nuevo en Mejoras y errores (09 · R7) y lo que pide una IA conectada, que
   lleva a «Lo que pide la IA» (11 · R6.3). Las partes y las pestañas de la aplicación suman los suyos
-  (punto «Los números del menú»). Lo ve solo quien puede abrir esa opción; sin nada, no hay número.
+  («Los números del menú»). Lo ve solo quien puede abrir esa opción; sin nada, no hay número.
   **El número de Más cuenta solo lo que pide hacer algo:** las anomalías abiertas y los pedidos de
   extensiones sin contestar; estos últimos, solo para quien tiene «Instalar extensiones». Mejoras y errores
   tiene su propio número, en su opción dentro de Más, y no se suma al de Más. Llega con los pedidos
@@ -76,7 +76,7 @@ significado») y su logo y su nombre («La marca»; las paletas son de Zócalo, 
 - **R1.13** **El ojo que oculta los importes,** como en las aplicaciones de los bancos: uno solo, en
   la barra de arriba, en la computadora y en el celular, que vale para todas las pantallas. Al
   tocarlo, los importes sensibles se ven como «$ ••••»; al tocarlo de nuevo, vuelven. Qué importes
-  son sensibles lo marca la aplicación (punto «Los importes sensibles»); los demás se ven siempre.
+  son sensibles lo marca la aplicación («Los importes sensibles»); los demás se ven siempre.
   Su nombre dice qué hace («Ocultar los importes» o «Mostrar los importes»), al pasar el mouse o al
   llegar con Tab.
 - **R1.14** **Queda como lo dejó la persona, en ese dispositivo,** también al salir y al volver a
@@ -86,11 +86,11 @@ significado») y su logo y su nombre («La marca»; las paletas son de Zócalo, 
   con el ojo abierto o cerrado.
   **Oculta solo la pantalla:** lo que se manda o se imprime (un PDF, un WhatsApp, «Bajar planilla»)
   sale completo, porque se manda a propósito.
-- **R1.16** **Con la extensión «Atajos de teclado»,** el ojo tiene su tecla de arranque (13 · R3.5).
+- **R1.16** **Con «Atajos de teclado»,** el ojo tiene su tecla de arranque (13 · R3.5).
 
 ## 2. El foco y «Otras cosas»
 
-Sin la extensión «Atajos de teclado», todo se hace con el mouse o con el dedo, y el teclado hace solo
+Sin «Atajos de teclado», todo se hace con el mouse o con el dedo, y el teclado hace solo
 lo que hace el navegador por defecto (R2.16). Con ella, además, la navegación con las flechas, las
 letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar (capítulo 13).
 
@@ -117,7 +117,7 @@ letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar (ca
   cierra sin hacer nada. Elegir una opción cierra «Otras cosas» y hace lo mismo que su botón, con sus
   mismas reglas: su permiso, si se apaga sin conexión y si pide confirmar. Las opciones van siempre en
   el mismo orden, las más usadas arriba.
-- **R2.16** **Sin la extensión «Atajos de teclado» (13), el teclado hace solo lo del navegador:** Tab y
+- **R2.16** **Sin «Atajos de teclado» (13), el teclado hace solo lo del navegador:** Tab y
   Mayús + Tab pasan de una cosa que se puede tocar a la otra, Enter y Espacio tocan el botón que
   tiene el cursor, Enter manda la búsqueda en la que se escribió (la búsqueda es un formulario) y Esc
   cierra lo que el navegador cierra solo. La aplicación no escucha ninguna otra tecla, y todo se puede
@@ -257,10 +257,10 @@ letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar (ca
 - **R8.1** Todo número calculado deja ver cómo se calculó, con los números de origen, desde la misma
   pantalla donde se muestra. La forma la decide el director de arte.
 - **R8.2** **Los números** van con punto de miles y coma decimal, y los importes, con el símbolo de
-  la moneda delante: «$ 45.500». Cuántos decimales lleva cada clase de importe y qué tablas los muestran redondeados lo fija la aplicación (punto «Los
+  la moneda delante: «$ 45.500». Cuántos decimales lleva cada clase de importe y qué tablas los muestran redondeados lo fija la aplicación («Los
   formatos»), igual en todas sus pantallas.
 - **R8.3** Las cantidades van siempre con su unidad, abreviada igual en todas partes; las unidades y
-  sus abreviaturas las pone la aplicación (punto «Los formatos»).
+  sus abreviaturas las pone la aplicación («Los formatos»).
 - **R8.4** Las fechas y horas las pone el servidor y se muestran en la zona horaria
   del negocio, que se fija al instalar el sistema y es la misma para todos (06 · R5). El día del negocio («hoy» para
   todo lo que la aplicación cuenta por día) sale de esa zona.
@@ -280,7 +280,7 @@ letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar (ca
   nombrarlo si alguien pregunta.
 - **R9.4** El aviso lleva una captura de la pantalla y los últimos pasos que se hicieron (qué se
   tocó y en qué pantalla), sin lo que se escribió y sin la sesión de la persona. La captura tapa lo
-  privado, que marca la aplicación (punto «Lo privado»): los datos personales de quienes no son
+  privado, que marca la aplicación («Lo privado»): los datos personales de quienes no son
   usuarios y todo lo que pide un permiso para verse; se tapa siempre, y lo que se guarda y se manda
   es la captura ya tapada (09 · R3). Se
   guarda cifrado en el dispositivo hasta que se manda, también en uno sin «Trabajar sin conexión»
@@ -310,7 +310,7 @@ letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar (ca
 - **R11.2** **Se cambia con un botón de sol y luna, siempre a la vista:** en la computadora, en el
   menú lateral, también con el menú minimizado (R1.6); en el celular, en la cabecera de cada
   pantalla; en la entrada (01 · R7.3), en un rincón. Un toque pasa al otro modo. Su nombre dice a
-  qué modo lleva, al pasar el mouse o al llegar con Tab. Con la extensión «Atajos de teclado», en la
+  qué modo lleva, al pasar el mouse o al llegar con Tab. Con «Atajos de teclado», en la
   computadora lo cambia también Alt O desde cualquier pantalla, menos la entrada (13 · R3.5, R1.5).
 - **R11.3** **Arranca como esté el dispositivo:** con el sistema en oscuro, oscuro; en claro, claro.
   Mientras nadie tocó el botón en ese dispositivo, sigue lo que diga el sistema.
@@ -339,7 +339,7 @@ letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar (ca
   paleta; «Colores», en Configuración (04 · R11), cambia la paleta y deja el modo. Cualquier paleta va
   con cualquier modo, y los dos se recuerdan en el dispositivo cada uno por su lado.
 - **R11.10** **Los colores con significado se reconocen en todas las paletas,** en los dos modos:
-  - **Cada color con significado que pone la aplicación** (punto «Los colores con significado»; por
+  - **Cada color con significado que pone la aplicación** («Los colores con significado»; por
     ejemplo, uno por medio de pago) es siempre el mismo. El tono puede variar de una paleta a otra,
     pero nunca se confunde con otro ni con la acción principal (R1.12).
   - **Las señales de bien, aviso y mal se leen como tales** en cualquier paleta, y no se confunden
@@ -348,15 +348,15 @@ letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar (ca
   salvo el de un botón apagado, tiene un contraste de 4,5:1 o más contra lo que tiene detrás (el
   fondo, la tarjeta, la acción, una señal o su fondo suave).
 
-## 12. El núcleo y las extensiones
+## 12. Fija o como extensión
 
-- **R12.1** **Este capítulo es del núcleo:** entero: el marco, el menú, el foco y «Otras cosas», los textos, la conexión, la versión nueva, el manual, las esperas, los formatos y «Algo salió mal» valen en toda instalación (07 · R1.1).
-- **R12.2** **Lo que trae una extensión que no está instalada no aparece:** en el menú, en Más, en las pestañas ni dentro de las pantallas, para nadie: sin hueco, sin «Pronto» y sin «Instalá…». «Pronto» (R1.3) queda solo para lo que todavía no existe. Las pestañas y las opciones de R1.2 que da una extensión se ven solo con ella instalada; las demás conservan su orden (07 · R6).
-- **R12.3** **Más → Extensiones:** es la tienda de extensiones (capítulo 07), para todos; quien tiene «Instalar extensiones» ve ahí el número de pedidos sin contestar (07 · R12.2); va después de Administración y antes del Manual.
-- **R12.4** **Sin la extensión «Mejoras y errores» (09):** «Algo salió mal» muestra qué pasó, el código del error y la hora, con un solo botón, «Seguir»: el error se manda como un error sin aviso (09 · R5.1), sin captura ni pasos. El menú de la persona no tiene «Avisar» (R1.10). Los errores sin aviso se guardan igual y se ven en «Errores sin aviso» cuando la extensión se instala.
-- **R12.5** **Sin la extensión «Sin conexión» (08):** ningún dispositivo guarda nada del negocio: al cortarse internet, lo que necesita conexión se pone gris con «Sin conexión» (R4.4) y lo que se estaba armando (un formulario a medio llenar) sigue en la pantalla, sin guardarse en el dispositivo, hasta que vuelve la conexión o se cierra la aplicación. La luz de conexión no tiene lo pendiente (R4.1).
+- **R12.1** **Esta librería va fija** en la aplicación que la toma: no cumple el molde de una extensión (07 · R13.3). El marco, el menú, el foco y «Otras cosas», los textos, la conexión, la versión nueva, el manual, las esperas, los formatos y «Algo salió mal» valen en toda instalación. Las librerías con pantallas se muestran dentro de este marco y la necesitan (índice de capítulos).
+- **R12.2** **Lo que trae una pieza que no está no aparece** (la aplicación no la tomó, o la tomó como extensión y no está instalada: 07 · R13.4): en el menú, en Más, en las pestañas ni dentro de las pantallas, para nadie: sin hueco, sin «Pronto» y sin «Instalá…». «Pronto» (R1.3) queda solo para lo que todavía no existe. Las pestañas y las opciones de R1.2 que da una pieza se ven solo con ella; las demás conservan su orden (07 · R6).
+- **R12.3** **Más → Extensiones:** con la librería de extensiones (capítulo 07), es la tienda, para todos; quien tiene «Instalar extensiones» ve ahí el número de pedidos sin contestar (07 · R12.2); va después de Administración y antes del Manual. Si la aplicación no toma esa librería, Más no tiene Extensiones (07 · R1.1).
+- **R12.4** **Sin «Mejoras y errores» (09):** «Algo salió mal» muestra qué pasó, el código del error y la hora, con un solo botón, «Seguir»: el error se manda como un error sin aviso (09 · R5.1), sin captura ni pasos. El menú de la persona no tiene «Avisar» (R1.10). Los errores sin aviso se guardan igual y se ven en «Errores sin aviso» cuando «Mejoras y errores» llega.
+- **R12.5** **Sin «Sin conexión» (08):** ningún dispositivo guarda nada del negocio: al cortarse internet, lo que necesita conexión se pone gris con «Sin conexión» (R4.4) y lo que se estaba armando (un formulario a medio llenar) sigue en la pantalla, sin guardarse en el dispositivo, hasta que vuelve la conexión o se cierra la aplicación. La luz de conexión no tiene lo pendiente (R4.1).
 - **R12.6** **Instalar o desinstalar una extensión se ve en todos los dispositivos:** con su próximo pedido al servidor, sin recargar la aplicación (07 · R3.4).
-- **R12.7** **Sin la extensión «Atajos de teclado» (13):** todo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (R2.16): no hay marca, ni letras con Alt, ni teclas propias de las pantallas. Lo que los capítulos dicen de las teclas son sus atajos de arranque, que valen con la extensión.
+- **R12.7** **Sin «Atajos de teclado» (13):** todo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (R2.16): no hay marca, ni letras con Alt, ni teclas propias de las pantallas. Lo que los capítulos dicen de las teclas son sus atajos de arranque, que valen con «Atajos de teclado».
 
 ## Escenarios
 
@@ -380,7 +380,7 @@ letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar (ca
   muestra sus cuatro partes en el orden que fijó y Más al final, y abre la primera opción que exista.
 - **E01b** **Dado** una persona que puede usar todo, **cuando** abre cada parte, **entonces** ve
   sus pestañas en el orden que fijó la aplicación, y en Más: Procesos · Mejoras y errores · Usuarios ·
-  Configuración · Administración · Extensiones · Manual, con las extensiones instaladas.
+  Configuración · Administración · Extensiones · Manual, con las piezas que están.
 - **E01c** **Dado** una opción de la aplicación con tres cosas para mirar y otra sin nada,
   **cuando** mira el menú quien puede abrir la primera, **entonces** esa opción lleva un 3 y la otra
   no lleva número; quien no puede abrirla no ve la opción ni el número.
@@ -637,7 +637,7 @@ letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar (ca
 - **E55** **Dado** cualquier pantalla, **cuando** la aplicación pide algo al servidor, **entonces** lo
   hace por HTTPS, a la misma dirección de la que se bajó la aplicación.
 
-### El núcleo y las extensiones
+### Fija o como extensión
 
 - **E91** **Dado** una extensión sin instalar que suma una pestaña a una parte, **cuando** se abre esa parte, **entonces** están las demás pestañas, en su orden, sin esa y sin «Pronto».
 - **E93** **Dado** «Mejoras y errores» sin instalar, **cuando** algo sale mal, **entonces** se ve qué pasó, el código y la hora con «Seguir», sin «Avisar y seguir»; el error llega como un error sin aviso, sin decir quién fue, y el menú de la persona no tiene «Avisar».

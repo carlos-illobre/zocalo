@@ -1,12 +1,14 @@
 # 01 · Entrar: resumen
 
-Entrar, salir y el marco vacío al que se llega. Reglas completas en [rules.md](rules.md).
+La librería de entrar: entrar (con Google, con la huella y la computadora con el celular), salir, la
+sesión y el marco vacío al que se llega. Reglas completas en [rules.md](rules.md).
 
 **Estado:** aprobado.
 
-**Entrega:** Núcleo, entero. Entrar sin conexión con la huella es de la extensión «Sin conexión» (R8).
+**Fija o como extensión:** va fija: es seguridad. Necesita el marco (00) y Personas (02). Entrar sin
+conexión con la huella es de «Sin conexión» (R8).
 
-**Lo que pone la aplicación:** lo que dice la entrada (punto «La entrada»: la promesa, la marca y su
+**Lo que pone la aplicación:** lo que dice la entrada («La entrada»: la promesa, la marca y su
 lema, las tres funcionalidades, las tres características técnicas, la foto de la escena y la muestra
 de la aplicación en uso).
 

@@ -1,6 +1,6 @@
-# 07 · Tienda de extensiones: pantallas
+# 07 · Extensiones: pantallas
 
-Las maquetas están hechas en la versión 1.5 y aprobadas (dónde están, en el [índice de capítulos](../README.md), «Las maquetas»).
+Las maquetas están hechas en la versión 1.5 y aprobadas (dónde están, en el [índice de capítulos](../README.md), «Las maquetas»). Están solo en la aplicación que toma esta librería (R1.1).
 
 | # | Pantalla | Qué se tiene que poder hacer | Maqueta |
 |---|---|---|---|

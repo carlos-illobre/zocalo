@@ -1,6 +1,6 @@
 # 05 · Quién hizo qué: resumen
 
-El registro de lo que hace cada persona y cómo se consulta. Reglas completas en [rules.md](rules.md).
+La librería del registro de lo que hace cada persona y cómo se consulta. Reglas completas en [rules.md](rules.md).
 
 **Estado:** reglas aprobadas; «Actualizar solo» y los medidores (R4.6, R4.12, E34, E49 a E56, y
 03 · R4.5) están hechos en el código de la primera aplicación y probados; quedan detalles gráficos
@@ -10,7 +10,7 @@ aplicación puede mostrar desde acá la historia de una cosa.
 **Lo que pone la aplicación:** sus grupos («Los grupos de Quién hizo qué»), qué datos de afuera
 son privados («Lo privado») y qué permisos incluye «Ver quién hizo qué» («Los permisos»).
 
-**Entrega:** Núcleo, entero: anotar y la pantalla. Lo que hace una IA conectada se anota «vía IA», también lo que solo lee; desinstalar una extensión o borrar sus datos no borra nada de acá (R7).
+**Fija o como extensión:** va fija, entera: anotar y la pantalla; es seguridad. Necesita entrar (01). Lo que hace una IA conectada se anota «vía IA», también lo que solo lee; desinstalar una extensión o borrar sus datos no borra nada de acá (R7).
 
 ## Cada regla en una línea
 

@@ -1,7 +1,7 @@
 # 02 · Personas: reglas
 
-Quién puede entrar, cómo se autoriza y se da de baja a alguien, y sus sesiones y celulares con
-huella vistos por otro. Entrar, salir y la sesión propia están en el
+La librería de las personas: quién puede entrar, cómo se autoriza y se da de baja a alguien, los
+roles y los permisos, y sus sesiones y celulares con huella vistos por otro. Entrar, salir y la sesión propia están en el
 [capítulo 01](../01-sign-in/rules.md); las reglas generales, en el [capítulo 00](../00-app/rules.md).
 
 El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** roles y permisos
@@ -120,7 +120,7 @@ El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** ro
   propios, salvo el que se está usando. En el celular es una fila de una línea arriba de la lista,
   que se distingue de las personas y se ve que se toca.
 - **R5.8** En la computadora, «Cerrar» y «Quitar» de la tarjeta se tocan, y no llevan atajo de
-  arranque con Alt (son uno por sesión o celular): con la extensión «Atajos de teclado», se recorren
+  arranque con Alt (son uno por sesión o celular): con «Atajos de teclado», se recorren
   con las flechas y se tocan con Enter, como cualquier lista (13 · R2.3, R2.5).
 
 ## 6. Lo que queda anotado
@@ -149,7 +149,7 @@ El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** ro
   mientras estén.
 
   Los demás capítulos de Zócalo suman los suyos, cada uno en su grupo, y la aplicación suma sus
-  grupos y sus permisos (punto «Los permisos»). Qué deja hacer cada permiso y cuáles incluyen a otros
+  grupos y sus permisos («Los permisos»). Qué deja hacer cada permiso y cuáles incluyen a otros
   lo dice el capítulo que lo define:
 
   | Grupo | Permisos | Dónde se definen |
@@ -165,7 +165,7 @@ El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** ro
 
   **Los permisos que incluyen a otros de otro grupo:** al tildarlos en un rol, los incluidos se
   tildan solos y no se pueden destildar mientras estén, como los de este capítulo. Cuáles son lo dice
-  la aplicación, con los suyos (punto «Los permisos»).
+  la aplicación, con los suyos («Los permisos»).
 - **R7.2** **Lo que no pide ningún permiso:** entrar, salir y el manual; la configuración del propio
   dispositivo (salvo «Trabajar sin conexión», que pide su permiso, 08 · R1.2), y ver y cerrar las sesiones propias y cortar el propio celular perdido, en
   Configuración (04 · R6 a R8);
@@ -202,7 +202,7 @@ El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** ro
   Administrador (R1.2) recibe el rol Superadministrador. Cada permiso nuevo que trae un capítulo se
   les suma solo a los dos, así siempre hay alguien que lo puede usar y repartir; a los demás roles,
   recién cuando alguien se lo agrega. **La excepción son los permisos del Superadministrador:**
-  «Cambiar la clave de la IA» (10 · R2.4) y los que la aplicación marque así (punto «Los permisos
+  «Cambiar la clave de la IA» (10 · R2.4) y los que la aplicación marque así («Los permisos
   del Superadministrador»). No se le suman al rol Administrador, solo al Superadministrador, que es
   el único que los tiene. Los roles fijos que pone la aplicación se escriben en sus capítulos
   (R8.2). El rol Administrador se puede renombrar y cambiar, pero no borrar. El Superadministrador
@@ -249,25 +249,25 @@ El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** ro
   tiene más. **Al único Superadministrador activo** (R7.15) nadie le cierra las sesiones, le quita
   el celular con huella ni lo da de baja, tampoco él mismo: los botones no aparecen y el servidor lo
   rechaza. Un aviso dice por qué, nombrando los permisos propios del Superadministrador que haya en
-  esta instalación (R7.4): «Es el único que puede cargar la clave de la IA», con la extensión «IA», y
+  esta instalación (R7.4): «Es el único que puede cargar la clave de la IA», con «IA», y
   los que ponga la aplicación. **Si no tiene ningún permiso propio, el aviso no aparece;** el rol y
   esta protección siguen igual. Para hacerlo, primero se le da el rol a otra persona.
 
-## 8. El núcleo y las extensiones
+## 8. Fija o como extensión
 
-- **R8.1** **Del núcleo, la versión simplificada:** Más → Usuarios con las pestañas Usuarios y Quién hizo qué (05); la lista de las personas, activas y dadas de baja (R3.1), sin el filtro por rol; autorizar (R3.3), eligiendo uno o más de los roles fijos (R8.2); cambiar el nombre y el correo y borrar a quien nunca entró (R3); dar de baja y de alta (R4); que nunca quede nadie que administre (R1); y lo que queda anotado (R6).
-- **R8.2** **Los roles fijos del núcleo:** Superadministrador y Administrador, los de R7.4, y los que
-  pone la aplicación (punto «Los roles fijos»), cada uno con sus permisos, escritos en el capítulo de
-  la aplicación. Sin la extensión «Usuarios completo», los roles no se arman, no se cambian, no se
+- **R8.1** **La base de la librería va fija** en la aplicación que la toma, porque es seguridad (07 · R13.1): Más → Usuarios con las pestañas Usuarios y Quién hizo qué (05); la lista de las personas, activas y dadas de baja (R3.1), sin el filtro por rol; autorizar (R3.3), eligiendo uno o más de los roles fijos (R8.2); cambiar el nombre y el correo y borrar a quien nunca entró (R3); dar de baja y de alta (R4); que nunca quede nadie que administre (R1); y lo que queda anotado (R6).
+- **R8.2** **Los roles fijos:** Superadministrador y Administrador, los de R7.4, y los que
+  pone la aplicación («Los roles fijos»), cada uno con sus permisos, escritos en el capítulo de
+  la aplicación. Sin «Usuarios completo», los roles no se arman, no se cambian, no se
   duplican ni se borran: solo se dan y se quitan a las personas.
-- **R8.3** **Los permisos que trae una extensión:** se les suman al Administrador y al Superadministrador al instalarla, como dice R7.4, salvo los del Superadministrador (R7.4), que se le suman solo a él. Los roles fijos de la aplicación no reciben permisos de ninguna extensión (07 · R3.3). Las extensiones «Para vos» no traen permisos: las instala cualquiera, solo para sí (07 · R11).
-- **R8.4** **La tarjeta de una persona, en el núcleo:** su nombre, su correo, sus roles y cuándo entró por última vez, con cambiarle los roles (R7.5), darla de baja o de alta. Sin sus sesiones ni sus celulares con huella.
-- **R8.5** **«Sin permiso», en el núcleo:** dice qué permiso falta, con «Ir a <primera opción>» y «Copiar el pedido»; sin el desplegable de quién lo tiene y quién lo da (R7.7).
-- **R8.6** **Los permisos de este capítulo en el núcleo:** «Ver las personas», «Administrar personas» y «Administrar roles», que en el núcleo da y quita los roles fijos. «Cortar sesiones y huellas» llega con la extensión.
-- **R8.7** **La extensión «Usuarios completo»:** la pestaña Roles (armar, cambiar, duplicar, buscar y borrar roles, también los fijos de la aplicación: R7.3, R7.12, R7.13), el filtro por rol, y en la tarjeta de cada persona sus sesiones y sus celulares con huella, con «Cerrar», «Cerrar todas», «Quitar» y «Se perdió un celular» (R5), con el permiso «Cortar sesiones y huellas»; y «Sin permiso» completo, con quién lo tiene y quién lo da (R7.7).
+- **R8.3** **Los permisos que trae una pieza** (07 · R13): se les suman al Administrador y al Superadministrador cuando llega (al instalarla, si va como extensión; desde que la aplicación la trae, si va fija), como dice R7.4, salvo los del Superadministrador (R7.4), que se le suman solo a él. Los roles fijos de la aplicación no reciben permisos de ninguna pieza (07 · R3.3). Las extensiones «Para vos» no traen permisos: las instala cualquiera, solo para sí (07 · R11).
+- **R8.4** **La tarjeta de una persona, sin «Usuarios completo»:** su nombre, su correo, sus roles y cuándo entró por última vez, con cambiarle los roles (R7.5), darla de baja o de alta. Sin sus sesiones ni sus celulares con huella.
+- **R8.5** **«Sin permiso», sin «Usuarios completo»:** dice qué permiso falta, con «Ir a <primera opción>» y «Copiar el pedido»; sin el desplegable de quién lo tiene y quién lo da (R7.7).
+- **R8.6** **Los permisos de la base:** «Ver las personas», «Administrar personas» y «Administrar roles», que sin «Usuarios completo» da y quita los roles fijos. «Cortar sesiones y huellas» llega con «Usuarios completo».
+- **R8.7** **«Usuarios completo»,** la parte que la aplicación suma fija o como extensión, «Para todo el negocio», sin necesitar otra (07 · R7.2, R13.3): la pestaña Roles (armar, cambiar, duplicar, buscar y borrar roles, también los fijos de la aplicación: R7.3, R7.12, R7.13), el filtro por rol, y en la tarjeta de cada persona sus sesiones y sus celulares con huella, con «Cerrar», «Cerrar todas», «Quitar» y «Se perdió un celular» (R5), con el permiso «Cortar sesiones y huellas»; y «Sin permiso» completo, con quién lo tiene y quién lo da (R7.7).
 - **R8.8** **Sin «Usuarios completo», un celular perdido:** se corta con «Se me perdió», desde Configuración de la persona en otro dispositivo (04 · R8), o dándola de baja, que corta todo, y de alta otra vez (R4).
-- **R8.9** **Desinstalar «Usuarios completo»** no deja mientras alguna persona activa tenga un rol que no sea fijo: dice quiénes, para darles roles fijos antes (07 · R4.3). Al desinstalarla, los roles fijos de la aplicación vuelven a sus permisos de R8.2; los roles armados se guardan y vuelven al instalarla de nuevo (07 · R4.5).
-- **R8.10** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
+- **R8.9** **Desinstalar «Usuarios completo»,** si va como extensión, no deja mientras alguna persona activa tenga un rol que no sea fijo: dice quiénes, para darles roles fijos antes (07 · R4.3). Al desinstalarla, los roles fijos de la aplicación vuelven a sus permisos de R8.2; los roles armados se guardan y vuelven al instalarla de nuevo (07 · R4.5).
+- **R8.10** **Sin «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con «Atajos de teclado» y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -477,7 +477,7 @@ El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** ro
   **entonces** no se guarda nada y se dice cuál y por qué.
 - **E66** **Dado** la pantalla de un rol, **cuando** se miran los permisos, **entonces** están en
   sus grupos: Usuarios, los de la aplicación, y después Mejoras y errores, Procesos, Sin conexión,
-  Administración, Extensiones y Conectar una IA, con las extensiones instaladas.
+  Administración, Extensiones y Conectar una IA, con las piezas que están.
 - **E67** **Dado** una persona con el rol Administrador y sin el Superadministrador, **cuando** le
   manda al servidor una clave de la IA, **entonces** el servidor lo rechaza
   diciendo qué permiso falta, y nada cambia.
@@ -500,7 +500,7 @@ El capítulo va en dos etapas. **Etapa a:** personas y sesiones. **Etapa b:** ro
   entró, **cuando** se quiere dar de baja a la que ya entró, **entonces** no se guarda: la que
   nunca entró no cuenta.
 
-### El núcleo y las extensiones
+### Fija o como extensión
 
 - **E81** **Dado** «Usuarios completo» sin instalar, **cuando** un Administrador abre Más → Usuarios, **entonces** ve las pestañas Usuarios y Quién hizo qué, sin Roles.
 - **E82** **Dado** «Usuarios completo» sin instalar y una aplicación con el rol fijo «Atención», **cuando** un Superadministrador autoriza a alguien, **entonces** elige entre Superadministrador, Administrador y Atención, uno o más.

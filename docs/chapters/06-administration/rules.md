@@ -1,11 +1,11 @@
 # 06 · Administración: reglas
 
-Lo que un Administrador fija para todos y cumplen todos los dispositivos. Lo que cada persona elige
+La librería de la administración: lo que un Administrador fija para todos y cumplen todos los
+dispositivos, y las anomalías. Lo que cada persona elige
 para sí misma está en Configuración (capítulo 04). Se construye en dos etapas: **a. Ajustes para
 todos** (R1 a R7) y **b. Anomalías** (R9), que se construye con el primer capítulo de la aplicación
-que suma anomalías. Los ajustes que suma cada capítulo, de Zócalo o de la aplicación, llegan con su
-capítulo: acá están los de Zócalo, con su rango y su valor de arranque; los de la aplicación los pone
-ella, cada uno con su regla en el capítulo que lo usa (punto «Los ajustes para todos»).
+que suma anomalías. Los ajustes que suma cada librería que la aplicación toma, o la aplicación, llegan con ella: acá están los de Zócalo, con su rango y su valor de arranque; los de la aplicación los pone
+ella, cada uno con su regla en el capítulo que lo usa («Los ajustes para todos»).
 
 **Estado:** etapa a, aprobada y programada; la etapa b, aprobada y programada; R11 (la entrada),
 aprobada y programada.
@@ -28,7 +28,7 @@ aprobada y programada.
 - **R1.3** **Cada ajuste dice qué cambia en su ayuda «?»**, al lado del ajuste, y la pantalla dice
   arriba que lo que se fija acá vale para todos. A la vista, cada ajuste muestra su nombre, su valor y
   su rango, corto («1 a 365»); la línea que explica qué cambia va en su «?», no a la vista
-  (00 · R3.2). Los ajustes se agrupan por tema: primero los grupos que pone la aplicación (punto «Los
+  (00 · R3.2). Los ajustes se agrupan por tema: primero los grupos que pone la aplicación («Los
   ajustes para todos») y después los de Zócalo: el negocio (la zona horaria, R5, y los datos del
   negocio que pida la aplicación), el acceso (los tiempos de la sesión, los días del vínculo y la
   entrada, R11), sin conexión (R21), y mejoras y errores y procesos (R22). La IA tiene su pantalla
@@ -37,7 +37,7 @@ aprobada y programada.
 - **R1.4** **El permiso es «Cambiar los ajustes»,** en el grupo «Administración», que deja cambiar
   cualquier ajuste de esta pantalla. Como todo permiso nuevo, se le suma solo al rol Administrador
   (02 · R7.4). **No cambia** la clave de la IA (10 · R1.2) ni lo que la aplicación marca como del
-  Superadministrador (punto «Los permisos del Superadministrador»), que piden cada uno su permiso,
+  Superadministrador («Los permisos del Superadministrador»), que piden cada uno su permiso,
   solo del rol Superadministrador (02 · R7.4).
 - **R1.5** **El servidor controla cada cambio:** sin el permiso, lo rechaza sin cambiar nada,
   diciendo qué permiso hace falta (02 · R7.6), y queda como intento rechazado en Quién hizo qué
@@ -47,10 +47,10 @@ aprobada y programada.
 - **R1.7** **Con el celular y la computadora vinculados,** ir a Administración se espeja como
   cualquier pantalla (03 · R6). Un cambio hecho en uno se ve en los dos, porque es el mismo valor
   para todos.
-- **R1.8** **En la computadora, con el teclado se llega por grupo, no por ajuste,** con la extensión
+- **R1.8** **En la computadora, con el teclado se llega por grupo, no por ajuste,** con
   «Atajos de teclado» (13): Alt + G, su atajo de arranque (13 · R3.1), lleva la marca a la lista de los
   grupos, donde cada grupo se elige con su letra sola, sin Alt, como en el menú (13 · R2.7); esas
-  letras no cuentan en las 8 de la pantalla. Sin la extensión, cada grupo se abre tocándolo.
+  letras no cuentan en las 8 de la pantalla. Sin «Atajos de teclado», cada grupo se abre tocándolo.
   Adentro del grupo, ↑ y ↓ recorren sus ajustes, y ← y → las opciones de cada uno. Son decenas de
   ajustes en muchos grupos: no entran en las 8 letras fijas de una pantalla ni con una por grupo, y una
   tecla por opción llenaría la pantalla de letras sin ahorrar nada. En el celular no hay atajos
@@ -61,7 +61,7 @@ aprobada y programada.
   qué permiso hace falta, R1.2) se ve en la lista de los grupos. Los ajustes, sus reglas y cómo se
   guardan son los mismos que en la computadora; cambia solo dónde está cada uno.
 - **R1.10** **Las pantallas de Administración tienen un acceso directo de una a otra,** además del
-  menú: los ajustes, Anomalías, IA y las pantallas de Administración que suma la aplicación (punto
+  menú: los ajustes, Anomalías, IA y las pantallas de Administración que suma la aplicación (
   «El menú»). Desde cualquiera de
   ellas se pasa a las demás de un toque, sin volver a Más. Cada acceso aparece solo para quien puede
   abrir esa pantalla (00 · R1.8), con el número de las anomalías abiertas en el de Anomalías (R9.5).
@@ -143,7 +143,7 @@ aprobada y programada.
   | Sin conexión (08 · R11, R7.6) | «Hecho sin conexión» · «Hora imposible» |
   | La IA (10 · R3.2) | «La IA llegó al 80 % del tope» · «Se alcanzó el tope de la IA» · «La clave de la IA no anda» |
 
-  Los de la aplicación, cada uno en su capítulo, se suman a esta lista (punto «Los tipos de
+  Los de la aplicación, cada uno en su capítulo, se suman a esta lista («Los tipos de
   anomalía»). Mejoras y errores (09) y Procesos (12) no suman anomalías. **Una «hora no confirmada»
   que es posible no es una anomalía:** queda solo como marca en Quién hizo qué (05 · R2.2); va a las
   anomalías solo la imposible, como «Hora imposible» (08 · R7.6).
@@ -157,7 +157,7 @@ aprobada y programada.
   nadie acepta ni rechaza lo que hizo él mismo (08 · R11.4). La anomalía se cierra sola cuando todo
   el envío quedó decidido (08 · R11.7).
 - **R9.10** **Una anomalía puede ofrecer lo que la resuelve,** para quien tiene el permiso de eso: lo
-  dice el capítulo de su tipo (punto «Lo que resuelve una anomalía»).
+  dice el capítulo de su tipo («Lo que resuelve una anomalía»).
 
 ## 11. La entrada
 
@@ -193,18 +193,18 @@ aprobada y programada.
 - **R22.4** **Cuántos pasos y decisiones puede tener un dibujo** (12 · R7.3): de 10 a 300; de
   arranque, 60.
 
-## 23. El núcleo y las extensiones
+## 23. Fija o como extensión
 
-- **R23.1** **Del núcleo, la versión simplificada:** Más → Administración con la zona horaria, para verla (R5), los ajustes que la aplicación pone en su núcleo, las anomalías, simplificadas (R23.3), y los accesos que la aplicación suma al núcleo. Cómo se guarda cada ajuste, igual que siempre (R2).
-- **R23.2** **Los demás ajustes:** valen con su valor de arranque, el de la regla de cada uno, y no se ven ni se cambian sin la extensión «Administración completa» (constitución, XIII).
-- **R23.3** **Las anomalías, en el núcleo:** las abiertas, de la más nueva a la más vieja, con su detalle, «Marcar revisada» (R9.11) y lo que la resuelve (R9.10); sin filtros, sin ver las revisadas ni las cerradas y sin volver a abrir una.
-- **R23.4** **La extensión «Administración completa»:** todos los demás ajustes, en sus grupos y con sus rangos (R6, R7, R11, R21, R22, los de la aplicación y los de cada extensión instalada); los filtros de las anomalías y las revisadas y cerradas, con volver a abrir una (R9); y las pantallas de Administración que la aplicación le suma.
-- **R23.5** **La pantalla IA (10 · R1) es de la extensión «IA»:** llega con ella, con la clave, el tope, los interruptores y los modelos, aunque no esté «Administración completa». Sin «IA», nada de la aplicación usa IA.
-- **R23.7** **Lo que trae cada extensión a Administración:** sus pantallas propias (la de IA, 10; la de las IA conectadas, 11) llegan con ella; sus números, con «Administración completa»; sus tipos de anomalía (R9.8), con ella. «Hecho sin conexión» llega con «Sin conexión» (08).
+- **R23.1** **La base de la librería va fija** en la aplicación que la toma; no cumple el molde de una extensión (07 · R13.3). Es: Más → Administración con la zona horaria, para verla (R5), los ajustes que la aplicación pone en la base, las anomalías, simplificadas (R23.3), y los accesos que la aplicación le suma a la base. Cómo se guarda cada ajuste, igual que siempre (R2). Necesita Personas (02) y Quién hizo qué (05).
+- **R23.2** **Los demás ajustes:** valen con su valor de arranque, el de la regla de cada uno, y no se ven ni se cambian sin «Administración completa» (constitución, XIII).
+- **R23.3** **Las anomalías, sin «Administración completa»:** las abiertas, de la más nueva a la más vieja, con su detalle, «Marcar revisada» (R9.11) y lo que la resuelve (R9.10); sin filtros, sin ver las revisadas ni las cerradas y sin volver a abrir una.
+- **R23.4** **«Administración completa»,** la parte que la aplicación suma fija o como extensión, «Para todo el negocio», sin necesitar otra pieza: todos los demás ajustes, en sus grupos y con sus rangos (R6, R7, R11, R21, R22, los de la aplicación y los de cada pieza que está); los filtros de las anomalías y las revisadas y cerradas, con volver a abrir una (R9); y las pantallas de Administración que la aplicación le suma.
+- **R23.5** **La pantalla IA (10 · R1) es de «IA»:** llega con ella, con la clave, el tope, los interruptores y los modelos, aunque no esté «Administración completa». Sin «IA», nada de la aplicación usa IA.
+- **R23.7** **Lo que trae cada pieza a Administración:** sus pantallas propias (la de IA, 10; la de las IA conectadas, 11) llegan con ella; sus números, con «Administración completa»; sus tipos de anomalía (R9.8), con ella. «Hecho sin conexión» llega con «Sin conexión» (08).
 - **R23.8** **Los ajustes de «Conectar una IA» (11):** los minutos para confirmar lo que pide una IA (11 · R6.4), cuántos pedidos por minuto acepta cada conexión y cuántos renglones trae cada respuesta (11 · R7.1) y cuántos días dura una conexión (11 · R3.4): 10 minutos (de 1 a 60), 30 pedidos por minuto (de 1 a 300), 100 renglones (de 10 a 1.000) y 30 días (de 1 a 365) de arranque.
-- **R23.9** **Al desinstalar «Administración completa»,** los ajustes que se cambiaron siguen valiendo con su valor, sin verse, y se vuelven a ver al instalarla de nuevo.
+- **R23.9** **Al desinstalar «Administración completa»,** si va como extensión, los ajustes que se cambiaron siguen valiendo con su valor, sin verse, y se vuelven a ver al instalarla de nuevo.
 - **R23.10** **La hora de actualizar:** la hora en punto en que el servidor se pone al día con una versión nueva, fuera del horario del negocio (ADR-021); de arranque, las 3, de 0 a 23. Con «Administración completa».
-- **R23.11** **Sin la extensión «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con la extensión y que cada persona puede cambiar (13 · R5).
+- **R23.11** **Sin «Atajos de teclado» (13):** todo lo de este capítulo se hace con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). Las teclas que nombra son sus atajos de arranque, que valen con «Atajos de teclado» y que cada persona puede cambiar (13 · R5).
 
 ## Escenarios
 
@@ -361,9 +361,9 @@ aprobada y programada.
   Anomalías no es una opción de Más: se llega por Más → Administración → Anomalías, y el número de
   las abiertas se ve en Más y en Administración.
 
-### El núcleo y las extensiones
+### Fija o como extensión
 
-- **E100** **Dado** «Administración completa» sin instalar, **cuando** un Administrador abre Más → Administración, **entonces** ve la zona horaria, los ajustes que la aplicación pone en el núcleo y Anomalías, y nada más.
+- **E100** **Dado** «Administración completa» sin instalar, **cuando** un Administrador abre Más → Administración, **entonces** ve la zona horaria, los ajustes que la aplicación pone en la base y Anomalías, y nada más.
 - **E101** **Dado** «Administración completa» sin instalar, **cuando** una sesión pasa 70 minutos sin uso, **entonces** se termina con el tiempo de arranque, 60 minutos, aunque nadie lo pueda ver ni cambiar.
 - **E102** **Dado** «Administración completa» sin instalar, **cuando** se abre Anomalías, **entonces** se ven solo las abiertas, sin filtros.
 - **E103** **Dado** «Administración completa» instalada y una extensión con ajustes instalada, **cuando** se abre Administración, **entonces** están sus ajustes, en su grupo.

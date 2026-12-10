@@ -1,7 +1,7 @@
 # 06 · Administración: resumen
 
-Lo que un Administrador fija para todos y cumplen todos los dispositivos, en Más → Administración, en
-dos etapas: a. ajustes para todos; b. anomalías. Reglas completas en [rules.md](rules.md).
+La librería de la administración: lo que un Administrador fija para todos y cumplen todos los
+dispositivos, en Más → Administración, en dos etapas: a. ajustes para todos; b. anomalías. Reglas completas en [rules.md](rules.md).
 
 **Estado:** etapa a y etapa b, aprobadas y programadas en el código de la primera aplicación.
 
@@ -10,8 +10,8 @@ que solo cambia el Superadministrador («Los permisos del Superadministrador»),
 Administración («El menú»), sus tipos de anomalía («Los tipos de anomalía») y lo que resuelve cada
 uno («Lo que resuelve una anomalía»).
 
-**Entrega:** Núcleo, en su versión simplificada; «Administración completa» es una extensión; la
-pantalla IA llega con la extensión «IA» (R23).
+**Fija o como extensión:** la base va fija; «Administración completa» va fija o como extensión, como
+decida la aplicación; la pantalla IA llega con «IA» (R23). Necesita Personas (02) y Quién hizo qué (05).
 
 ## Cada regla en una línea
 
@@ -50,13 +50,13 @@ pantalla IA llega con la extensión «IA» (R23).
 - **Afuera:** cambiar la zona horaria desde la aplicación, un tiempo por rol y «Volver a los valores
   de arranque»; la IA, en su capítulo (10).
 
-## El núcleo y la extensión
+## Fija o como extensión
 
-- **El núcleo y «Administración completa»:** en el núcleo, la zona horaria, los ajustes que la
-  aplicación pone en el núcleo y las anomalías abiertas (detalle, «Marcar revisada» y lo que la
-  resuelve); los demás números valen con su valor de arranque. La extensión suma todos los demás
+- **La base y «Administración completa»:** en la base, la zona horaria, los ajustes que la
+  aplicación pone en la base y las anomalías abiertas (detalle, «Marcar revisada» y lo que la
+  resuelve); los demás números valen con su valor de arranque. «Administración completa» suma todos los demás
   ajustes, el historial y los filtros de las anomalías. La pantalla IA llega con «IA»; los ajustes de
-  «Conectar una IA» (11), con su extensión. Al desinstalar la extensión, lo cambiado sigue valiendo.
+  «Conectar una IA» (11), con ella. Al desinstalar «Administración completa», lo cambiado sigue valiendo.
   «Hora de actualizar», a las 3 de arranque (R23).
 
 ## Lo que falta decidir

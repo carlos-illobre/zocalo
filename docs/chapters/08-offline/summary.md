@@ -1,6 +1,6 @@
 # 08 · Sin conexión: resumen
 
-Trabajar sin internet, en dos etapas. Reglas completas en [rules.md](rules.md).
+La librería «Sin conexión»: trabajar sin internet, en dos etapas. Reglas completas en [rules.md](rules.md).
 
 **Estado:** etapa a (entrar sin conexión), aprobada. Etapa b (trabajar sin conexión): reglas y
 pantallas aprobadas (etapa 1).
@@ -9,7 +9,7 @@ pantallas aprobadas (etapa 1).
 que se hace sin conexión») y qué va en la copia («La copia»), con los datos privados que van igual y su porqué («Las
 excepciones de la copia»).
 
-**Entrega:** Extensión «Sin conexión», entera, las dos etapas; el núcleo está hecho para sumarla sin rehacer nada; desinstalarla avisa, y lo que llegue sin mandar después se revisa como si siguiera instalada: lo que no pasa va a «Hecho sin conexión», que sigue mientras tenga algo abierto (R14; constitución, IV).
+**Fija o como extensión:** «Sin conexión», entera, las dos etapas, va fija o como extensión («Para todo el negocio»), como decida la aplicación; necesita entrar (01), Personas (02), Configuración (04) y las anomalías (06); lo fijo de la aplicación está hecho para sumarla sin rehacer nada; como extensión, desinstalarla avisa, y lo que llegue sin mandar después se revisa como si siguiera instalada: lo que no pasa va a «Hecho sin conexión», que sigue mientras tenga algo abierto (R14; constitución, IV).
 
 ## Cada regla en una línea
 

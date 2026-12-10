@@ -1,10 +1,10 @@
 # 10 · La IA: reglas
 
-La IA del sistema: la clave, los modelos, el tope mensual, los interruptores y cómo sigue todo sin
-ella. Es la extensión «IA» (R4). Qué hace la IA en cada uso lo pone la aplicación (punto «Los usos de
+La librería «IA»: la clave, los modelos, el tope mensual, los interruptores y cómo sigue todo sin
+ella (R4). Qué hace la IA en cada uso lo pone la aplicación («Los usos de
 la IA»), y cada uso dice en su capítulo cómo sigue sin IA.
 
-**Estado:** aprobado y programado en el código de la primera aplicación.
+**Estado:** aprobado.
 
 **La idea:** la aplicación funciona entera sin IA (constitución, XIV); la IA ahorra trabajo, con un
 tope de gasto que nunca se pasa.
@@ -32,7 +32,7 @@ tope de gasto que nunca se pasa.
   que usa IA, cada uno con su interruptor, lo que lleva gastado en el mes, en dólares, y el modelo
   con que trabaja (R1.3):
 
-  Los usos los pone la aplicación (punto «Los usos de la IA»): cada uno dice qué hace la IA y cómo
+  Los usos los pone la aplicación («Los usos de la IA»): cada uno dice qué hace la IA y cómo
   sigue sin ella, en su capítulo. **De arranque están todos prendidos,** el general y los de cada
   uso: sin clave cargada no gastan nada, y al cargarla ya andan. Un uso nuevo suma acá su renglón,
   con su camino sin IA escrito en su capítulo.
@@ -56,7 +56,7 @@ tope de gasto que nunca se pasa.
 
 - **R2.1** **Toda la IA del sistema se configura en un solo lugar: Más → Administración → IA (R1).**
   Tiene la clave, el interruptor general y el de cada uso (R1.7), el modelo para cada uso y el tope
-  mensual, y muestra lo gastado en el mes. Los usos los pone la aplicación (punto «Los usos de la
+  mensual, y muestra lo gastado en el mes. Los usos los pone la aplicación («Los usos de la
   IA»); de arranque están todos prendidos (R1.7).
 - **R2.2** **El servicio es Claude, con una clave de API** (constitución, XIV). El servidor es el
   único que habla con Claude: la clave se guarda cifrada y nunca llega a la aplicación.
@@ -66,7 +66,7 @@ tope de gasto que nunca se pasa.
 - **R2.4** **La clave la cambia, la quita y la prueba solo quien tiene «Cambiar la clave de la
   IA»,** un permiso propio del grupo «Administración» que no se le suma al rol Administrador. Lo
   tiene el rol **«Superadministrador»**: todo lo del Administrador más este permiso y los que la
-  aplicación marque como suyos (punto «Los permisos del Superadministrador»). Al instalar, el rol lo
+  aplicación marque como suyos («Los permisos del Superadministrador»). Al instalar, el rol lo
   recibe el primer Administrador, y esos permisos los da solo quien los tiene (02 · R7.4, R7.14).
 - **R2.5** **El modelo de cada uso** se elige de la lista de modelos de Claude, con «Cambiar los
   ajustes» (06), y vale desde el próximo pedido. Para cada uso va el más barato que alcance: el de arranque de cada
@@ -103,12 +103,12 @@ tope de gasto que nunca se pasa.
     cuando un pedido vuelve a andar.
   - Un uso apagado no suma ninguna de estas (R1.10).
 
-## 4. El núcleo y las extensiones
+## 4. Fija o como extensión
 
-- **R4.1** **Este capítulo es la extensión «IA»** (07 · R1.1): sin ella, nada de la aplicación usa IA y
+- **R4.1** **Esta librería es «IA»,** entera. La aplicación la toma fija o como extensión, «Para todo el negocio» (07 · R13). Necesita Personas (02) y Administración (06), e internet para cada uso. Como extensión, al desinstalarla sus datos (la clave, lo gastado y los ajustes) se guardan, como los de toda extensión (07 · R4.5). Sin ella, nada de la aplicación usa IA y
   Administración no tiene la pantalla IA (06 · R23.5). Con ella, la pantalla llega aunque no esté
   «Administración completa».
-- **R4.2** **Un uso de la IA puede venir en otra extensión,** que necesita «IA» para instalarse
+- **R4.2** **Un uso de la IA puede venir en otra pieza,** que necesita «IA»; como extensión, para instalarse
   (07 · R4.5).
 
 ## Escenarios

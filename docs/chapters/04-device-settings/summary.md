@@ -1,12 +1,14 @@
 # 04 · Configuración del dispositivo: resumen
 
-Lo que cada persona elige para sí misma, en Más → Configuración, en dos etapas. Reglas completas
+La librería de la configuración del dispositivo: lo que cada persona elige para sí misma, en Más →
+Configuración, en dos etapas. Reglas completas
 en [rules.md](rules.md).
 
 **Estado:** las dos etapas programadas; Carlos las probó y andan, con su manual en el capítulo
 «Configuración». Los colores (R11), aprobados con la versión 1.5 de la maqueta.
 
-**Entrega:** Núcleo, en su versión simplificada; «Configuración completa» es una extensión (R12).
+**Fija o como extensión:** la base va fija; «Configuración completa» va fija o como extensión («Para
+vos»), como decida la aplicación (R12). Necesita entrar (01) y Personas (02).
 
 ## Cada regla en una línea
 
@@ -15,7 +17,7 @@ en [rules.md](rules.md).
   en ese dispositivo (los colores, del dispositivo), se guarda en el dispositivo y vale en el momento; con el espejo, cada uno
   muestra y cambia lo suyo; no va a Quién hizo qué; arriba «Así la
   tenés» y «Volver a como viene», que también devuelve el modo claro u oscuro a como está el
-  dispositivo, y los colores a Lavanda; en la computadora, con la extensión «Atajos de teclado», el
+  dispositivo, y los colores a Lavanda; en la computadora, con «Atajos de teclado», el
   mapa de atajos de la persona, para cambiar la tecla de cada acción (R1.12; 13).
 - **Animaciones:** prendidas de arranque; apagadas, nada se mueve por adorno, salvo la marca de
   espera y la barra de avance; si el sistema pide no animar, manda el sistema (R2).
@@ -45,11 +47,11 @@ en [rules.md](rules.md).
   todos lados y queda en Quién hizo qué (R9). Sin conexión, «Lo tuyo» gris (R10).
 - **Afuera:** el modo claro u oscuro (va con el sol y la luna, 00 · R11), el vínculo (va solo en su indicador, 03) y los decimales (los fija la aplicación, 00 · R8.2).
 
-## El núcleo y la extensión
+## Fija o como extensión
 
-- **El núcleo y «Configuración completa»:** en el núcleo, instalar, mis celulares con huella, mis sesiones y
-  «Se me perdió» (con una línea de lo cortado); sin la extensión, Lavanda, animaciones como el sistema, 24 horas
-  y el nombre que arma el sistema. La extensión suma colores, animaciones, formato de la hora, nombre del
+- **La base y «Configuración completa»:** en la base, instalar, mis celulares con huella, mis sesiones y
+  «Se me perdió» (con una línea de lo cortado); sin «Configuración completa», Lavanda, animaciones como el sistema, 24 horas
+  y el nombre que arma el sistema. «Configuración completa» suma colores, animaciones, formato de la hora, nombre del
   dispositivo, «Así la tenés», «Volver a como viene» y el recibo; «Trabajar sin conexión», con «Sin conexión»
   (R12).
 

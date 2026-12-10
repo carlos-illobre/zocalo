@@ -1,6 +1,6 @@
 # 13 · Atajos de teclado: resumen
 
-Todo lo del teclado que no es lo que el navegador hace solo, y cambiar la tecla de cada acción. Reglas
+La librería «Atajos de teclado»: todo lo del teclado que no es lo que el navegador hace solo, y cambiar la tecla de cada acción. Reglas
 completas en [rules.md](rules.md); las pantallas, en [screens.md](screens.md).
 
 **Estado:** reglas aprobadas; falta su maqueta 1.5.
@@ -8,13 +8,14 @@ completas en [rules.md](rules.md); las pantallas, en [screens.md](screens.md).
 **Lo que pone la aplicación:** las teclas de arranque de las acciones de sus pantallas («Los atajos de
 arranque»).
 
-**Entrega:** extensión «Atajos de teclado», «Para vos». Sin ella, todo se hace con el mouse o con el
+**Fija o como extensión:** «Atajos de teclado» va fija o como extensión («Para vos»), como decida la
+aplicación; necesita el marco (00) y Configuración (04). Sin ella, todo se hace con el mouse o con el
 dedo, y con el teclado solo Tab, Enter y Espacio sobre un botón, Enter en la búsqueda y Esc en lo que
 cierra el navegador.
 
 ## Cada regla en una línea
 
-- **Qué es:** «Para vos», en todas las computadoras de la persona; en el celular no aparece; en la
+- **Qué es:** como extensión, «Para vos»; en todas las computadoras de la persona; en el celular no aparece; en la
   entrada no hay atajos; una tecla hace lo mismo que su botón y nada se hace solo con el teclado; el
   lector de códigos de mostrador anda con o sin ella, porque la búsqueda se manda con Enter (R1).
 - **La navegación:** cursor con Tab, marca con las flechas; ← → pestañas y menú; ↑ ↓ menú, listas y
@@ -33,7 +34,7 @@ cierra el navegador.
   Administrador; no van a Quién hizo qué (R5).
 - **El mapa de atajos:** la lista de Configuración, que se imprime; el manual y las ayudas muestran
   las teclas de la persona (R6).
-- **La extensión:** al desinstalarla, lo elegido queda guardado y vuelve al reinstalarla (R7).
+- **Como extensión:** al desinstalarla, lo elegido queda guardado y vuelve al reinstalarla (R7).
 
 ## Lo que falta decidir
 

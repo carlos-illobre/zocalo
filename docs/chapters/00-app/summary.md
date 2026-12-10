@@ -1,13 +1,15 @@
 # 00 · El marco de la aplicación: resumen
 
-Lo que vale para toda aplicación hecha sobre Zócalo. Reglas completas en [rules.md](rules.md).
+La librería del marco: lo que vale para toda pantalla de la aplicación que la toma. Reglas completas
+en [rules.md](rules.md).
 
 **Estado:** aprobado.
 
-**Entrega:** Núcleo, entero. Lo que da una extensión no instalada no aparece, sin hueco ni «Pronto»;
-Más → Extensiones es la tienda (07); sin «Mejoras y errores», «Algo salió mal» solo dice qué pasó y
-sigue; sin «Sin conexión», nada se guarda en el dispositivo; sin «Atajos de teclado», todo se hace con el
-mouse (R12).
+**Fija o como extensión:** va fija; no depende de otra librería y las que tienen pantallas la
+necesitan. Lo que da una pieza que no está (no tomada, o extensión sin instalar) no aparece, sin hueco
+ni «Pronto»; con la librería de extensiones, Más → Extensiones es la tienda (07); sin «Mejoras y
+errores», «Algo salió mal» solo dice qué pasó y sigue; sin «Sin conexión», nada se guarda en el
+dispositivo; sin «Atajos de teclado», todo se hace con el mouse (R12).
 
 **Lo que pone la aplicación:** sus partes del menú y sus pestañas («El menú»), lo que cuenta el número
 de cada una («Los números del menú»), sus formatos de importes y cantidades («Los formatos»), lo
@@ -33,7 +35,7 @@ significado») y su logo, su nombre y sus paletas («La marca»).
   principal; lo que se usa menos va en «Otras cosas» del renglón, de la ficha o de la pantalla, que se
   abre tocándolo (el de una ficha puede ser su dorso, que se da vuelta) y se cierra tocando afuera; un
   filtro que se toca de una vez, o una acción principal de «Otras cosas» que el capítulo nombra, puede
-  estar además a la vista. Sin la extensión «Atajos de teclado» (13), todo se hace con el mouse o el
+  estar además a la vista. Sin «Atajos de teclado» (13), todo se hace con el mouse o el
   dedo, y el teclado hace solo lo del navegador: Tab, Enter y Espacio sobre un botón, Enter en la
   búsqueda (así anda el lector de códigos de mostrador) y Esc en lo que cierra el navegador (R2).
 - **Celular:** el cursor nunca arranca en una caja de texto (R2.12).
