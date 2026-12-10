@@ -16,7 +16,7 @@ Mientras tanto, «Hecho» quiere decir hecho y probado por Carlos en la primera 
 | 1. Análisis | Las reglas y las pantallas de los catorce capítulos | Aprobado |
 | 2. Diseño gráfico | La maqueta de todas las pantallas, con el [lenguaje visual](../design/visual-language.md). La tienda de extensiones (07) y conectar una IA (11), hechas en la maqueta 1.5. Pendientes: atajos de teclado (13) y lo que cambia en las versiones simplificadas de 02, 04 y 06 | La maqueta final está en la primera aplicación; se muda con T002 |
 | 2c. Separar Zócalo | Lo genérico pasa de la primera aplicación a Zócalo: la documentación, el kit visual y las maquetas genéricas, los diseños técnicos y el código | En curso: la documentación, hecha (T001); falta lo demás |
-| 3. Diseño técnico | El diseño de Zócalo como paquete: cómo se engancha la aplicación en cada punto con nombre, la aplicación de prueba mínima y las entregas | Pendiente |
+| 3. Diseño técnico | El diseño de Zócalo como plataforma: cómo se engancha la aplicación en cada punto con nombre, la aplicación de prueba mínima y las entregas | Pendiente |
 | 4. Construcción | Las entregas, en el orden que fije Carlos. La primera es mudar el código (T004) sin cambiar lo que hace | Pendiente |
 | 5. Manual | El manual de lo que trae Zócalo, que cada aplicación toma | Pendiente |
 
@@ -73,13 +73,14 @@ la tienda (07). Cada aplicación suma las suyas (07 · R7.2, «Las extensiones d
   glosario, la arquitectura, los ADR (001 a 022) y el lenguaje visual. La primera aplicación quedó con lo suyo y
   nombra las reglas de Zócalo.
 - [ ] T007 [agente] El diseño técnico de la separación, con sus revisiones de diseño y de seguridad,
-  que aprueba Carlos: qué va en el paquete y qué queda en cada aplicación, el kit visual dentro del
-  paquete (ADR-022), la aplicación de ejemplo, cómo se publica y qué controles corren. T002 y T004
+  que aprueba Carlos: qué va en Zócalo y qué queda en cada aplicación, el kit visual con Zócalo
+  (ADR-022), la aplicación de ejemplo, cómo se fija la versión, que al servidor vaya solo el núcleo y
+  qué controles corren. T002 y T004
   dependen de esta.
 - [ ] T002 [agente] Mudar el kit visual y las maquetas genéricas desde `docs/design/` de la primera aplicación (el
   kit de la versión 1.5, sus muestrarios, sus notas de diseño y las maquetas de las pantallas de los
-  capítulos de Zócalo), con el logo y los colores de ejemplo en un lugar marcado. El kit viaja en el
-  paquete (ADR-022). Depende de T007.
+  capítulos de Zócalo), con el logo y los colores de ejemplo en un lugar marcado. El kit viaja con
+  Zócalo (ADR-022). Depende de T007.
 - [ ] T003 [agente] El diseño técnico de los módulos genéricos: se rehace sin palabras de un rubro, con
   el de cada módulo (etapa 3), tomando el de la primera aplicación (`docs/technical/modules/`, con sus
   revisiones, los pedidos que la aplicación hace sola, `mobile-data.md`, y la revisión de la separación
@@ -87,11 +88,12 @@ la tienda (07). Cada aplicación suma las suyas (07 · R7.2, «Las extensiones d
 - [ ] T004 [agente] Mudar el código (etapa 3, primera entrega): la plataforma del servidor y de la
   aplicación, las piezas de la vista, los módulos de los capítulos 00 a 13, las capas enchufables
   (`packages/`) y los controles de `pnpm check`, con una aplicación de prueba mínima que llena cada
-  punto con nombre. La primera aplicación pasa a usar el paquete sin cambiar lo que hace. Depende de T005
+  punto con nombre. La primera aplicación pasa a usar Zócalo como submódulo sin cambiar lo que hace. Depende de T005
   y T007.
 - [x] T005 [carlos] Decidir dónde se publica el paquete de Zócalo y cómo se prueba un cambio en Zócalo
-  y en una aplicación a la vez: en el registro de paquetes de GitHub, público, y con los dos
-  repositorios en un mismo espacio de trabajo (ADR-022).
+  y en una aplicación a la vez: Zócalo adentro de cada aplicación como submódulo de git, fijado en una
+  etiqueta de versión, sin publicar un paquete (ADR-022). Antes se había elegido el registro de
+  paquetes de GitHub; se cambió porque pide una clave para instalar aunque sea público.
 - [x] T006 [carlos] Decidir si «Administración completa» es una extensión de Zócalo (sí, y cada
   aplicación le suma sus ajustes: ADR-022) y quién firma las extensiones de Zócalo (cada aplicación,
   en su catálogo: ADR-021).
