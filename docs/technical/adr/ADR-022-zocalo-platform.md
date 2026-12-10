@@ -34,7 +34,12 @@ instalen en cualquiera de ellas.
   - **En el núcleo:** el marco (00), entrar (01), Usuarios simplificado (02), el vínculo del celular,
     con el lector de códigos y las fotos (03), la configuración del dispositivo simplificada (04), Quién
     hizo qué (05), la administración simplificada (06) y la tienda (07).
-  - **Extensiones:** Usuarios completo, Configuración completa, Espejo, Sin conexión (08), Mejoras y errores (09), IA (10), Conectar una IA (11) y Procesos (12).
+  - **Extensiones:** Usuarios completo, Configuración completa, Administración completa (a la que
+    cada aplicación le suma sus ajustes), Espejo, Sin conexión (08), Mejoras y errores (09), IA (10), Conectar una IA (11) y Procesos (12).
+- **El paquete de Zócalo se publica en el registro de paquetes de GitHub,** público como el
+  repositorio, con su número de versión. Para probar un cambio en Zócalo y en una aplicación a la vez,
+  se trabaja con los dos repositorios en un mismo espacio de trabajo, donde la aplicación usa el
+  Zócalo de al lado en vez del publicado.
 - **Las versiones:** las extensiones de Zócalo van en tren con Zócalo, y las de cada aplicación, con
   esa aplicación. Cada versión de una aplicación dice con qué versión de Zócalo anda, y el catálogo
   instala el juego que corresponde (ADR-021).
@@ -51,7 +56,4 @@ instalen en cualquiera de ellas.
 
 ## Lo que falta decidir
 
-- **«Administración completa»** no está en esta lista; los capítulos la tratan como extensión de
-  Zócalo, a la que cada aplicación le suma sus ajustes (06 · R23.4; 07 · R7.2). Falta confirmarlo.
-- Dónde se publica el paquete de Zócalo y cómo se prueba un cambio en Zócalo y en una aplicación a la
-  vez.
+Nada.

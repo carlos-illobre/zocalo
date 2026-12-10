@@ -76,6 +76,9 @@ que se cobre y cómo se prueba un sistema que anda con cualquier combinación de
   núcleo. No se prueban todas las combinaciones: cada extensión depende solo del núcleo y de las que
   declara (07 · R7.3).
 
+**Quién publica las extensiones de Zócalo:** cada aplicación las publica en su propio catálogo,
+junto con las suyas, firmadas con su clave. No hay un catálogo central de Zócalo.
+
 ## Consecuencias
 
 - El mantenimiento crece con cada negocio: por eso todo (actualizar, respaldar, vigilar) es
@@ -94,7 +97,5 @@ que se cobre y cómo se prueba un sistema que anda con cualquier combinación de
 
 - Dónde viven el control central de salud y el catálogo, y qué avisa si un servidor no responde.
 - Cómo se guarda y se usa la clave privada que firma los paquetes.
-- Quién opera el catálogo y firma las extensiones de Zócalo: quien publica cada aplicación, con las de
-  Zócalo adentro de su catálogo (como hoy), o un catálogo central de Zócalo.
 - **Una extensión que necesite su propio programa corriendo aparte, en otro contenedor,** se diseña
   cuando aparezca un caso real. Hoy todas corren dentro del servidor.

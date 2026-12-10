@@ -56,7 +56,7 @@ la tienda (07). Cada aplicación suma las suyas (07 · R7.2, «Las extensiones d
 | 03 | `device-link` | El vínculo, el lector de códigos y las fotos para la computadora | Espejo |
 | 04 | `device-settings` | Simplificado: instalar y lo mío | Configuración completa |
 | 05 | `audit-log` | Entero | — |
-| 06 | `administration` | Simplificado: lo mínimo e indispensable y las anomalías abiertas | Administración completa (falta confirmar que es de Zócalo, ADR-022) |
+| 06 | `administration` | Simplificado: lo mínimo e indispensable y las anomalías abiertas | Administración completa, a la que cada aplicación le suma sus ajustes (ADR-022) |
 | 07 | `extension-store` | Entero | — |
 | 08 | `offline` | — | Sin conexión |
 | 09 | `tickets` | — | Mejoras y errores |
@@ -81,7 +81,9 @@ la tienda (07). Cada aplicación suma las suyas (07 · R7.2, «Las extensiones d
   aplicación, las piezas de la vista, los módulos de los capítulos 00 a 12, las capas enchufables
   (`packages/`) y los controles de `pnpm check`, con una aplicación de prueba mínima que llena cada
   punto con nombre. Ferrebress pasa a usar el paquete sin cambiar lo que hace. Depende de T005.
-- [ ] T005 [carlos] Decidir dónde se publica el paquete de Zócalo y cómo se prueba un cambio en Zócalo
-  y en una aplicación a la vez (ADR-022, «Lo que falta decidir»).
-- [ ] T006 [carlos] Decidir si «Administración completa» es una extensión de Zócalo (ADR-022) y quién
-  opera el catálogo y firma las extensiones de Zócalo (ADR-021).
+- [x] T005 [carlos] Decidir dónde se publica el paquete de Zócalo y cómo se prueba un cambio en Zócalo
+  y en una aplicación a la vez: en el registro de paquetes de GitHub, público, y con los dos
+  repositorios en un mismo espacio de trabajo (ADR-022).
+- [x] T006 [carlos] Decidir si «Administración completa» es una extensión de Zócalo (sí, y cada
+  aplicación le suma sus ajustes: ADR-022) y quién firma las extensiones de Zócalo (cada aplicación,
+  en su catálogo: ADR-021).
