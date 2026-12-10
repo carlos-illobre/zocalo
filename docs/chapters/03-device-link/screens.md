@@ -26,7 +26,7 @@ cierra solo al leer uno; en las pantallas que leen de corrido queda abierto y le
 - Sin celular vinculado: que el lector es la cámara del celular, con «Vincular el celular», y la caja
   para tipear (R9.6).
 - Vinculado y sin conectar: «Abrí la aplicación en el celular», y la caja para tipear (R9.6).
-- Con el espejo en pausa: «El espejo está en pausa», con «Reanudar», y la caja para tipear (R9.6).
+- Desconectados con «Desconectar»: «Están desconectados: reconectá para usar el celular», con «Reconectar», y la caja para tipear (R9.6).
 
 **Teclado (computadora):** el cursor arranca en la caja y Enter manda lo tipeado, como cualquier
 formulario; con «Atajos de teclado», Esc cierra (13).
@@ -59,7 +59,7 @@ versión 1.5 (su kit y la pantalla que la pide).
   pedido y abre el vínculo; la pantalla que la pidió sigue ofreciendo elegir un archivo (R10.6).
 - Vinculado y sin conectar: «Abrí la aplicación en el celular», con «Cancelar» (R10.6); si el celular
   está con la cámara o la galería abierta, sigue «Esperando la foto del celular…».
-- Con el espejo en pausa: «El espejo está en pausa», con «Reanudar» (R10.6).
+- Desconectados con «Desconectar»: «Están desconectados: reconectá para usar el celular», con «Reconectar» (R10.6).
 - Si se cortó en el camino: «No llegó la foto. Probá de nuevo.» (R10.5).
 
 En la computadora es una franja abajo, encima de la pantalla que la pidió, que se puede seguir usando:

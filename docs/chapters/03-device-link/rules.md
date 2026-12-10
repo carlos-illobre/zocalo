@@ -248,10 +248,10 @@ quita, el resto sigue andando igual.
   - **sin celular vinculado,** «Escanear» dice que el lector es la cámara del celular y ofrece
     «Vincular el celular» (R1); mientras tanto, el código se tipea;
   - **vinculado pero sin conectar** (la aplicación cerrada o la pantalla apagada), dice «Abrí la
-    aplicación en el celular» y el pedido queda: al conectarse, el celular toma la pantalla de la computadora
+    aplicación en el celular» (con el nombre de la aplicación) y el pedido queda: al conectarse, el celular toma la pantalla de la computadora
     con el lector abierto (R6.3). Un pedido que espera se cierra solo a los 10 minutos;
-  - **con el espejo en pausa** (R6), dice «El espejo está en pausa», con «Reanudar»; al reanudar, el
-    celular recibe el pedido.
+  - **desconectados con «Desconectar»** (R5.1), dice «Están desconectados: reconectá para usar el celular», con «Reconectar» (R5.2); al
+    reconectar, el celular recibe el pedido.
   Cerrar el lector en cualquiera de los dos, o cambiar de pantalla, lo cierra en los dos.
 - **R9.7** **En la computadora,** «Escanear» y cerrar el lector se tocan; con la extensión «Atajos de
   teclado», su atajo de arranque es Alt + E, y Esc lo cierra (13 · R3.5).
@@ -290,8 +290,8 @@ quita, el resto sigue andando igual.
 - **R10.6** **Si el celular no puede sacarla para la computadora,** como con el lector (R9.6): sin
   celular vinculado, la computadora dice que la foto se saca con el celular y ofrece «Vincular el
   celular», que cierra el pedido y abre el vínculo, y mientras tanto se puede elegir un archivo; vinculado pero sin conectar, dice «Abrí
-  la aplicación en el celular» y el pedido espera, a lo sumo 10 minutos; con el espejo en pausa, dice «El
-  espejo está en pausa», con «Reanudar». Mientras el celular tiene abierta la cámara o la galería no se
+  la aplicación en el celular» y el pedido espera, a lo sumo 10 minutos; desconectados con «Desconectar» (R5.1), dice
+  «Están desconectados: reconectá para usar el celular», con «Reconectar». Mientras el celular tiene abierta la cámara o la galería no se
   ve la aplicación y el vínculo se corta un momento: la computadora sigue diciendo «Esperando la foto del
   celular…», y la foto sale cuando los dos vuelven a conectarse.
 - **R10.7** **Cancelar en cualquiera de los dos lo cierra en los dos,** y también cambiar de pantalla
@@ -478,9 +478,9 @@ quita, el resto sigue andando igual.
   muestra «La computadora quiere escanear».
 - **E55** **Dado** E52 con el lector abierto, **cuando** se cierra en la computadora, **entonces** se
   cierra también en el celular, y lo que el celular lea después no llega.
-- **E56** **Dado** el celular y la computadora vinculados con el espejo en pausa, **cuando** se toca
-  «Escanear» en la computadora, **entonces** dice «El espejo está en pausa» con «Reanudar»; **y
-  cuando** se toca «Reanudar», el celular dice «La computadora quiere escanear».
+- **E56** **Dado** el celular y la computadora vinculados y desconectados con «Desconectar», **cuando** se toca
+  «Escanear» en la computadora, **entonces** dice «Están desconectados: reconectá para usar el celular» con «Reconectar»; **y
+  cuando** se toca «Reconectar», el celular dice «La computadora quiere escanear».
 - **E57** **Dado** el lector abierto con la cámara, **cuando** pasan 2 minutos sin leer nada,
   **entonces** la cámara se apaga y el lector se cierra.
 - **E58** **Dado** un pedido de la computadora esperando al celular, **cuando** pasan 10 minutos,
