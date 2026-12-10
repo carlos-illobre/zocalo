@@ -30,12 +30,8 @@ instalen en cualquiera de ellas.
 - **Cada aplicación se arma sobre Zócalo** y documenta solo lo suyo, nombrando la regla de Zócalo
   cuando la necesita («Zócalo 02 · R7.4»). Usa Zócalo **con número de versión**: elige
   cuándo pasa a una versión nueva.
-- **Lo de Zócalo:**
-  - **En el núcleo:** el marco (00), entrar (01), Usuarios simplificado (02), el vínculo del celular,
-    con el lector de códigos y las fotos (03), la configuración del dispositivo simplificada (04), Quién
-    hizo qué (05), la administración simplificada (06) y la tienda (07).
-  - **Extensiones:** Usuarios completo, Configuración completa, Administración completa (a la que
-    cada aplicación le suma sus ajustes), Espejo, Sin conexión (08), Mejoras y errores (09), IA (10), Conectar una IA (11), Procesos (12) y Atajos de teclado (13).
+- **Qué es Zócalo y cómo lo toma cada aplicación:** una colección de librerías, una de ellas las
+  extensiones, y cada aplicación decide qué va fijo y qué como extensión (ADR-023).
 - **Cada aplicación tiene a Zócalo adentro, fijado en una versión** (un submódulo de git sobre una
   etiqueta `v0.x.y` de `main`), y lo usa como código fuente por el espacio de trabajo: no se publica
   ningún paquete en un registro. Pasar de versión es mover el submódulo a otra etiqueta; para probar un

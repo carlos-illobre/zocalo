@@ -30,3 +30,4 @@ Cada tecnología elegida tiene su ADR, con las opciones, los pros, los contras y
 | [ADR-020](ADR-020-pluggable-layers.md) | Lo transversal, en capas enchufables | Aceptado |
 | [ADR-021](ADR-021-one-installation-per-business-and-extensions.md) | Una instalación por negocio, y las extensiones bajadas de un catálogo | Aceptado |
 | [ADR-022](ADR-022-zocalo-platform.md) | Zócalo, una plataforma para varias aplicaciones | Aceptado |
+| [ADR-023](ADR-023-a-collection-of-libraries.md) | Zócalo, una colección de librerías | Aceptado |
