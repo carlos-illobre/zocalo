@@ -22,7 +22,7 @@ cierra el navegador.
   ↑ ↓, Enter y la letra de cada opción (R2).
 - **Las letras con Alt:** de arranque, como mucho 8 por pantalla; se ven en una esquina de su botón
   solo con Alt apretado, y en el mapa y las ayudas; valen en la pantalla que se ve; no pisan el
-  navegador ni editar texto; Alt 0, Alt + ., Alt O, la del ojo, la de «Avisar» y Alt + E valen en toda la
+  navegador ni editar texto; Alt 0, Alt + ., Alt O, Alt + Mayús + O (el ojo), Alt + Mayús + A («Avisar») y Alt + E valen en toda la
   aplicación (R3).
 - **Las teclas de cada pantalla:** cada capítulo dice sus atajos de arranque; una tecla sola no
   escribe en una caja (R4).

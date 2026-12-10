@@ -111,8 +111,8 @@ las flechas no se cambia (R5.2).
   | Alt 0 | Lleva la marca al menú (R2.7) |
   | Alt + . | Abre «Otras cosas» (R2.8) |
   | Alt O | Cambia el modo, como el sol y la luna (00 · R11.2) |
-  | La que elige la maqueta | Oculta o muestra los importes sensibles, como el ojo (00 · R1.13) |
-  | La que elige la maqueta | Abre «Avisar», con la extensión «Mejoras y errores» (09 · pantalla 2) |
+  | Alt + Mayús + O | Oculta o muestra los importes sensibles, como el ojo (00 · R1.13) |
+  | Alt + Mayús + A | Abre «Avisar», con la extensión «Mejoras y errores» (09 · pantalla 2) |
   | Alt + E | Abre «Escanear» donde la pantalla lo ofrece (03 · R9.5); Esc lo cierra |
 
 ## 4. Las teclas de cada pantalla
