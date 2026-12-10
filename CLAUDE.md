@@ -3,6 +3,8 @@
 La base de las aplicaciones de gestión de Carlos: lo que no depende del rubro. **La documentación
 manda; el código es secundario.**
 
+**En pausa:** sus reglas valen como están y no se cambian hasta retomarlo (el [plan](docs/project/roadmap.md)).
+
 ## Por dónde empezar
 
 1. [docs/project/constitution.md](docs/project/constitution.md): lo que no se negocia, cómo se

@@ -9,13 +9,17 @@ reglas de cada capítulo ya estaban aprobadas allá y valen acá; el código, el
 y los diseños técnicos de los módulos siguen en la primera aplicación hasta que se muden (etapa 2c, abajo).
 Mientras tanto, «Hecho» quiere decir hecho y probado por Carlos en la primera aplicación.
 
+**Zócalo está en pausa.** La primera aplicación se construye entera por su cuenta, con estas reglas
+como referencia congelada, y los módulos pasan a Zócalo de a uno cuando otra aplicación los necesite.
+El pase a una colección de librerías (ADR-023) quedó a medio hacer en la rama `pausa-librerias`.
+
 ## Etapas de trabajo
 
 | Etapa | Qué abarca | Estado |
 |---|---|---|
 | 1. Análisis | Las reglas y las pantallas de los catorce capítulos | Aprobado |
 | 2. Diseño gráfico | La maqueta de todas las pantallas, con el [lenguaje visual](../design/visual-language.md). La tienda de extensiones (07) y conectar una IA (11), hechas en la maqueta 1.5. Pendientes: atajos de teclado (13) y lo que cambia en las versiones simplificadas de 02, 04 y 06 | La maqueta final está en la primera aplicación; se muda con T002 |
-| 2c. Separar Zócalo | Lo genérico pasa de la primera aplicación a Zócalo: la documentación, el kit visual y las maquetas genéricas, los diseños técnicos y el código | En curso: la documentación, hecha (T001); falta lo demás |
+| 2c. Separar Zócalo | Lo genérico pasa de la primera aplicación a Zócalo: la documentación, el kit visual y las maquetas genéricas, los diseños técnicos y el código | En pausa: la documentación, hecha (T001); lo demás, cuando otra aplicación necesite un módulo |
 | 3. Diseño técnico | El diseño de Zócalo como plataforma: cómo se engancha la aplicación en cada punto con nombre, la aplicación de prueba mínima y las entregas | Pendiente |
 | 4. Construcción | Las entregas, en el orden que fije Carlos. La primera es mudar el código (T004) sin cambiar lo que hace | Pendiente |
 | 5. Manual | El manual de lo que trae Zócalo, que cada aplicación toma | Pendiente |
