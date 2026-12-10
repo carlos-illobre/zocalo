@@ -3,7 +3,7 @@
 Todo lo del teclado que no es lo que el navegador hace solo, y cambiar la tecla de cada acción. Reglas
 completas en [rules.md](rules.md); las pantallas, en [screens.md](screens.md).
 
-**Estado:** reglas por aprobar.
+**Estado:** reglas aprobadas; falta su maqueta 1.5.
 
 **Lo que pone la aplicación:** las teclas de arranque de las acciones de sus pantallas («Los atajos de
 arranque»).
@@ -37,17 +37,4 @@ cierra el navegador.
 
 ## Lo que falta decidir
 
-Las preguntas para Carlos, que este capítulo escribe con la respuesta recomendada mientras tanto:
-
-- **Las teclas que se pueden elegir** (R5.3): una combinación con Alt o Ctrl, una tecla de función o
-  una tecla sola que no escribe en una caja; o solo combinaciones con Alt.
-- **Qué acciones se pueden cambiar** (R5.2): solo las que traen un atajo de arranque; o también las
-  de «Otras cosas», que hoy no tienen letra fija.
-- **Lo que queda en el núcleo:** que al abrir una pantalla el cursor esté en su caja principal (00 ·
-  R2.2), que sirve también para el lector de códigos de mostrador; o que sea de la extensión.
-- **La entrada** (R1.5): sin atajos, porque todavía no se sabe quién es; o con los de arranque para
-  todos.
-- **Quién hizo qué** (R5.10): cambiar un atajo no se anota, como las preferencias; o se anota, como
-  todo lo que pasa por el servidor.
-- **Una tecla de arranque nueva que choca con una elegida** (R5.9): gana la de la persona y la otra
-  queda «Sin tecla»; o gana la de arranque y la persona elige otra.
+Nada.

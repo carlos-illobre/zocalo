@@ -84,6 +84,8 @@ significado») y su logo y su nombre («La marca»; las paletas son de Zócalo, 
 - **R1.15** **Lo ve toda persona que pueda ver algún importe sensible;** si sus permisos no le dejan
   ver ninguno, el ojo no está. El ojo no es un permiso: lo que un permiso no deja ver sigue sin verse,
   con el ojo abierto o cerrado.
+  **Oculta solo la pantalla:** lo que se manda o se imprime (un PDF, un WhatsApp, «Bajar planilla»)
+  sale completo, porque se manda a propósito.
 - **R1.16** **Con la extensión «Atajos de teclado»,** el ojo tiene su tecla de arranque (13 · R3.5).
 
 ## 2. El foco y «Otras cosas»
@@ -369,6 +371,8 @@ letras con Alt y las teclas de cada pantalla, que cada persona puede cambiar (ca
   celular, **entonces** ahí se ven como los dejó en el celular.
 - **E102** **Dado** una persona cuyos permisos no le dejan ver ningún importe sensible, **cuando** se
   mira la barra de arriba, **entonces** no hay ojo.
+- **E104** **Dado** los importes ocultos, **cuando** la persona baja una planilla o manda un PDF con
+  importes sensibles, **entonces** salen completos, sin «$ ••••».
 - **E103** **Dado** el ojo abierto y una persona sin el permiso de ver un importe, **cuando** abre la
   pantalla que lo tiene, **entonces** ese importe sigue sin verse.
 

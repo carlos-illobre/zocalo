@@ -13,7 +13,7 @@ Mientras tanto, «Hecho» quiere decir hecho y probado por Carlos en la primera 
 
 | Etapa | Qué abarca | Estado |
 |---|---|---|
-| 1. Análisis | Las reglas y las pantallas de los catorce capítulos | Aprobado, salvo Atajos de teclado (13): reglas por aprobar |
+| 1. Análisis | Las reglas y las pantallas de los catorce capítulos | Aprobado |
 | 2. Diseño gráfico | La maqueta de todas las pantallas, con el [lenguaje visual](../design/visual-language.md). La tienda de extensiones (07) y conectar una IA (11), hechas en la maqueta 1.5. Pendientes: atajos de teclado (13) y lo que cambia en las versiones simplificadas de 02, 04 y 06 | La maqueta final está en la primera aplicación; se muda con T002 |
 | 2c. Separar Zócalo | Lo genérico pasa de la primera aplicación a Zócalo: la documentación, el kit visual y las maquetas genéricas, los diseños técnicos y el código | En curso: la documentación, hecha (T001); falta lo demás |
 | 3. Diseño técnico | El diseño de Zócalo como paquete: cómo se engancha la aplicación en cada punto con nombre, la aplicación de prueba mínima y las entregas | Pendiente |
@@ -41,7 +41,7 @@ El mismo nombre se usa en el capítulo (`docs/chapters/NN-<module>/`), en el dis
 | 10 | `ai` | La clave, los interruptores, el tope del gasto y el chat con la IA, para los usos que ponga la aplicación | 06a, 07 | Reglas aprobadas |
 | 11 | `mcp` | Conectar una IA de afuera por MCP, que usa las funciones de la aplicación como la persona que la conectó | 07, 02b, 05 | Reglas y maqueta 1.5 aprobadas |
 | 12 | `processes` | Los procesos del negocio, dibujados | 02b | Reglas aprobadas |
-| 13 | `keyboard-shortcuts` | La navegación con las flechas, las letras con Alt, las teclas de cada pantalla y cambiarlas, en la computadora | 00, 07 | Reglas por aprobar |
+| 13 | `keyboard-shortcuts` | La navegación con las flechas, las letras con Alt, las teclas de cada pantalla y cambiarlas, en la computadora | 00, 07 | Reglas aprobadas; falta su maqueta 1.5 |
 
 ## El núcleo y las extensiones
 

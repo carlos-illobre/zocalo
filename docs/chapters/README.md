@@ -28,7 +28,7 @@ aplicación»).
 | 10 · La IA ([`10-ai`](10-ai/summary.md)) | La clave, los modelos, el tope y los interruptores de la IA | «IA» | Aprobado y programado |
 | 11 · Conectar una IA ([`11-mcp`](11-mcp/summary.md)) | Una IA de afuera usa la aplicación por MCP, como la persona que la conectó | «Conectar una IA» | Reglas y maqueta 1.5 aprobadas |
 | 12 · Procesos ([`12-processes`](12-processes/summary.md)) | Los procesos del negocio, dibujados | «Procesos» | Aprobado |
-| 13 · Atajos de teclado ([`13-keyboard-shortcuts`](13-keyboard-shortcuts/summary.md)) | La navegación con las flechas, las letras con Alt, las teclas de cada pantalla y cambiarlas, en la computadora | «Atajos de teclado» | Reglas por aprobar |
+| 13 · Atajos de teclado ([`13-keyboard-shortcuts`](13-keyboard-shortcuts/summary.md)) | La navegación con las flechas, las letras con Alt, las teclas de cada pantalla y cambiarlas, en la computadora | «Atajos de teclado» | Reglas aprobadas; falta su maqueta 1.5 |
 
 Qué es del núcleo y qué es una extensión, por capítulo: la sección «El núcleo y las extensiones» de
 las reglas de cada uno y la línea «Entrega» de su resumen; la lista de las extensiones de Zócalo, en

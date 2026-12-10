@@ -117,7 +117,8 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
   Alt + P (agregar un paso), Alt + D (agregar una decisión), Alt + B (borrar lo elegido) y Alt + U
   (publicar) (13 · R3.1).
 - **R4.6** **Un dibujo que no entra en la pantalla** se puede achicar, agrandar y recorrer, en el
-  editor y al mirarlo.
+  editor y al mirarlo: con los botones «+» y «−», siempre a la vista, con la rueda del mouse y, en el
+  celular, pellizcando. Con «Atajos de teclado», también con + y −.
 - **R4.7** **Si dos personas dibujan el mismo borrador a la vez,** no se pisan sin saberlo: el
   cambio de la segunda no se guarda, ve que otra persona cambió el borrador, quién, y se le
   muestra el borrador como quedó para seguir desde ahí.
@@ -313,6 +314,10 @@ dibuja y los cambia el negocio, en un editor dentro de la aplicación.
   marcado «Borrador».
 - **E38** **Dado** el borrador de un proceso, **cuando** se le hacen diez cambios sin publicar,
   **entonces** en Quién hizo qué no hay ninguna acción nueva.
+
+- **E55** **Dado** un dibujo que no entra en la pantalla de la computadora, sin «Atajos de teclado»,
+  **cuando** se toca «−» o se gira la rueda del mouse, **entonces** el dibujo se achica; **y cuando**
+  se toca «+», se agranda. En el celular, lo mismo pellizcando.
 
 ### Los procesos del sistema
 

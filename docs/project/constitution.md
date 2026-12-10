@@ -50,7 +50,8 @@ Una pantalla más lenta que anotarlo a mano está mal, aunque sea más completa.
 - El orden de la pantalla es el orden de la tarea.
 - Nada obligatorio que el papel no tenga.
 - Se aprende sin manual: cada pantalla se explica sola y su estado vacío dice qué hacer.
-- En la computadora todo se opera con teclado; el mouse nunca es la única forma.
+- Todo se hace con el mouse (o el dedo); con la extensión «Atajos de teclado», también con el
+  teclado. Sin ella, el teclado hace solo lo del navegador (Tab, Enter, Espacio y Esc en lo nativo).
 - Sin ventanas de confirmación, salvo para lo que no se puede recuperar.
 - Los errores van en el lugar, en castellano, y dicen qué hacer.
 - Buscar responde en menos de 100 ms; lo que tarda muestra su avance.
@@ -60,8 +61,8 @@ Una pantalla más lenta que anotarlo a mano está mal, aunque sea más completa.
 La funcionalidad es exactamente la misma en los dos; cambia solo la disposición. Hay una sola
 versión de cada pantalla, en HTML semántico, y el CSS la acomoda a cada ancho. La estética es lo
 que más va a cambiar: se cambia tocando CSS, sin tocar la lógica (ADR-002). En el celular se usa
-con una mano y sin desplazarse al costado; en la computadora, con el teclado y aprovechando todo
-el ancho.
+con una mano y sin desplazarse al costado; en la computadora, con el mouse (y, con «Atajos de
+teclado», con el teclado) y aprovechando todo el ancho.
 
 El celular usa datos móviles, que se pagan. La aplicación abierta y sin usarse no le pide nada al
 servidor, y oculta no pide nada nunca. Todo pedido que la aplicación haga sola (por un
@@ -261,7 +262,7 @@ Cada módulo del negocio es un capítulo en `docs/chapters/`, con un número fij
 |---|---|
 | `summary.md` | Una página para entrar rápido: cada regla en una línea, lo que más pesa y lo que falta decidir. Es lo primero que se lee |
 | `rules.md` | Las reglas vigentes, con sus escenarios numerados (`E01`, `E02`…) en forma *dado / cuando / entonces*, incluidos los de error, de borde y de seguridad |
-| `screens.md` | Las pantallas del capítulo: qué muestra cada una, qué puede hacer cada rol, en qué orden, con el teclado y en el celular. Describe la funcionalidad, no el aspecto; si hay una maqueta aprobada, dice cuál |
+| `screens.md` | Las pantallas del capítulo: qué muestra cada una, qué puede hacer cada rol, en qué orden, sus atajos de arranque (con «Atajos de teclado») y en el celular. Describe la funcionalidad, no el aspecto; si hay una maqueta aprobada, dice cuál |
 
 `rules.md` tiene siempre lo vigente: cada cambio lo actualiza en el mismo commit. No hay otro
 documento de requerimientos (ni `spec.md` ni plantillas de Spec Kit): una regla está en un solo

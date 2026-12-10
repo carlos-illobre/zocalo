@@ -7,7 +7,7 @@ acción. El resumen está en [summary.md](summary.md); las pantallas, en [screen
 **Lo que pone la aplicación:** las teclas de arranque de las acciones de sus pantallas («Los atajos de
 arranque»), con las mismas reglas que las de Zócalo.
 
-**Estado:** reglas por aprobar.
+**Estado:** reglas aprobadas; falta su maqueta 1.5.
 
 ## 1. Qué es
 

@@ -50,7 +50,7 @@ La versión vigente de un proceso, para leerla. Se llega desde la pantalla 1.
 
 - El nombre, para qué es y cuándo se publicó.
 - El dibujo: los pasos, las decisiones con sus respuestas y las flechas, con quién hace cada paso
-  a simple vista, cada rol con su color fijo, y qué roles participan (R3.4). Se achica, se agranda y se recorre (R4.6).
+  a simple vista, cada rol con su color fijo, y qué roles participan (R3.4). Se achica, se agranda y se recorre, con «+» y «−» a la vista, la rueda del mouse o pellizcando (R4.6).
 - Con «Dibujar procesos», si hay un borrador con cambios.
 
 **Se puede:**

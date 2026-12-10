@@ -18,7 +18,7 @@ significado») y su logo, su nombre y sus paletas («La marca»).
 
 - **El ojo:** uno solo, en la barra de arriba, oculta como «$ ••••» los importes sensibles que marca
   la aplicación, en todas las pantallas; queda como lo dejó la persona en ese dispositivo, también al
-  volver a entrar; no está para quien no puede ver ninguno; no es un permiso (R1.13 a R1.16).
+  volver a entrar; no está para quien no puede ver ninguno; no es un permiso; oculta solo la pantalla: lo que se manda o se imprime sale completo (R1.13 a R1.16).
 - **Marco:** las partes del menú y sus pestañas las pone la aplicación, con Más siempre al final
   (Procesos · Mejoras y errores · Usuarios · Configuración · Administración · Extensiones · Manual);
   las pestañas son la vista, no la forma (pueden ser pestañas, cajones u objetos, cada una con su
