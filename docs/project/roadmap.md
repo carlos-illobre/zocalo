@@ -32,7 +32,7 @@ El mismo nombre se usa en el capítulo (`docs/chapters/NN-<module>/`), en el dis
 | 01 | `sign-in` | Entrar (Google, la huella del celular, la computadora con el celular) y salir | 00 | Hecho |
 | 02 | `users` | **a.** Personas y sesiones. **b.** Roles y permisos | a: 01; b: 02a | a y b hechas |
 | 03 | `device-link` | **a.** Vínculo y espejo entre el celular y la computadora. **b.** El lector de códigos y las fotos para la computadora | a: 01, 02b; b: 03a | a y b hechas |
-| 04 | `device-settings` | **a.** Las preferencias del dispositivo. **b.** Lo mío: mis celulares, mis sesiones, el nombre del dispositivo | a: 01, 08a; b: 04a, 02b | a y b hechas |
+| 04 | `device-settings` | **a.** Las preferencias del dispositivo. **b.** Lo tuyo: mis celulares, mis sesiones, el nombre del dispositivo | a: 01, 08a; b: 04a, 02b | a y b hechas |
 | 05 | `audit-log` | Quién hizo qué: guardarlo y consultarlo | 01 | Hecho |
 | 06 | `administration` | **a.** Los ajustes para todos. **b.** Las anomalías | a: 02b, 05; b: 06a | a y b hechas |
 | 07 | `extension-store` | La tienda de extensiones: verlas, instalarlas, desinstalarlas y pedirlas | 02b, 06a | Reglas y maqueta 1.5 aprobadas |

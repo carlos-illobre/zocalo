@@ -1,7 +1,7 @@
 # 04 · Configuración del dispositivo: reglas
 
 Lo que cada persona elige para sí misma. Se construye en dos etapas (roadmap): **a. Preferencias
-del dispositivo** (R1 a R5, y los colores, R11) y **b. Lo mío** (R6 a R10): mis celulares con
+del dispositivo** (R1 a R5, y los colores, R11) y **b. Lo tuyo** (R6 a R10): mis celulares con
 huella, mis sesiones en otros dispositivos, cortar mi propio celular perdido y el nombre del
 dispositivo. Lo que un Administrador fija para todos está en Administración (capítulo 06).
 
@@ -47,7 +47,7 @@ dispositivo. Lo que un Administrador fija para todos está en Administración (c
   dispositivo sin darse cuenta.
 - **R1.7** **No va a Quién hizo qué:** es comodidad de cada persona y no pasa por el servidor.
   «Trabajar sin conexión» sigue sus propias reglas (capítulo 08).
-- **R1.8** **Lo mío** (R6 a R9) se muestra **por dispositivo**: este dispositivo, con su nombre y
+- **R1.8** **Lo tuyo** (R6 a R9) se muestra **por dispositivo**: este dispositivo, con su nombre y
   sus preferencias, y cada uno de los otros dispositivos propios con su sesión y su huella juntas, y
   debajo de cada celular las computadoras que hizo entrar con su código. Las que entraron con el
   código del celular que se está usando van en la tarjeta «Este celular», cada una con «Cerrar» (R6.2).
@@ -243,7 +243,7 @@ repite: lleva acá (02 · R5.1).
 
 ## 12. El núcleo y las extensiones
 
-- **R12.1** **Del núcleo, la versión simplificada:** Más → Configuración con «Instalar en este dispositivo» (R4) y lo mío: mis celulares con huella (R6), mis sesiones, con «Cerrar» y «Cerrar todas» (R7), y «Se me perdió» (R8), que al cortar dice en una línea qué cortó, sin el recibo. Cerrar las sesiones a distancia es del núcleo porque es seguridad (constitución, VIII).
+- **R12.1** **Del núcleo, la versión simplificada:** Más → Configuración con «Instalar en este dispositivo» (R4) y «Lo tuyo»: mis celulares con huella (R6), mis sesiones, con «Cerrar» y «Cerrar todas» (R7), y «Se me perdió» (R8), que al cortar dice en una línea qué cortó, sin el recibo. Cerrar las sesiones a distancia es del núcleo porque es seguridad (constitución, VIII).
 - **R12.2** **Sin la extensión «Configuración completa»:** todo dispositivo tiene los colores Lavanda, con el modo claro u oscuro (00 · R11); las animaciones prendidas, salvo que el sistema pida no animar (R2.3); la hora en 24 horas (R3); y como nombre, el que arma el sistema con su navegador y su sistema («Chrome en Windows», R9).
 - **R12.3** **La extensión «Configuración completa»,** «Para vos», que instala cada persona solo para sí (07 · R11): los colores (R11), las animaciones (R2), el formato de la hora (R3), el nombre del dispositivo (R9), «Así la tenés» y «Volver a como viene» (R1.11) y el recibo de lo cortado (R8).
 - **R12.4** **«Trabajar sin conexión» (R5):** está solo con la extensión «Sin conexión» (08).

@@ -223,7 +223,7 @@ enviar es «Salir» (R5.2).
 ## 8. El núcleo y las extensiones
 
 - **R8.1** **Este capítulo es del núcleo:** entero (07 · R1.1).
-- **R8.2** **Entrar sin conexión con la huella es de la extensión «Sin conexión» (08):** sin ella, sin conexión no se entra en ningún dispositivo: el celular dice «Sin conexión no se puede entrar» y la entrada vuelve sola al volver la conexión.
+- **R8.2** **Entrar sin conexión con la huella es de la extensión «Sin conexión» (08):** sin ella, sin conexión no se entra en ningún dispositivo: el celular dice «Para entrar hace falta internet» (R2.8) y la entrada vuelve sola al volver la conexión.
 - **R8.3** **Sin la extensión «Atajos de teclado» (13):** el marco vacío se usa con el mouse o con el dedo, y el teclado hace solo lo del navegador (00 · R2.16). La entrada no tiene atajos, con o sin la extensión (13 · R1.5).
 
 ## Escenarios
@@ -376,5 +376,5 @@ enviar es «Salir» (R5.2).
 
 ### El núcleo y las extensiones
 
-- **E50** **Dado** «Sin conexión» sin instalar y un celular con huella sin internet, **cuando** se quiere entrar, **entonces** dice «Sin conexión no se puede entrar» y no deja entrar.
+- **E50** **Dado** «Sin conexión» sin instalar y un celular con huella sin internet, **cuando** se quiere entrar, **entonces** dice «Para entrar hace falta internet» y no deja entrar.
 - **E51** **Dado** «Sin conexión» instalada y la opción prendida en ese celular, **cuando** se entra sin internet con la huella, **entonces** entra como dice el capítulo 08.

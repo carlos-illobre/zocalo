@@ -38,7 +38,7 @@ una IA use las funciones de otro sistema, y hace lo que la persona le pide. El r
 - **R3.3** **Cada conexión es de una persona y una IA.** Una persona puede tener varias.
 - **R3.4** **Una conexión dura los días que fija Administración** (06 · R23.8); vencida, la IA lleva
   a autorizar de nuevo.
-- **R3.5** **«Mis IA conectadas»,** en Configuración → Lo mío (04), con la extensión instalada: cada
+- **R3.5** **«Mis IA conectadas»,** en Configuración → Lo tuyo (04), con la extensión instalada: cada
   conexión de la persona, con la IA, desde cuándo, si es «Solo leer», cuándo se usó por última vez y
   cuándo vence, y «Cortar». Ahí está también la dirección para conectar una IA nueva.
 - **R3.6** **Más → Administración → IA conectadas:** las conexiones de todas las personas, con lo
@@ -136,7 +136,7 @@ una IA use las funciones de otro sistema, y hace lo que la persona le pide. El r
   **entonces** igual le pide entrar con Google en ese momento.
 - **E04** **Dado** una persona que toca «No autorizar», **cuando** la IA pide algo, **entonces** se
   rechaza.
-- **E05** **Dado** una conexión autorizada, **cuando** la persona abre Configuración → Lo mío,
+- **E05** **Dado** una conexión autorizada, **cuando** la persona abre Configuración → Lo tuyo,
   **entonces** la ve en «Mis IA conectadas», con la IA, desde cuándo, «Solo leer» o no, el último uso
   y cuándo vence.
 - **E06** **Dado** una conexión, **cuando** la persona toca «Cortar», **entonces** el próximo pedido de

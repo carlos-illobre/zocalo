@@ -46,7 +46,7 @@ En el código se escriben en `camelCase` (variables, funciones), `PascalCase` (t
 | Nombre del dispositivo | Cómo se llama un dispositivo para todos los que lo usan («Compu de la entrada») | `deviceName` |
 | Se me perdió | Cortar de un toque un celular propio: sus sesiones, las computadoras que hizo entrar y su huella | `how: 'lost'` (el corte, `cutPhone`) |
 | Quitar (una huella) | Sacarle la huella a un celular; si es otro, también se cierran sus sesiones y lo que hizo entrar | `how: 'remove'`; el de la mano, `removeHere` |
-| Lo mío | Lo de la persona de la sesión en Configuración: sus dispositivos, sesiones y huellas, sin permiso | `mine`; en la API, `/api/me` |
+| Lo tuyo | Lo de la persona de la sesión en Configuración: sus dispositivos, sesiones y huellas, sin permiso; la pantalla le habla a la persona, como en «Para vos» | `mine`; en la API, `/api/me` |
 | Clave del dispositivo | El identificador opaco con que la aplicación nombra a otro dispositivo propio para cortarlo: el de su huella o el de su sesión, nunca el del dispositivo | `deviceKey` (`key`) |
 | Recibo | Lo que queda en Configuración después de cortar: qué se cortó, hasta «Listo» | `receipt` |
 | Modo (claro / oscuro) | Cómo se ve la aplicación, de día o de noche; se cambia con el botón de sol y luna y queda en el dispositivo | `theme` (`light`, `dark`) |

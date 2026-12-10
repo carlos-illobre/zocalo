@@ -19,7 +19,7 @@ textos son de afuera («Las funciones para una IA conectada»).
   puede limitar a «Solo leer» (R2).
 - **Conectar:** por HTTPS al servidor del negocio, autorizando con Google en ese momento en una
   página de la aplicación con tres avisos, cada uno en un renglón corto con su «?»; dura los días que fija Administración; la persona la ve y la
-  corta en Configuración → Lo mío; quien tiene «Cambiar los ajustes» ve y corta las de todos; se
+  corta en Configuración → Lo tuyo; quien tiene «Cambiar los ajustes» ve y corta las de todos; se
   corta también con la baja y al desinstalar (R3).
 - **Leer:** las funciones que pone la aplicación y las anomalías abiertas; nunca los datos
   privados de afuera, las claves, las sesiones ni las huellas (R4).
